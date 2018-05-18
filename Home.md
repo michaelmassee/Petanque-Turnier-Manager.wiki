@@ -1,4 +1,4 @@
-# Pétanque-Turnier-Manager Wiki
+# Pétanque-Turnier-Manager
 
 Eine Offline Turnierleitung [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.
 
