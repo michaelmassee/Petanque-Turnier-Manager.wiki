@@ -15,24 +15,25 @@ Spielsystem Supermêlée
 * wenn mehrere Spieltage, 1 streichspieltag (Schlechteste/Nichtgespielte Spieltag)
 <br>
 weitere Infos, Ergebnislisten aus der Praxis<br>
-http://bc-linden.de/index.php/mittelhessenrunde<br>
-https://docs.google.com/viewerng/viewer?url=http://bc-linden.de/oeffentlich/turniere/2018/mittelhessenrunde/1.+Spieltag+2018.pdf<br>
 
+[mittelhessenrunde](http://bc-linden.de/index.php/mittelhessenrunde)<br>
+[1.+Spieltag+2018](https://docs.google.com/viewerng/viewer?url=http://bc-linden.de/oeffentlich/turniere/2018/mittelhessenrunde/1.+Spieltag+2018.pdf)<br>
 
-Meldeliste<br>
+## Bilder
+### Meldeliste
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/meldeliste.png)
 
-Spielrunde<br>
+### Spielrunde
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/spielrunde_doublette_1.png)
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/spielrunde_doublette_2.png)
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/spielrunde_triplette.png)
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/spielrunde_mix.png)
 
-Spieltag Rangliste<br>
+### Spieltag Rangliste
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/spieltag_rangliste.png)
 
-Endrangliste 5 Spieltage<br>
+### Endrangliste 5 Spieltage
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/endrangliste.png)
 
-Navigator<br>
+### Navigator
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/navigator_5_spielrunden.png)
