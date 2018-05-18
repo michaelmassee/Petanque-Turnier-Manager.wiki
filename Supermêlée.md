@@ -13,6 +13,10 @@ Spielsystem Supermêlée
 * Tagesrangliste
 * Rangliste über mehrere Tage
 * wenn mehrere Spieltage, 1 streichspieltag (Schlechteste/Nichtgespielte Spieltag)
+<br>
+weitere Infos, Ergebnislisten aus der Praxis<br>
+http://bc-linden.de/index.php/mittelhessenrunde<br>
+https://docs.google.com/viewerng/viewer?url=http://bc-linden.de/oeffentlich/turniere/2018/mittelhessenrunde/1.+Spieltag+2018.pdf<br>
 
 
 Meldeliste<br>
