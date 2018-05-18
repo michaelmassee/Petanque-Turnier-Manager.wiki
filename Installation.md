@@ -6,8 +6,6 @@ Oracle Java ab 1.8<br>
 https://www.java.com/de/<br>
 
 LibreOffice Calc ab Version 5.1, 6.0 oder höher empfohlen<br>
-https://de.libreoffice.org/<br>
-https://de.libreoffice.org/discover/calc/<br>
 https://de.libreoffice.org/download/<br>
 
 # Ubuntu
