@@ -1,6 +1,6 @@
 # Pétanque-Turnier-Manager
 
-Eine Turnierleitung [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.
+Ein Turnierleitung [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.
 
 [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
 
