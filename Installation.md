@@ -10,7 +10,7 @@ https://de.libreoffice.org/download/<br>
 
 # Extension installieren
 Jeweils die aktuellste Version von [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt) <br>
-Dann diese [Anleitung](https://help.libreoffice.org/Common/Extension_Manager/de) folgen zum Installieren.
+Dann diese [Anleitung](https://help.libreoffice.org/Common/Extension_Manager/de#So_installieren_Sie_eine_Extension) folgen zum Installieren.
 
 
 
