@@ -9,7 +9,10 @@ LibreOffice Calc ab Version 5.1, 6.0 oder höher empfohlen<br>
 https://de.libreoffice.org/download/<br>
 
 # Extension installieren
-Jeweils die aktuellste Version von der [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt)
+Jeweils die aktuellste Version von [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt) <br>
+Dann diese [Anleitung](https://help.libreoffice.org/Common/Extension_Manager/de) folgen zum Installieren.
+
+
 
 # Ubuntu
 Java 8 installieren: 
