@@ -1,6 +1,6 @@
 # Pétanque-Turnier-Manager
 
-ENTWORFEN FÜR Pétanque/Boule-Turniere<br>
+Für Pétanque/Boule-Turniere<br>
 Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
 Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.<br>
 
