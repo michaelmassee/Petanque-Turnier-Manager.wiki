@@ -1,6 +1,8 @@
 [**Home**](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki)  
-[**Installation**](Installation)
-[**Download**](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)
+[**Installation**](Installation)<br>
+[**Download**](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
+<br>
 **Spielsysteme**
-[**Supermêlée**](Supermêlée)
+- [**Supermêlée**](Supermêlée)
+
 
