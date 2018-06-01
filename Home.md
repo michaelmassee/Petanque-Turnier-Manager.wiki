@@ -1,5 +1,5 @@
 # Pétanque-Turnier-Manager
-die kostenfreie, openSource Boule Turnier Verwaltung, gebaut von ein Informatiker-Bouler für Bouler.
+die kostenfreie, openSource Boule Turnier Verwaltung, gebaut von ein Informatiker und Bouler für Bouler.
 
 Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
 Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.<br>
