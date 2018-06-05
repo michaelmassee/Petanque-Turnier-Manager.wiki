@@ -4,6 +4,8 @@ die kostenfreie, openSource Boule Turnier Verwaltung, gebaut von ein Informatike
 Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
 Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.<br>
 
+* Volle Zugriff auf alle generierte Tabellen.
+* Beliebig erweiterbar mit eigene Auswertungen/Makros.
 
 [Installation](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation)<br>
 [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
