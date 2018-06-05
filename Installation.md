@@ -6,7 +6,7 @@ Oracle Java ab 1.8<br>
 https://www.java.com/de/<br>
 
 LibreOffice Calc ab Version 6.0 oder höher<br>
-(https://de.libreoffice.org/download/libreoffice-fresh/)<br>
+https://de.libreoffice.org/download/libreoffice-fresh/<br>
 
 # Extension installieren
 Jeweils die aktuellste Version von [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt) <br>
