@@ -1,4 +1,5 @@
-# Pétanque-Turnier-Manager ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/podium32x32.png)
+# ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/podium64x64.png) Pétanque-Turnier-Manager
+
 die kostenfreie, openSource Boule Turnier Verwaltung, gebaut von ein Informatiker und Bouler für Bouler :1st_place_medal: .
 
 Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
