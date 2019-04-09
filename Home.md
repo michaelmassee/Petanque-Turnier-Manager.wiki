@@ -6,7 +6,11 @@ Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
 Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.<br>
 
 * Volle Zugriff auf alle generierte Tabellen.
+* Keine gesperrte Felder oder Tabellen.
 * Beliebig erweiterbar mit eigene Auswertungen/Makros.
+* Plattform unabhängig. Windows/Mac/Linux
+* und das beste, es ist komplett Kostenfrei.
+
 
 [Installation](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation)<br>
 [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
