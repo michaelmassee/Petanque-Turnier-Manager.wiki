@@ -23,7 +23,7 @@ Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/c
 weitere Systeme sind in Arbeit, hierzu gerne Feedback
 
 ***
-![mhrunde](http://mhr.bc-linden.de/images/mhrunde/web-logo-260px.png)
+[![mhrunde](http://mhr.bc-linden.de/images/mhrunde/web-logo-260px.png)](http://mhr.bc-linden.de)
 
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/libreoffice-logo.png)
 
