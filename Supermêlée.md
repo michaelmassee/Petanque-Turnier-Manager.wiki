@@ -14,6 +14,7 @@ Spielsystem Supermêlée
 * Tagesrangliste
 * Rangliste über mehrere Tage
 * wenn mehrere Spieltage, 1 Streich-Spieltag (Schlechteste/Nicht gespielte Spieltag)
+* Die Spielbahn kann fest zugeordnet werden. (hilft bei der Suche nach dem Spielpartner :-) )
 <br>
 weitere Infos, Ergebnislisten aus der Praxis<br>
 
