@@ -9,7 +9,7 @@ Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/c
 * Keine gesperrte Felder oder Tabellen.
 * Beliebig erweiterbar mit eigene Auswertungen/Makros.
 * Plattform unabhängig. Windows/Mac/Linux
-* und das beste, es ist komplett Kostenfrei.
+* und das beste, komplett Kostenfrei.
 
 
 [Installation](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation)<br>
