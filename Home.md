@@ -11,6 +11,12 @@ Eine kostenlos nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/c
 * Plattform unabhängig. Windows/Mac/Linux
 * und das beste, komplett Kostenfrei.
 
+***
+Bist du Bouler und oder richtest du selbst Turniere aus ? dann **bringe deine Erfahrungen Aktiv** hier mit im Projekt ein.<br>
+Tester, Java Entwickler, Doku, Übersetzer, …<br>
+Ich freue mich auf Feedback.
+***
+
 
 [Installation](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation)<br>
 [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
