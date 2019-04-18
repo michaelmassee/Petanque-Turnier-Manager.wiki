@@ -13,11 +13,15 @@ Java version: 1.8.0_131
 LibreOffice Extension/Component Development - Java	3.0.0	
 org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation
 
+![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/libreoffice-logo.png)
+
+
 ## LibreOffice
 `sudo aptitude install libreoffice libreoffice-l10n-de libreoffice-help-de`
 [https://wiki.ubuntuusers.de/LibreOffice/Installation/](https://wiki.ubuntuusers.de/LibreOffice/Installation/)
 
 ## LibreOffice SDK
 `sudo apt-get install libreoffice-dev*`
+
 
 
