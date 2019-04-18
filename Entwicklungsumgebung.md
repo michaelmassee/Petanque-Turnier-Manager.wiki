@@ -11,10 +11,10 @@ LibreOffice Extension/Component Development - Java	3.0.0
 org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation
 
 ## LibreOffice
-sudo aptitude install libreoffice libreoffice-l10n-de libreoffice-help-de
+`sudo aptitude install libreoffice libreoffice-l10n-de libreoffice-help-de`
 [https://wiki.ubuntuusers.de/LibreOffice/Installation/](https://wiki.ubuntuusers.de/LibreOffice/Installation/)
 
 ## LibreOffice SDK
-sudo apt-get install libreoffice-dev*
+`sudo apt-get install libreoffice-dev*`
 
 
