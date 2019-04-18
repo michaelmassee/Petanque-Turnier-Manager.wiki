@@ -1,7 +1,7 @@
 ## Eclipse
 
 [https://www.eclipse.org/downloads/](https://www.eclipse.org/downloads/)
-
+<br>
 `Eclipse IDE for Enterprise Java Developers.`
 `Version: 2019-03 (4.11.0)`
 `Build id: 20190314-1200`
@@ -9,7 +9,7 @@
 `Java version: 1.8.0_131`
 
 ## LibreOffice Extension
-[https://github.com/LibreOffice/loeclipse](https://github.com/LibreOffice/loeclipse)
+[https://github.com/LibreOffice/loeclipse](https://github.com/LibreOffice/loeclipse)<br>
 `LibreOffice Extension/Component Development - Java	3.0.0	`
 `org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation`
 
