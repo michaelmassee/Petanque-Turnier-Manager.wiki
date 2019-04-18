@@ -2,16 +2,16 @@
 
 [https://www.eclipse.org/downloads/](https://www.eclipse.org/downloads/)
 
-Eclipse IDE for Enterprise Java Developers.
-Version: 2019-03 (4.11.0)
-Build id: 20190314-1200
-OS: Linux, v.4.15.0-47-generic, x86_64 / gtk 3.22.30
-Java version: 1.8.0_131
+`Eclipse IDE for Enterprise Java Developers.`
+`Version: 2019-03 (4.11.0)`
+`Build id: 20190314-1200`
+`OS: Linux, v.4.15.0-47-generic, x86_64 / gtk 3.22.30`
+`Java version: 1.8.0_131`
 
 ## LibreOffice Extension
 [https://github.com/LibreOffice/loeclipse](https://github.com/LibreOffice/loeclipse)
-LibreOffice Extension/Component Development - Java	3.0.0	
-org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation
+`LibreOffice Extension/Component Development - Java	3.0.0	`
+`org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation`
 
 ![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/lo-eclipse-config.png)
 
