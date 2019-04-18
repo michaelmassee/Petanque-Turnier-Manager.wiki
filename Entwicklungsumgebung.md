@@ -13,7 +13,7 @@ Java version: 1.8.0_131
 LibreOffice Extension/Component Development - Java	3.0.0	
 org.libreoffice.ide.eclipse.java.feature.group	The Document Foundation
 
-![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/libreoffice-logo.png)
+![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/lo-eclipse-config.png)
 
 
 ## LibreOffice
