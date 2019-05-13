@@ -7,6 +7,10 @@ https://www.java.com/de/download/manual.jsp<br>
 
 LibreOffice Calc ab Version 6.0 oder höher<br>
 https://de.libreoffice.org/download/libreoffice-fresh/<br>
+<br>
+! 32/64 Bit Java Version muss zum Libre 32/64 Bit Version passen.<br>
+<br>
+https://newyear2006.wordpress.com/2018/08/12/beim-versuch-eine-libreoffice-erweiterung-hinzuzufgen-kommt-die-fehlermeldung-could-not-create-java-implementation-loader/<br>
 
 # Extension installieren
 Jeweils die aktuellste Version von [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt) <br>
