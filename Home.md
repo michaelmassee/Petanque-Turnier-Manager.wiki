@@ -25,8 +25,10 @@ Ich freue mich auf Feedback.
 
 # Turniersystem(e)
 * [Supermêlée](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Superm%C3%AAl%C3%A9e)<br>
+* Liga Verwaltung (in Arbeit)<br>
+* Jeder gegen Jeden (in Arbeit)<br>
+* Schweizer + AB-KO (in Arbeit)<br>
 
-weitere Systeme sind in Arbeit, hierzu gerne Feedback
 
 ***
 [![mhrunde](http://mhr.bc-linden.de/images/mhrunde/web-logo-260px.png)](http://mhr.bc-linden.de)
