@@ -20,12 +20,32 @@ Dann diese [Anleitung](https://help.libreoffice.org/Common/Extension_Manager/de#
 
 
 # Ubuntu
-Java 8 installieren: 
-Oracle Java (JDK) 8 / 9 Installer PPA<br>
-https://launchpad.net/~webupd8team/+archive/ubuntu/java<br>
+Java 8 installieren:
+
+_Oracle Java (JDK) 8 / 9 Installer PPA<br>_
+_https://launchpad.net/~webupd8team/+archive/ubuntu/java<br>_
+Auf Grund der geänderte Lizenz Bedingung von Oracle wird das PPA nicht mehr weiter gepflegt.<br>
+
+Alternativ, ab LibreOffice 6.3, AdoptJDK verwenden<br>
+## LibreOffice fresh
+https://wiki.ubuntuusers.de/LibreOffice/Installation/<br>
+https://launchpad.net/~libreoffice/+archive/ubuntu/ppa<br>
+
+sudo add-apt-repository ppa:libreoffice/ppa<br>
+sudo apt-get update<br>
+sudo apt-get install libreoffice<br>
+sudo apt-get install libreoffice-l10n-de<br>
+sudo apt-get install libreoffice-help-de<br>
+
+## AdoptJDK
+https://launchpad.net/~rpardini/+archive/ubuntu/adoptopenjdk <br>
+
+sudo add-apt-repository ppa:rpardini/adoptopenjdk<br>
+sudo apt-get update<br>
+
+
 
 ## java-common
 sudo aptitude install libreoffice-java-common <br>
-
 https://wiki.ubuntuusers.de/LibreOffice/Erweiterungen/<br>
 
