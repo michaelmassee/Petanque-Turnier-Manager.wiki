@@ -34,10 +34,6 @@ sudo apt-get install libreoffice-help-de<br>
 
 ## Java 8 installieren:
 
-Auf Grund der geänderte Lizenz Bedingung von Oracle wird das PPA nicht mehr weiter gepflegt.<br>
-_Oracle Java (JDK) 8 / 9 Installer PPA<br>_
-_https://launchpad.net/~webupd8team/+archive/ubuntu/java<br>_
-
 ### AdoptJDK
 https://launchpad.net/~rpardini/+archive/ubuntu/adoptopenjdk <br>
 
