@@ -3,7 +3,7 @@
 https://de.libreoffice.org/get-help/system-requirements/<br>
 
 # Windows 
-Oracle Java ab 1.8<br>
+Oracle Java ab 8<br>
 https://www.java.com/de/download/manual.jsp<br>
 
 LibreOffice Calc ab Version 6.0 oder höher<br>
