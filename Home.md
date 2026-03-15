@@ -42,4 +42,5 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 **Referenz**
 - [Konfiguration](Konfiguration)
 - [Formeln](Formeln)
+- [Makros & Formeln](Makros-und-Formeln)
 - [Entwicklungsumgebung](Entwicklungsumgebung)
