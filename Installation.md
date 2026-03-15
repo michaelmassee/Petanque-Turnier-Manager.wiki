@@ -1,49 +1,81 @@
-# Voraussetzung
+# Installation
 
-https://de.libreoffice.org/get-help/system-requirements/<br>
+## Voraussetzungen
 
-# Windows 
-Oracle Java ab 11<br>
-https://www.java.com/de/download/manual.jsp<br>
+- **Java 25** (Temurin/Adoptium empfohlen)
+- **LibreOffice 25.x** (ab Version 7.x funktioniert ebenfalls)
 
-LibreOffice Calc ab Version 6.0 oder höher<br>
-https://de.libreoffice.org/download/libreoffice-fresh/<br>
-<br>
-**Could not create Java implementation loader**<br>
-! 32/64 Bit Java Version muss zum Libre 32/64 Bit Version passen.<br>
-[Fehlermeldung Could not create Java implementation loader](https://newyear2006.wordpress.com/2018/08/12/beim-versuch-eine-libreoffice-erweiterung-hinzuzufgen-kommt-die-fehlermeldung-could-not-create-java-implementation-loader/)
-<br>
+## Schritte
 
-# Extension installieren
-Jeweils die aktuellste Version von [hier](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen. (PetanqueTurnierManager-vx.xx.oxt) <br>
-Dann diese [Anleitung](https://help.libreoffice.org/Common/Extension_Manager/de#So_installieren_Sie_eine_Extension) folgen zum Installieren.
+1. Aktuellste `.oxt`-Datei von der [Releases-Seite](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen (`PetanqueTurnierManager-vx.xx.oxt`)
+2. In LibreOffice: **Extras → Extension Manager → Hinzufügen** und die `.oxt`-Datei auswählen
+3. LibreOffice neu starten – das Menü **PétTurnMngr** erscheint automatisch in Calc
 
+Alternativ: [Offizielle Anleitung zum Installieren einer Extension](https://help.libreoffice.org/Common/Extension_Manager/de#So_installieren_Sie_eine_Extension)
 
+---
 
-# Ubuntu
+## Windows
 
-### LibreOffice fresh
-https://wiki.ubuntuusers.de/LibreOffice/Installation/<br>
-https://launchpad.net/~libreoffice/+archive/ubuntu/ppa<br>
+**Java 25 installieren:**
+Temurin (Adoptium) empfohlen: https://adoptium.net/
 
-sudo add-apt-repository ppa:libreoffice/ppa<br>
-sudo apt-get update<br>
-sudo apt-get install libreoffice<br>
-sudo apt-get install libreoffice-l10n-de<br>
-sudo apt-get install libreoffice-help-de<br>
+> **Hinweis:** Die Bit-Version von Java muss zur Bit-Version von LibreOffice passen (beide 64-Bit oder beide 32-Bit).
+> Fehlermeldung `Could not create Java implementation loader` → falsche Bit-Version.
+> Details: https://newyear2006.wordpress.com/2018/08/12/beim-versuch-eine-libreoffice-erweiterung-hinzuzufgen-kommt-die-fehlermeldung-could-not-create-java-implementation-loader/
 
-## Java 8 installieren:
+**LibreOffice installieren:**
+https://de.libreoffice.org/download/libreoffice-fresh/
 
-### AdoptJDK
-https://launchpad.net/~rpardini/+archive/ubuntu/adoptopenjdk <br>
+---
 
-sudo add-apt-repository ppa:rpardini/adoptopenjdk<br>
-sudo apt-get update<br>
-sudo apt-get install adoptopenjdk-8-jre-hotspot-installer<br>
-sudo apt-get install adoptopenjdk-8-jre-hotspot-set-default<br>
+## Linux / Ubuntu
 
-## java-common
-wenn nicht vorhanden, siehe Fehlermeldung: dann libreoffice-java-common nach Instalieren<br>
-sudo aptitude install libreoffice-java-common <br>
-https://wiki.ubuntuusers.de/LibreOffice/Erweiterungen/<br>
+**LibreOffice (aktuell via PPA):**
+```bash
+sudo add-apt-repository ppa:libreoffice/ppa
+sudo apt-get update
+sudo apt-get install libreoffice libreoffice-l10n-de libreoffice-help-de
+```
 
+**Java 25 via SDKMAN (empfohlen für Entwickler):**
+```bash
+curl -s "https://get.sdkman.io" | bash
+sdk install java 25-tem
+```
+
+**Java 25 via apt (Temurin):**
+```bash
+# Adoptium-Repository einrichten (siehe https://adoptium.net/installation/linux/)
+sudo apt-get install temurin-25-jdk
+```
+
+**LibreOffice Java-Integration:**
+```bash
+sudo apt-get install libreoffice-java-common
+```
+
+---
+
+## macOS
+
+**Java 25 via SDKMAN:**
+```bash
+curl -s "https://get.sdkman.io" | bash
+sdk install java 25-tem
+```
+
+Oder Temurin-Installer herunterladen: https://adoptium.net/
+
+**LibreOffice:**
+https://de.libreoffice.org/download/libreoffice-fresh/
+
+Nach der Installation: LibreOffice → Einstellungen → LibreOffice → Erweitert → Java-Laufzeitumgebung auswählen.
+
+---
+
+## Java in LibreOffice konfigurieren
+
+Falls Java nicht automatisch erkannt wird:
+**Extras → Optionen → LibreOffice → Erweitert → Java-Optionen**
+Die installierte JRE/JDK auswählen und LibreOffice neu starten.

@@ -1,10 +1,15 @@
-[**Home**](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki)  
-[**Installation**](Installation)<br>
-[**Download**](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
-[**PetanqueTurnierManager.properties**](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/PetanqueTurnierManager.properties)<br>
-<br>
-**Turniersysteme**<br>
-[**Supermêlée**](Supermêlée)<br>
-<br>
-**Entwicklung**<br>
-[**Eclipse**](Entwicklungsumgebung)<br>
+**Einstieg**
+[Home](Home)
+[Installation](Installation)
+[Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)
+
+**Turniersysteme**
+[Supermêlée](Supermelee)
+[Schweizer System](Schweizer-System)
+[Liga](Liga)
+[Jeder gegen Jeden](Jeder-gegen-Jeden)
+
+**Referenz**
+[Konfiguration](Konfiguration)
+[Formeln](Formeln)
+[Entwicklungsumgebung](Entwicklungsumgebung)

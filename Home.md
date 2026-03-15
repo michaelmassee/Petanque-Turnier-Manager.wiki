@@ -1,31 +1,45 @@
 # Pétanque-Turnier-Manager
 
-die kostenfreie Open Source Boule Turnier Verwaltung, gebaut von einem Informatiker und Bouler für Bouler :1st_place_medal:.
+Die kostenfreie Open-Source Boule-Turnierverwaltung – gebaut von einem Informatiker und Bouler für Bouler.
 
-Einfache Erstellung und Verwaltung von Turnieren, offline.<br>
-Eine kostenfrei nutzbare [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.<br>
+Einfache Erstellung und Verwaltung von Turnieren, komplett offline.
+Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) Erweiterung/Extension.
 
-* Voller Zugriff auf alle generierten Tabellen.
-* Keine gesperrten Felder oder Tabellen.
-* Beliebig erweiterbar mit eigenen Auswertungen/Makros.
-* Plattform unabhängig. Linux/Windows/Mac
-* und das Beste, komplett kostenfrei.
+- Voller Zugriff auf alle generierten Tabellen
+- Keine gesperrten Felder oder Tabellen
+- Beliebig erweiterbar mit eigenen Auswertungen/Makros
+- Plattformunabhängig: Linux / Windows / macOS
+- Komplett kostenfrei
 
+[Installation](Installation) | [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)
 
-[Installation](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Installation)<br>
-[Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)<br>
+## Anforderungen
 
-![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/menue_eintrag.png)
+- **Java 25** (Temurin/Adoptium empfohlen)
+- **LibreOffice 25.x** (ab 7.x funktioniert ebenfalls)
+- Windows, Linux oder macOS
 
-# Turniersystem(e)
-* [Supermêlée](https://github.com/michaelmassee/Petanque-Turnier-Manager/wiki/Superm%C3%AAl%C3%A9e)<br>
-* Liga Verwaltung (in Arbeit)<br>
-* Jeder gegen Jeden (in Arbeit)<br>
-* Schweizer + AB-KO (in Arbeit)<br>
+## Turniersysteme
 
+| System | Status | Beschreibung |
+|---|---|---|
+| [Supermêlée](Supermelee) | ✓ vollständig | Individuelle Anmeldung, Teams werden neu gelost |
+| [Schweizer System](Schweizer-System) | ✓ vollständig | Paarungen nach Ranglistenposition |
+| [Liga](Liga) | ✓ vollständig | Vorab generierter Rundenspielplan |
+| [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✓ vollständig | Jedes Team spielt gegen jedes andere |
 
-***
-[![mhrunde](http://mhr.bc-linden.de/images/mhrunde/web-logo-260px.png)](http://mhr.bc-linden.de)
+## Alle Wiki-Seiten
 
-![](https://github.com/michaelmassee/Petanque-Turnier-Manager/blob/master/doku/images/libreoffice-logo.png)
+**Einstieg**
+- [Installation](Installation)
 
+**Turniersysteme**
+- [Supermêlée](Supermelee)
+- [Schweizer System](Schweizer-System)
+- [Liga](Liga)
+- [Jeder gegen Jeden](Jeder-gegen-Jeden)
+
+**Referenz**
+- [Konfiguration](Konfiguration)
+- [Formeln](Formeln)
+- [Entwicklungsumgebung](Entwicklungsumgebung)
