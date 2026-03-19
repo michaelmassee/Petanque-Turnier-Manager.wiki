@@ -8,6 +8,7 @@
 [Schweizer System](Schweizer-System)
 [Liga](Liga)
 [Jeder gegen Jeden](Jeder-gegen-Jeden)
+[K.-O.-System](KO-System)
 
 **Referenz**
 [Konfiguration](Konfiguration)

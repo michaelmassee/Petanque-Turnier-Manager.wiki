@@ -27,6 +27,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 | [Schweizer System](Schweizer-System) | ✓ vollständig | Paarungen nach Ranglistenposition |
 | [Liga](Liga) | ✓ vollständig | Vorab generierter Rundenspielplan |
 | [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✓ vollständig | Jedes Team spielt gegen jedes andere |
+| [K.-O.-System](KO-System) | ✓ vollständig | Direktausscheidung mit Turnierbaum und Cadrage |
 
 ## Alle Wiki-Seiten
 
@@ -38,6 +39,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Schweizer System](Schweizer-System)
 - [Liga](Liga)
 - [Jeder gegen Jeden](Jeder-gegen-Jeden)
+- [K.-O.-System](KO-System)
 
 **Referenz**
 - [Konfiguration](Konfiguration)
