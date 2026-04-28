@@ -24,6 +24,7 @@
 
 **Referenz**
 [Turnieransicht](Turnieransicht)
+[Sidebar](Sidebar)
 [Konfiguration](Konfiguration)
 [Webserver](Webserver)
 [Formeln](Formeln)

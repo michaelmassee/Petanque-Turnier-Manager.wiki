@@ -59,6 +59,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 
 **Referenz**
 - [Turnieransicht](Turnieransicht)
+- [Sidebar](Sidebar)
 - [Konfiguration](Konfiguration)
 - [Webserver](Webserver)
 - [Formeln](Formeln)
