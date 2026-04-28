@@ -45,16 +45,20 @@ Rangliste sortiert nach:
 1. **Wertungspunkte** (gesamt)
 2. **Punktedifferenz** (bei Gleichstand)
 
-## Empfohlene Teilnehmerzahl
-
-Ab 8 Teams. Besonders geeignet für 16–64 Teams.
-
 ## Menü-Workflow
 
 | Menüpunkt | Beschreibung |
 |---|---|
-| Start | Neues Turnier anlegen |
-| Neue Meldeliste | Meldeliste anlegen |
-| Neue Spielrunde | Nächste Runde generieren |
-| Rangliste | Rangliste erstellen |
-| Rangliste sortieren | Rangliste nach Wertungspunkten sortieren |
+| Start (neues Turnier) | Neues Turnier anlegen |
+| Meldeliste Aktualisieren | Einträge bearbeiten |
+| Teilnehmer | Teilnehmerliste anzeigen |
+| Nächste Spielrunde | Nächste Runde generieren |
+| Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
+| Rangliste | Rangliste nach Wertungspunkten erstellen |
+
+## Konfiguration
+
+| Option | Typ | Beschreibung |
+|---|---|---|
+| Anzahl Runden | Ganzzahl | Gesamtanzahl der Spielrunden (bestimmt den Siegaufschlag) |
+| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |

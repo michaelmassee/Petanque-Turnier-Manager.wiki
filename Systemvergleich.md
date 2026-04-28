@@ -1,5 +1,26 @@
 # Systemvergleich
 
+## Implementierungsstand
+
+| System | Status | Java-Package |
+|---|---|---|
+| [Supermêlée](Supermelee) | ✅ Implementiert | `supermelee/` |
+| [Liga](Liga) | ✅ Implementiert | `liga/` |
+| [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✅ Implementiert | `jedergegenjeden/` |
+| [Schweizer System](Schweizer-System) | ✅ Implementiert | `schweizer/` |
+| [K.O.-System](KO-System) | ✅ Implementiert | `ko/` |
+| [Maastrichter System](Maastrichter-System) | ✅ Implementiert | `maastrichter/` |
+| [Poule-A/B](Poule-AB) | ✅ Implementiert | `poule/` |
+| [Kaskaden-KO](Kaskaden-KO) | ✅ Implementiert | `kaskade/` |
+| [Formule X](Formule-X) | ✅ Implementiert | `formulex/` |
+| [Trip-Tête](Trip-Tete) | ❌ Nicht implementiert | — |
+| [Kölner Sextet](Koelner-Sextet) | ❌ Nicht implementiert | — |
+| [Dänisches System](Daenisches-System) | ❌ Nicht implementiert | — |
+| [Monrad-System](Monrad-System) | ❌ Nicht implementiert | — |
+| [Tête-Series](Tete-Series) | ❌ Nicht implementiert | — |
+| [Crazy-Mêlée](Crazy-Melee) | ❌ Nicht implementiert | — |
+| [Arena-Pétanque](Arena-Petanque) | ❌ Nicht implementiert | — |
+
 ## Übersicht aller Turniersysteme
 
 | System | Typ | Ausscheiden | Team/Einzel |
@@ -28,6 +49,8 @@
 | System | Fairness |
 |---|---|
 | Schweizer System | ⭐⭐⭐⭐⭐ |
+| Jeder gegen Jeden | ⭐⭐⭐⭐⭐ |
+| Liga | ⭐⭐⭐⭐⭐ |
 | Maastrichter System | ⭐⭐⭐⭐ |
 | Kaskaden-KO | ⭐⭐⭐⭐ |
 | Monrad-System | ⭐⭐⭐⭐ |
@@ -42,29 +65,14 @@
 | K.O.-System | ⭐ |
 | Arena-Pétanque | ⭐ |
 
-## Garantierte Spiele pro Team
-
-| System | Mindest-Spiele |
-|---|---|
-| Jeder gegen Jeden | n−1 (alle Begegnungen) |
-| Kölner Sextet | 6 |
-| Trip-Tête | abhängig von Rundenanzahl |
-| Schweizer / Monrad / Dänisch / Formule X | = Rundenanzahl |
-| Supermêlée / Crazy-Mêlée | = Rundenanzahl |
-| Poule-A/B | 3–4 (Vorrunde + KO) |
-| Maastrichter System | 3+ (Schweizer) + KO |
-| Kaskaden-KO | 2–4 je nach Tiefe |
-| K.O.-System | 1 (erstes Ausscheiden) |
-| Arena-Pétanque | 1 (KO-Modus) |
-
 ## Empfehlung nach Turniergröße
 
 | Teams | Empfohlene Systeme |
 |---|---|
-| 4–12 | Jeder gegen Jeden, KO-System |
-| 8–20 | Schweizer System, Monrad, Dänisch |
-| 12–40 | Poule-A/B, Maastrichter, Formule X |
+| 4–12 | Jeder gegen Jeden, K.O.-System |
+| 8–20 | Schweizer System, Formule X |
+| 12–40 | Poule-A/B, Maastrichter, Kaskaden-KO |
 | 20–60 | Maastrichter, Schweizer, Kaskaden-KO |
 | 20–100+ | Supermêlée, Formule X |
-| beliebig (Spaß) | Crazy-Mêlée |
-| 1 Bahn (Show) | Arena-Pétanque |
+| beliebig (Spaß) | Crazy-Mêlée *(nicht implementiert)* |
+| 1 Bahn (Show) | Arena-Pétanque *(nicht implementiert)* |

@@ -1,5 +1,7 @@
 # Monrad-System
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Das Monrad-System ist ein nicht-ausscheidendes Rundensystem aus dem Schachsport Skandinaviens. Es ist eng verwandt mit dem [Schweizer System](Schweizer-System), verwendet jedoch eine **streng lineare Paarung** statt Scoregruppen.

@@ -24,7 +24,7 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 
 | Menüpunkt | Beschreibung |
 |---|---|
-| Start | Neues Turnier anlegen (neue Meldeliste erstellen) |
+| Start (neues Turnier) | Neue Meldeliste erstellen |
 | Meldeliste aktualisieren | Einträge in der Meldeliste bearbeiten |
 | Anmeldungen | Anmeldungen verwalten |
 | Teilnehmer | Teilnehmerliste anzeigen |
@@ -36,7 +36,9 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Nächster Spieltag | Neuen Spieltag beginnen |
 | Endrangliste | Gesamtrangliste generieren |
 | Endrangliste sortieren | Gesamtrangliste sortieren |
-| Spieltag prüfen | Daten validieren |
+| Team-Paarungen | Bisherige Team-Paarungen anzeigen |
+| Spieltag prüfen | Spieltagdaten validieren |
+| Rangliste prüfen | Ranglistendaten validieren |
 
 ## Konfiguration
 

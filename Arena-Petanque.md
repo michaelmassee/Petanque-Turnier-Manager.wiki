@@ -1,5 +1,7 @@
 # Arena-Pétanque
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Arena-Pétanque ist ein modernes, publikumsorientiertes Event-Format. Es kombiniert klassisches Pétanque mit Show-Sport, Zeitdruck und Fernsehtauglichkeit. Gespielt wird auf einer einzelnen zentralen Bahn, umgeben von Zuschauern.

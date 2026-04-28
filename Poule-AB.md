@@ -47,18 +47,22 @@ Differenz  = Teamanzahl − Ziel
 Cadrage    = 2 × Differenz Teams spielen eine Ausscheidungsrunde
 ```
 
-Beispiele:
-- 6 Teams → Cadrage auf 4 (4 Teams spielen, 2 haben Freilos)
-- 10 Teams → Cadrage auf 8 (4 Teams spielen Cadrage)
-- 14 Teams → Cadrage auf 8 (12 Teams spielen Cadrage)
-
 ## Menü-Workflow
 
 | Menüpunkt | Beschreibung |
 |---|---|
-| Start | Neues Turnier anlegen |
-| Neue Meldeliste | Meldeliste anlegen |
-| Meldeliste aktualisieren | Einträge bearbeiten |
-| Poule-Phase | Poules generieren und spielen |
-| A/B-KO-Phase | K.O.-Baum aufstellen |
-| Rangliste | Gesamtrangliste erstellen |
+| Start (neues Turnier) | Neues Turnier anlegen |
+| Neue Meldeliste | Meldeliste erstellen |
+| Meldeliste Aktualisieren | Einträge bearbeiten |
+| Teilnehmer | Teilnehmerliste anzeigen |
+| Vorrunde erstellen | Poule-Vorrunde generieren |
+| Poule Spielpläne erstellen | Spielpläne für alle Poules erstellen |
+| Rangliste Vorrunde | Rangliste nach der Vorrunde erstellen |
+| KO-Runden erstellen | A/B-K.O.-Bäume aufstellen |
+
+## Konfiguration
+
+| Option | Typ | Beschreibung |
+|---|---|---|
+| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |
+| Spielplan mit Bahnspalte | J/N | Leere Bahnspalte im Spielplan anzeigen |

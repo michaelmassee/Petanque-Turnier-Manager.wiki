@@ -2,11 +2,11 @@
 
 ## Grundkonzept
 
-Das Kaskaden-K.O.-System ist ein erweitertes ABCD-K.O.-Format. Teams scheiden nach einer Niederlage nicht sofort aus, sondern „fallen" in tiefer liegende Consolante-Felder. Das System kann beliebig viele Ebenen haben (A, B, C, D, E, F …).
+Das Kaskaden-K.O.-System ist ein erweitertes ABCD-K.O.-Format. Teams scheiden nach einer Niederlage nicht sofort aus, sondern „fallen" in tiefer liegende Consolante-Felder. Das System kann bis zu H-Felder haben (A, B, C, D, E, F, G, H), abhängig von der konfigurierten Anzahl der Kaskaden-Runden.
 
 Ziel: Kein frühzeitiges Ausscheiden, klare Leistungsgruppen, viele garantierte Spiele.
 
-## Grundstruktur (2 Kaskaden-Runden)
+## Grundstruktur
 
 **Runde 1 – A/C-Trennung:**
 - Gewinner → A-Ebene
@@ -16,38 +16,36 @@ Ziel: Kein frühzeitiges Ausscheiden, klare Leistungsgruppen, viele garantierte 
 - A-Gewinner bleiben in A, A-Verlierer → B
 - C-Gewinner bleiben in C, C-Verlierer → D
 
-Ergebnis: 4 Turnierfelder (A, B, C, D) — identisch zum klassischen ABCD-System.
+Ergebnis nach 2 Kaskaden-Runden: 4 Turnierfelder (A, B, C, D).
 
-## Erweiterte Kaskaden (E/F/G/H …)
-
-Ab Runde 3 kann das System beliebig vertieft werden:
-
-| Runde | Neue Felder |
-|---|---|
-| 1 | A, C |
-| 2 | A, B, C, D |
-| 3 | A, B, C, D, E, F, G, H |
-
-Die Kaskade stoppt, wenn jedes Team die gewünschte Mindestanzahl an Spielen erreicht hat. Dann spielen alle aktiven Felder K.O. bis zum Sieger.
+**Runde 3 und mehr:** Jede weitere Kaskaden-Runde verdoppelt die Anzahl der Felder (bis max. H bei 3 Runden → 8 Felder).
 
 ## Garantierte Spielanzahl
 
-| Kaskaden-Tiefe | Mindest-Spiele pro Team |
-|---|---|
-| 1 Runde (AB) | 2 |
-| 2 Runden (ABCD) | 3 |
-| 3 Runden (ABCDEFGH) | 4 |
+| Kaskaden-Runden | Felder | Mindest-Spiele pro Team |
+|---|---|---|
+| 1 | A, B | 2 |
+| 2 | A–D | 3 |
+| 3 | A–H | 4 |
 
 ## Cadrage
 
-Wie beim [K.O.-System](KO-System): Falls ein Feld keine Zweierpotenz ergibt, wird eine Cadrage gespielt.
+Falls ein K.O.-Feld keine Zweierpotenz ergibt, wird eine Cadrage gespielt (gleiche Logik wie [K.O.-System](KO-System)).
 
 ## Menü-Workflow
 
 | Menüpunkt | Beschreibung |
 |---|---|
-| Start | Neues Turnier anlegen |
-| Neue Meldeliste | Meldeliste anlegen |
-| Neue Kaskaden-Runde | Nächste Kaskaden-Runde generieren |
-| KO-Phase | K.O.-Felder aufstellen |
-| Rangliste | Gesamtrangliste erstellen |
+| Start (neues Turnier) | Neues Turnier anlegen |
+| Meldeliste Aktualisieren | Einträge bearbeiten |
+| Teilnehmer | Teilnehmerliste anzeigen |
+| Neue Kaskadenrunde | Nächste Kaskaden-Runde generieren |
+| Aktuelle Runde neu erstellen | Aktuelle Runde neu generieren |
+| KO-Felder erstellen | K.O.-Felder (A/B/C/D…) aufstellen |
+
+## Konfiguration
+
+| Option | Typ | Beschreibung |
+|---|---|---|
+| Kaskaden-Modus | Ganzzahl | Anzahl der Kaskaden-Runden (1=AB, 2=ABCD, 3=ABCDEFGH) |
+| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |

@@ -1,5 +1,7 @@
 # Crazy-Mêlée
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Die Crazy-Mêlée ist ein Spaß- und Freizeit-Turnierformat mit maximaler Durchmischung. Teams und Partner werden in jeder Runde neu ausgelost. Im Vordergrund steht der soziale Charakter — nicht der Wettkampf.

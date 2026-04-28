@@ -1,5 +1,7 @@
 # Dänisches System
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Das Dänische System ist ein Rundensystem ohne Ausscheiden. Es ähnelt dem [Schweizer System](Schweizer-System), unterscheidet sich jedoch in einem wesentlichen Punkt: **Rematches (Wiederbegegnungen) sind erlaubt**.

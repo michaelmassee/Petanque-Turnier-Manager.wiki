@@ -1,5 +1,7 @@
 # Kölner Sextet
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Das Kölner Sextet ist ein traditionsreiches Boule-Turniersystem, das seit **1989** jährlich an Fronleichnam im Kölner Friedenspark ausgetragen wird. Es wurde von Hartmut Zänder entwickelt.

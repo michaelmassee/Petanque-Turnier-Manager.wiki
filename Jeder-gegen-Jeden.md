@@ -18,8 +18,9 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 
 | Menüpunkt | Beschreibung |
 |---|---|
-| Start | Neues Turnier anlegen (neue Meldeliste erstellen) |
+| Start (neues Turnier) | Neue Meldeliste erstellen |
 | Meldeliste aktualisieren | Einträge bearbeiten |
+| Teilnehmer | Teilnehmerliste anzeigen |
 | Spielplan | Spielplan generieren |
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |

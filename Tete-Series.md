@@ -1,5 +1,7 @@
 # Tête-Series
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Die Tête-Series ist ein Rundenturniersystem, das ausschließlich auf der **Tête-à-tête**-Disziplin (Einzel) basiert. Es ist das Einzel-Äquivalent zu Schweizer oder Monrad-Systemen — jeder Spieler absolviert mehrere Einzelpartien, niemand scheidet aus.

@@ -1,5 +1,7 @@
 # Trip-Tête / Trio
 
+> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+
 ## Grundkonzept
 
 Das Trip-Tête-System (auch *Trio* oder *Mini-Mannschaft*) ist ein Turniermodus, bei dem ein **Team aus 3 Spielern** in drei Disziplinen gegen ein gegnerisches Team antritt:
