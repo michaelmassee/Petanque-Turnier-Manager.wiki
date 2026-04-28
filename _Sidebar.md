@@ -23,6 +23,7 @@
 [Systemvergleich](Systemvergleich)
 
 **Referenz**
+[Turnieransicht](Turnieransicht)
 [Konfiguration](Konfiguration)
 [Webserver](Webserver)
 [Formeln](Formeln)
