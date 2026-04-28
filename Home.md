@@ -28,6 +28,10 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 | [Liga](Liga) | ✓ vollständig | Vorab generierter Rundenspielplan |
 | [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✓ vollständig | Jedes Team spielt gegen jedes andere |
 | [K.-O.-System](KO-System) | ✓ vollständig | Direktausscheidung mit Turnierbaum und Cadrage |
+| [Maastrichter System](Maastrichter-System) | ✓ vollständig | Schweizer Vorrunde + ABCD-K.O.-Felder |
+| [Poule-A/B](Poule-AB) | ✓ vollständig | Vorrunde in Poules + A/B-K.O.-Turnier |
+| [Kaskaden-K.O.](Kaskaden-KO) | ✓ vollständig | Mehrstufiges KO mit A–H-Feldern |
+| [Formule X](Formule-X) | ✓ vollständig | Rundensystem mit Wertungspunkten |
 
 ## Alle Wiki-Seiten
 
@@ -40,8 +44,21 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Liga](Liga)
 - [Jeder gegen Jeden](Jeder-gegen-Jeden)
 - [K.-O.-System](KO-System)
+- [Maastrichter System](Maastrichter-System)
+- [Poule-A/B](Poule-AB)
+- [Kaskaden-K.O.](Kaskaden-KO)
+- [Formule X](Formule-X)
+- [Trip-Tête / Trio](Trip-Tete)
+- [Kölner Sextet](Koelner-Sextet)
+- [Dänisches System](Daenisches-System)
+- [Monrad-System](Monrad-System)
+- [Tête-Series](Tete-Series)
+- [Crazy-Mêlée](Crazy-Melee)
+- [Arena-Pétanque](Arena-Petanque)
+- [Systemvergleich](Systemvergleich)
 
 **Referenz**
+- [Turnieransicht](Turnieransicht)
 - [Konfiguration](Konfiguration)
 - [Webserver](Webserver)
 - [Formeln](Formeln)
