@@ -60,9 +60,28 @@ Cadrage    = 2 × Differenz Teams spielen eine Ausscheidungsrunde
 | Rangliste Vorrunde | Rangliste nach der Vorrunde erstellen |
 | KO-Runden erstellen | A/B-K.O.-Bäume aufstellen |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und Teams erfassen.
+2. **Meldeliste Aktualisieren** ausführen, wenn Teams geändert wurden.
+3. **Vorrunde erstellen** erzeugt die Poule-Zuordnung.
+4. **Poule Spielpläne erstellen** erzeugt die Spiele je Poule.
+5. Vorrundenergebnisse in den Poule-Spielplänen eintragen.
+6. **Rangliste Vorrunde** berechnen. Sie entscheidet, welche Teams in A oder B weiterspielen.
+7. **KO-Runden erstellen** erzeugt die A/B-K.O.-Bäume inklusive Cadrage, falls nötig.
+
+Die K.O.-Runden sollten erst erstellt werden, wenn alle Vorrundenergebnisse vollständig sind.
+
 ## Konfiguration
 
-| Option | Typ | Beschreibung |
-|---|---|---|
-| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |
-| Spielplan mit Bahnspalte | J/N | Leere Bahnspalte im Spielplan anzeigen |
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
+| Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Spielplan Bahnspalte | Auswahl | N | Leere Bahnspalte im Poule-Spielplan anzeigen |
+| Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste |
+| Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste |
+| Tab-Farbe Poule-Vorrunde | Farbe | Systemfarbe | Tabellenreiter der Poule-Vorrunde |
+| Tab-Farbe Poule-Vorrunden-Rangliste | Farbe | Systemfarbe | Tabellenreiter der Vorrunden-Rangliste |
+| Turnierbaum Farben | Farbe | Standardfarben | Farben der späteren A/B-K.O.-Bäume |

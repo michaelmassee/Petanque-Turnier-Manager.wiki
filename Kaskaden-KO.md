@@ -43,9 +43,29 @@ Falls ein K.O.-Feld keine Zweierpotenz ergibt, wird eine Cadrage gespielt (gleic
 | Aktuelle Runde neu erstellen | Aktuelle Runde neu generieren |
 | KO-Felder erstellen | K.O.-Felder (A/B/C/D…) aufstellen |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und Teams in der Meldeliste erfassen.
+2. **Meldeliste Aktualisieren** ausführen.
+3. **Neue Kaskadenrunde** erzeugen, Ergebnisse eintragen und die nächste Kaskadenrunde erzeugen.
+4. Dies bis zur konfigurierten Anzahl Kaskadenrunden wiederholen.
+5. Danach **KO-Felder erstellen** ausführen. Die Teams werden abhängig von Sieg/Niederlage in A, B, C, D usw. einsortiert.
+6. Ergebnisse in den erzeugten K.O.-Feldern eintragen.
+
+**Aktuelle Runde neu erstellen** ersetzt die aktuelle Kaskadenrunde und sollte nur vor Spielbeginn genutzt werden.
+
 ## Konfiguration
 
-| Option | Typ | Beschreibung |
-|---|---|---|
-| Kaskaden-Modus | Ganzzahl | Anzahl der Kaskaden-Runden (1=AB, 2=ABCD, 3=ABCDEFGH) |
-| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Kaskaden Anzahl | Auswahl | 2 | Anzahl der Kaskaden-Runden (2=ABCD, 3=ABCDEFGH) |
+| Meldeliste Formation | Auswahl | DOUBLETTE | TETE / DOUBLETTE / TRIPLETTE |
+| Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
+| Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freispiel |
+| Aktive Kaskadenrunde | Integer | 0 | Interner Fortschrittswert der aktuellen Kaskadenrunde |
+| KO-Felder erstellt | Text | N | Interner Status, ob die K.O.-Felder bereits erzeugt wurden |
+| Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Ausdrucke |
+
+Die Kaskaden-K.O.-Konfiguration nutzt zusätzlich die allgemeinen Farben sowie die K.O.-Turnierbaumfarben aus [K.O.-System](KO-System).

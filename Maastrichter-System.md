@@ -37,12 +37,31 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 | Finalrunden erstellen | K.O.-Felder (A/B/C/D) aufstellen |
 | Teilnehmerliste | Teilnehmerliste anzeigen |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und Teams in die Meldeliste eintragen.
+2. **Meldeliste Aktualisieren** ausführen, bevor die erste Vorrunde erstellt wird.
+3. **Neue Vorrunde** erzeugen, Ergebnisse eintragen und danach **Vorrunden-Rangliste** berechnen.
+4. Schritt 3 bis zur konfigurierten Anzahl Vorrunden wiederholen.
+5. Nach der letzten Vorrunde **Finalrunden erstellen** ausführen. PTM teilt die Teams nach Gruppen-Modus in Finalfelder ein und erzeugt K.O.-Bäume.
+6. Ergebnisse in den Finalfeldern eintragen.
+
+Die Finalrunden sollten erst erstellt werden, wenn alle Vorrundenergebnisse vollständig eingetragen und die Vorrunden-Rangliste aktuell ist.
+
 ## Konfiguration
 
-| Option | Typ | Beschreibung |
-|---|---|---|
-| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |
-| Spielplan Team Anzeige | Auswahl | NR=Nummer, NAME=Name |
-| Spielrunde Spielbahn | Auswahl | X=keine, L=leer, N=nummeriert, R=zufällig |
-| Schweizer Ranking Modus | Auswahl | Mit Buchholz / Ohne Buchholz |
-| KO Gruppen-Größe | Ganzzahl | Maximale Teamanzahl pro Finalfeld |
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Anzahl Vorrunden | Integer | 3 | Anzahl Schweizer Vorrunden vor der Finalphase |
+| Gruppen-Modus | Auswahl | Nach Gruppengröße | Finalfelder gleichmäßig nach Größe oder alternativ nach Siegen bilden |
+| Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
+| Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in der Vorrunde |
+| Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Schweizer Ranking Modus | Auswahl | Mit Buchholz | Mit Buchholz / Ohne Buchholz |
+| Turnierbaum Gruppen Größe | Auswahl | 16 | Maximale Teamanzahl pro Finalfeld |
+| Turnierbaum Min. letzte Gruppe | Auswahl | 4 | Mindestgröße für ein eigenständiges Restfeld |
+| Spielbaum Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in den Finalfeldern |
+| Spielbaum Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Spielbaum Spiel um Platz 3 | Auswahl | N | Kleines Finale anzeigen |

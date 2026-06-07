@@ -40,6 +40,19 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |
 
+## Bedienung in der Praxis
+
+1. **Start** ausführen und Formation, Teamnamen/Vereinsnamen und Ranglistenmodus festlegen.
+2. Teams in die Meldeliste eintragen.
+3. **Meldeliste aktualisieren** ausführen, wenn Teams geändert wurden.
+4. **Neue Spielrunde** erzeugen. Runde 1 wird gelost, spätere Runden werden nach aktueller Rangliste gepaart.
+5. Ergebnisse in der Spielrunden-Tabelle eintragen.
+6. **Rangliste** berechnen. Diese Rangliste ist die Grundlage für die nächste Spielrunde.
+7. Schritte 4 bis 6 bis zur gewünschten Rundenzahl wiederholen.
+8. Zum Abschluss **Rangliste sortieren** ausführen.
+
+**Spielrunde neu auslosen** sollte nur genutzt werden, solange die aktuelle Runde noch nicht gespielt wurde.
+
 ## Konfiguration
 
 | Option | Typ | Standard | Beschreibung |
@@ -50,6 +63,10 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Spielplan Team Anzeige | Auswahl | NR | NR=Nummer, NAME=Name |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
 | Schweizer Ranking Modus | Auswahl | — | Mit Buchholz / Ohne Buchholz |
+| Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freilos |
+| Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freilos |
+| Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |
+| Spielrunde Hintergrund/Header | Farbe | Standardfarben | Farben der Spielrundenblätter |
 
 ## Paarungsregeln
 

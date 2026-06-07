@@ -56,9 +56,29 @@ Rangliste sortiert nach:
 | Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
 | Rangliste | Rangliste nach Wertungspunkten erstellen |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und Teams eintragen.
+2. **Meldeliste Aktualisieren** ausführen, wenn Teams geändert wurden.
+3. **Nächste Spielrunde** erzeugen. Runde 1 wird frei gelost.
+4. Ergebnisse eintragen und **Rangliste** berechnen.
+5. Ab Runde 2 erzeugt **Nächste Spielrunde** Paarungen nach Ranglistenplatz; Rematches werden soweit möglich vermieden.
+6. Schritte 4 und 5 bis zur konfigurierten Anzahl Runden wiederholen.
+
+**Aktuelle Spielrunde aktualisieren** berechnet die aktuelle Runde neu. Das ist für Korrekturen vor Spielbeginn gedacht.
+
 ## Konfiguration
 
-| Option | Typ | Beschreibung |
-|---|---|---|
-| Anzahl Runden | Ganzzahl | Gesamtanzahl der Spielrunden (bestimmt den Siegaufschlag) |
-| Meldeliste Formation | Auswahl | TETE / DOUBLETTE / TRIPLETTE |
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Anzahl Runden | Ganzzahl | 4 | Gesamtanzahl der Spielrunden; bestimmt den Siegaufschlag |
+| Spielrunde | Ganzzahl | 1 | Aktuelle Runde |
+| Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
+| Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
+| Freispiel Punkte - | Integer | 0 | Minuspunkte für ein Freispiel |
+| Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |
+| Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste |
+| Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste |

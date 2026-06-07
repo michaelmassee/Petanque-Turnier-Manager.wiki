@@ -15,6 +15,18 @@ Diese Datei kann auch über das Menü **PétTurnMngr → Info → Plugin Konfigu
 
 ---
 
+## Ebenen der Konfiguration
+
+PTM unterscheidet drei Arten von Einstellungen:
+
+| Ebene | Speicherort | Gilt für | Typische Beispiele |
+|---|---|---|---|
+| Globale Plugin-Einstellungen | `~/.petanqueTurnierManager.properties` | Alle PTM-Dokumente dieses Benutzers | Backup, Autosave, Log-Level |
+| Turnier-Konfiguration | Konfigurationsblatt im aktuellen Calc-Dokument | Nur das geöffnete Turnier | Formation, Rundenzahl, Spielbahnspalte, Farben |
+| Dokumenteigenschaften | LibreOffice UserDefinedProperties | Internes Speichern von Statuswerten | Aktives Turniersystem, aktuelle Runde, aktuelle Spieltage |
+
+Die Turnier-Konfiguration wird beim Anlegen eines Turniers automatisch erstellt. Änderungen im Konfigurationsblatt gelten für spätere Generatorläufe; bereits erzeugte Spielrunden oder Spielpläne werden dadurch nicht automatisch neu aufgebaut.
+
 ## Konfigurationsmenü
 
 Das Konfigurationsmenü ist über **PétTurnMngr → Konfiguration** erreichbar:
@@ -26,9 +38,21 @@ Das Konfigurationsmenü ist über **PétTurnMngr → Konfiguration** erreichbar:
 | Farben | Hintergrundfarben der Tabellen anpassen |
 | Update Dokument Plugin-Version | Versionsstempel im Dokument aktualisieren |
 
+## Bedienung
+
+1. Ein PTM-Turnier öffnen oder neu anlegen.
+2. **PétTurnMngr → Konfiguration → Turnier** öffnen.
+3. Gewünschte Werte ändern. Auswahlfelder sollten nur mit den angebotenen Werten belegt werden.
+4. Konfigurationsblatt verlassen und die betroffene Aktion erneut ausführen, z. B. Meldeliste aktualisieren, neue Spielrunde erzeugen oder Rangliste neu berechnen.
+5. Bei Layoutänderungen wie Farben oder Kopf-/Fußzeilen kann es nötig sein, das jeweilige Sheet neu zu erzeugen oder zu aktualisieren.
+
+Statuswerte wie „aktuelle Runde" oder „aktive Kaskadenrunde" sollten nur manuell geändert werden, wenn ein beschädigtes Dokument repariert wird.
+
 ---
 
 ## Allgemeine Optionen (alle Turniersysteme)
+
+Diese Optionen werden von den meisten implementierten Turniersystemen geerbt. Einzelne Systeme können zusätzliche Optionen haben oder einzelne Optionen nicht nutzen.
 
 ### Farben
 
@@ -43,14 +67,56 @@ Das Konfigurationsmenü ist über **PétTurnMngr → Konfiguration** erreichbar:
 | Spielrunde Hintergrund Gerade | Hintergrundfarbe der geraden Zeilen in der Spielrunde |
 | Spielrunde Hintergrund Ungerade | Hintergrundfarbe der ungeraden Zeilen in der Spielrunde |
 | Spielrunde Header | Hintergrundfarbe der Kopfzeile in der Spielrunde |
+| Tab-Farbe Meldeliste | Farbe des Tabellenreiters der Meldeliste |
+| Tab-Farbe Teilnehmer | Farbe des Tabellenreiters der Teilnehmerliste |
+| Tab-Farbe Spielrunde | Farbe der Spielrunden-/Spielplan-Tabellen |
+| Tab-Farbe Rangliste | Farbe der Ranglisten-Tabellen |
+| Tab-Farbe Direktvergleich | Farbe der Direktvergleichs-Tabelle |
+
+### Kopf- und Fußzeilen
+
+| Option | Typ | Beschreibung |
+|---|---|---|
+| Kopfzeile Links | Text | Linker Kopfzeilentext für systembezogene Ausdrucke |
+| Kopfzeile Mitte | Text | Mittlerer Kopfzeilentext für systembezogene Ausdrucke |
+| Kopfzeile Rechts | Text | Rechter Kopfzeilentext für systembezogene Ausdrucke |
+| Fußzeile links | Text | Linker Fußzeilentext auf allgemeinen Blättern |
+| Fußzeile mitte | Text | Mittlerer Fußzeilentext auf allgemeinen Blättern |
+
+### Meldelisten und Teilnehmerlisten
+
+| Option | Typ | Beschreibung |
+|---|---|---|
+| Meldeliste Formation | Auswahl | Teamgröße: TETE, DOUBLETTE oder TRIPLETTE |
+| Meldeliste Teamname | J/N | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Vereinsname | J/N | Vereins-/Clubspalten in der Meldeliste anzeigen |
+| Check-in-Liste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |
+| Teilnehmerliste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |
+| Anz. Teilnehmer in Spalte | Integer | Maximale Anzahl Teilnehmer pro Spalte in Teilnehmer-/Check-in-Listen |
 
 ### Weitere Optionen
 
 | Option | Typ | Beschreibung |
 |---|---|---|
 | Zeige Arbeitsspalten | Boolean | Interne Hilfsspalten einblenden (für Debugging) |
-| Fußzeile links | Text | Linker Fußzeilentext (auf allen Blättern) |
-| Fußzeile mitte | Text | Mittlerer Fußzeilentext |
+| Editierbare Felder hervorheben | Boolean | Eingabefelder farblich markieren |
+
+## Turnierspezifische Optionen
+
+Die vollständigen Einstelltabellen stehen auf den jeweiligen Systemseiten:
+
+| System | Dokumentation |
+|---|---|
+| Supermêlée | [Supermelee](Supermelee#konfiguration) |
+| Liga | [Liga](Liga#konfiguration) |
+| Jeder gegen Jeden | [Jeder-gegen-Jeden](Jeder-gegen-Jeden#konfiguration) |
+| Schweizer System | [Schweizer-System](Schweizer-System#konfiguration) |
+| K.-O.-System | [KO-System](KO-System#konfiguration) |
+| Maastrichter System | [Maastrichter-System](Maastrichter-System#konfiguration) |
+| Poule-A/B | [Poule-AB](Poule-AB#konfiguration) |
+| Kaskaden-K.O. | [Kaskaden-KO](Kaskaden-KO#konfiguration) |
+| Formule X | [Formule-X](Formule-X#konfiguration) |
+| Trip-Tête | [Trip-Tete](Trip-Tete#konfiguration) |
 
 ---
 

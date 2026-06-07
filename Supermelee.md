@@ -40,6 +40,19 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Spieltag prüfen | Spieltagdaten validieren |
 | Rangliste prüfen | Ranglistendaten validieren |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und die Meldeliste anlegen.
+2. Spieler eintragen. Pro Spieler können Name, Verein, Setzposition und Anwesenheitsstatus gepflegt werden.
+3. Bei Bedarf **Meldeliste aktualisieren** ausführen, damit Sortierung, Formeln und Formatierung konsistent sind.
+4. Vor jeder Runde prüfen, welche Spieler aktiv teilnehmen. Flexible Ein- und Ausstiege werden über die Meldeliste abgebildet.
+5. **Neue Spielrunde** erzeugen. PTM lost Teams und Gegner nach Modus, Setzpositionen und bisherigen Paarungen aus.
+6. Ergebnisse direkt in der Spielrunden-Tabelle eintragen.
+7. **Spieltag Rangliste** berechnen und bei Bedarf sortieren.
+8. Nach der letzten Runde eines Tages entweder **Nächster Spieltag** starten oder die **Endrangliste** erzeugen.
+
+**Spielrunde neu auslosen** ersetzt die aktuelle Runde. Diese Funktion sollte nur genutzt werden, solange noch keine Ergebnisse der Runde feststehen.
+
 ## Konfiguration
 
 Die Konfiguration erfolgt über **PétTurnMngr → Konfiguration → Turnier**.
@@ -53,8 +66,23 @@ Die Konfiguration erfolgt über **PétTurnMngr → Konfiguration → Turnier**.
 | Setzpositionen beachten | Boolean | true | Setzpositionen aus Meldeliste berücksichtigen |
 | Spielrunde Plan | Boolean | false | Rundenplan mit jeder Runde erstellen |
 | Anzahl gespielte Spieltage | Integer | 99 | Anz. vergangener Spieltage für Paarungsberechnung |
+| Anz. Spieler in Spalte | Integer | 30 | Maximale Spielerzahl je Spalte im Spielrundenplan |
+| Neu Auslosen ab Runde | Integer | 0 | Ab dieser Runde werden Paarungen bei Bedarf neu aufgebaut |
+| Gleiche Paarungen | Boolean | false | Nachfrage/Prüfung bei wiederholten Paarungen |
+| Spielrunde, Spieltag in 1. Kopfzeile | Boolean | false | Spieltag/Runde in der ersten Kopfzeile ausgeben |
+| Spieltagrangliste Rundensummen anzeigen | Boolean | true | Rundensummen in der Tagesrangliste anzeigen |
 | Endrangliste Sortiermodus | Auswahl | D | D=Standard, T=nach Spielanzahl |
 | Kopfzeile Spieltag 1–10 | Text | `{N}. Spieltag` | Kopfzeilentext je Spieltag (`{N}` = Spieltagnummer) |
+
+### Sortierung und Anzeige
+
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste nach Nummer, Name oder Teamname |
+| Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste nach Nummer, Name oder Teamname |
+| Editierbare Felder hervorheben | Boolean | true | Eingabefelder farblich markieren |
+
+Farben für Meldeliste, Spielrunde, Rangliste, Streich-Spieltag, Nicht-Gespielt-Zeilen und Tabellenreiter werden ebenfalls im Turnier-Konfigurationsblatt gepflegt.
 
 ## Doublette/Triplette-Aufteilung
 

@@ -52,6 +52,17 @@ Das K.-O.-Menü erscheint unter **PétTurnMngr → K.-O.**
 | Meldeliste Aktualisieren | Einträge bearbeiten, Daten prüfen | K.-O.-Turnier aktiv |
 | Turnierbaum erstellen | K.-O.-Baum(Bäume) generieren | K.-O.-Turnier aktiv |
 
+## Bedienung in der Praxis
+
+1. **Start (neues Turnier)** ausführen und im Parameterdialog Formation, Anzeigeoptionen und Turnierbaumgröße wählen.
+2. Teams in der Meldeliste erfassen.
+3. **Meldeliste Aktualisieren** ausführen, wenn Teams geändert wurden.
+4. **Turnierbaum erstellen** ausführen. PTM erzeugt je nach Teamzahl eine oder mehrere Gruppen und berechnet notwendige Cadrage-Runden.
+5. Ergebnisse direkt im Turnierbaum eintragen. Gewinner werden im Baum weitergeführt.
+6. Bei mehreren Gruppen die Ergebnisse in jedem erzeugten K.O.-Baum pflegen.
+
+Der Turnierbaum sollte nach Beginn des K.O.-Turniers nicht neu erstellt werden, wenn bereits Ergebnisse eingetragen wurden.
+
 ## Turnier-Parameter-Dialog
 
 Beim Start eines neuen Turniers erscheint ein Konfigurationsdialog:
@@ -77,8 +88,8 @@ Beim Start eines neuen Turniers erscheint ein Konfigurationsdialog:
 
 **Weitere Optionen**
 - Spiel um Platz 3/4 anzeigen *(Standard: Nein)*
-- Gruppen-Größe (Standard: 16, Bereich: 2–512)
-- Min. Rest-Größe (Standard: 16, Bereich: 1–512)
+- Gruppen-Größe (Standard: 16; Auswahl: 4, 8, 16, 32, 64, 128, 256)
+- Min. letzte Gruppe (Standard: 4; Auswahl: 2, 3, 4, 5, 6, 8, 10, 12)
 
 ## Konfiguration
 
@@ -102,8 +113,8 @@ Alle Einstellungen werden im Tabellenblatt **„KO Konfiguration"** gespeichert 
 | `Spielbaum Team Anzeige` | Auswahl | NR | `NR` = Teamnummer, `NAME` = Teamname |
 | `Spielbaum Spielbahn` | Auswahl | X | `X` = keine, `L` = leer, `N` = 1–n, `R` = zufällig |
 | `Spielbaum Spiel um Platz 3` | J/N | N | Kleines Finale (Platz 3/4) anzeigen |
-| `Turnierbaum Gruppen Größe` | Ganzzahl | 16 | Maximale Teamanzahl pro Gruppe (Zweierpotenz: 4, 8, 16, 32) |
-| `Turnierbaum Min. Rest-Größe` | Ganzzahl | 16 | Mindestanzahl für ein eigenständiges Folgeturnier |
+| `Turnierbaum Gruppen Größe` | Auswahl | 16 | Maximale Teamanzahl pro Gruppe (4, 8, 16, 32, 64, 128, 256) |
+| `Turnierbaum Min. letzte Gruppe` | Auswahl | 4 | Mindestanzahl für ein eigenständiges Restfeld (2, 3, 4, 5, 6, 8, 10, 12) |
 
 ### Farben
 
