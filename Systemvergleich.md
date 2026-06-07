@@ -13,7 +13,7 @@
 | [Poule-A/B](Poule-AB) | ✅ Implementiert | `poule/` |
 | [Kaskaden-KO](Kaskaden-KO) | ✅ Implementiert | `kaskade/` |
 | [Formule X](Formule-X) | ✅ Implementiert | `formulex/` |
-| [Trip-Tête](Trip-Tete) | ❌ Nicht implementiert | — |
+| [Trip-Tête](Trip-Tete) | ✅ Implementiert | `triptete/` |
 | [Kölner Sextet](Koelner-Sextet) | ❌ Nicht implementiert | — |
 | [Dänisches System](Daenisches-System) | ❌ Nicht implementiert | — |
 | [Monrad-System](Monrad-System) | ❌ Nicht implementiert | — |

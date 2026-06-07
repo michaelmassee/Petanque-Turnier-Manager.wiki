@@ -32,6 +32,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 | [Poule-A/B](Poule-AB) | ✓ vollständig | Vorrunde in Poules + A/B-K.O.-Turnier |
 | [Kaskaden-K.O.](Kaskaden-KO) | ✓ vollständig | Mehrstufiges KO mit A–H-Feldern |
 | [Formule X](Formule-X) | ✓ vollständig | Rundensystem mit Wertungspunkten |
+| [Trip-Tête / Trio](Trip-Tete) | ✓ vollständig | Dreier-Teams mit Triplette, Doublette und Tête-à-tête |
 
 ## Alle Wiki-Seiten
 

@@ -13,11 +13,17 @@ Das Plugin stellt eigene Calc-Funktionen mit dem Prefix `PTM.ALG.` bereit. Diese
 Gibt den Namen des im Dokument aktiven Turniersystems zurück.
 
 Mögliche Rückgabewerte:
-- `"Super Melee"`
+- `"Supermelée"`
 - `"Liga"`
 - `"Jeder gegen Jeden"`
-- `"Schweizer System"`
-- `"KEIN"` (kein Turniersystem aktiv)
+- `"Maastricht"`
+- `"Schweizer"`
+- `"K.-O."`
+- `"Poule A/B"`
+- `"Kaskaden-KO"`
+- `"Formule X"`
+- `"Trip-Tête"`
+- `"Kein"` (kein Turniersystem aktiv)
 
 **Beispiel:**
 ```

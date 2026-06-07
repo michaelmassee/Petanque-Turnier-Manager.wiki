@@ -1,6 +1,6 @@
 # Trip-Tête / Trio
 
-> **Hinweis:** Dieses Turniersystem ist in der aktuellen Version des Petanque-Turnier-Managers noch nicht implementiert. Die Beschreibung dient als fachliche Referenz.
+> **Status:** Trip-Tête ist implementiert. Unterstützt werden Meldeliste, Spielplan, Rangliste, Teilnehmerliste, Check-in-Liste und Konfiguration.
 
 ## Grundkonzept
 

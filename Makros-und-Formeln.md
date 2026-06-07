@@ -108,11 +108,17 @@ Für Makros, die **Daten zurückbekommen** müssen, steht der `PtmPublicService`
 
 ### Mögliche Rückgabewerte von `getTurniersystem()`
 
-- `"Super Melee"`
+- `"Supermelée"`
 - `"Liga"`
 - `"Jeder gegen Jeden"`
-- `"Schweizer System"`
-- `"KEIN"` (kein Turniersystem aktiv)
+- `"Maastricht"`
+- `"Schweizer"`
+- `"K.-O."`
+- `"Poule A/B"`
+- `"Kaskaden-KO"`
+- `"Formule X"`
+- `"Trip-Tête"`
+- `"Kein"` (kein Turniersystem aktiv)
 
 ### Beispiel
 
@@ -124,7 +130,7 @@ Sub TurnierInfoAnzeigen()
     Dim system As String
     system = oApi.getTurniersystem()
 
-    If system = "KEIN" Then
+    If system = "Kein" Then
         MsgBox "Kein aktives Turnier."
         Exit Sub
     End If
@@ -163,7 +169,7 @@ Gibt den Namen des aktiven Turniersystems zurück.
 =PTM.ALG.TURNIERSYSTEM()
 ```
 
-**Rückgabe:** String (`"Super Melee"`, `"Liga"`, `"Jeder gegen Jeden"`, `"Schweizer System"`, `"KEIN"`)
+**Rückgabe:** String, z. B. `"Supermelée"`, `"Liga"`, `"Jeder gegen Jeden"`, `"Schweizer"`, `"Formule X"`, `"Trip-Tête"` oder `"Kein"`.
 
 ---
 
@@ -284,14 +290,16 @@ Sub NaechsteRundeUndReport()
 
     ' Systemspezifische Aktion
     Select Case system
-        Case "Schweizer System"
+        Case "Schweizer"
             oDispatcher.executeDispatch(oFrame, "ptm:schweizer_naechste_spielrunde", "", 0, Array())
-        Case "Super Melee"
+        Case "Supermelée"
             oDispatcher.executeDispatch(oFrame, "ptm:naechste_spielrunde", "", 0, Array())
         Case "Liga"
             oDispatcher.executeDispatch(oFrame, "ptm:liga_spielplan", "", 0, Array())
         Case "Jeder gegen Jeden"
             oDispatcher.executeDispatch(oFrame, "ptm:jgj_spielplan", "", 0, Array())
+        Case "Trip-Tête"
+            oDispatcher.executeDispatch(oFrame, "ptm:triptete_spielplan", "", 0, Array())
         Case Else
             MsgBox "Kein aktives Turnier.", 48
             Exit Sub
