@@ -23,33 +23,23 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 
 | System | Status | Beschreibung |
 |---|---|---|
-| [Supermêlée](Supermelee) | ✓ vollständig | Individuelle Anmeldung, Teams werden neu gelost |
-| [Schweizer System](Schweizer-System) | ✓ vollständig | Paarungen nach Ranglistenposition |
-| [Liga](Liga) | ✓ vollständig | Vorab generierter Rundenspielplan |
-| [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✓ vollständig | Jedes Team spielt gegen jedes andere |
-| [K.-O.-System](KO-System) | ✓ vollständig | Direktausscheidung mit Turnierbaum und Cadrage |
-| [Maastrichter System](Maastrichter-System) | ✓ vollständig | Schweizer Vorrunde + ABCD-K.O.-Felder |
-| [Poule-A/B](Poule-AB) | ✓ vollständig | Vorrunde in Poules + A/B-K.O.-Turnier |
-| [Kaskaden-K.O.](Kaskaden-KO) | ✓ vollständig | Mehrstufiges KO mit A–H-Feldern |
-| [Formule X](Formule-X) | ✓ vollständig | Rundensystem mit Wertungspunkten |
-| [Trip-Tête / Trio](Trip-Tete) | ✓ vollständig | Dreier-Teams mit Triplette, Doublette und Tête-à-tête |
+| [Supermêlée](Supermelee) | ✓ vollständig | Spieler melden sich einzeln an; für jede Runde werden die Teams neu ausgelost (Triplette, bei ungerader Zahl mit Doublettes). Bei mehreren Spieltagen wird der schlechteste gestrichen. |
+| [Schweizer System](Schweizer-System) | ✓ vollständig | Feste Teams, keine Ausscheidung – alle spielen alle Runden. Ab Runde 2 trifft Sieger auf Sieger und Verlierer auf Verlierer; sortiert nach Siegen und Buchholz. |
+| [Liga](Liga) | ✓ vollständig | Feste Teams mit komplett vorab generiertem Rundenspielplan; jedes Team spielt gegen jedes andere, optional in mehreren Gruppen/Ligen. |
+| [Jeder gegen Jeden](Jeder-gegen-Jeden) | ✓ vollständig | Round-Robin – jedes Team spielt genau einmal gegen jedes andere. Der vollständige Spielplan wird einmalig vorab erzeugt. |
+| [K.-O.-System](KO-System) | ✓ vollständig | Direktausscheidung im Turnierbaum – eine Niederlage bedeutet das Aus. Krumme Teilnehmerzahlen werden per Cadrage-Vorrunde auf eine Zweierpotenz gebracht. |
+| [Maastrichter System](Maastrichter-System) | ✓ vollständig | Drei Schweizer Vorrunden, danach Aufteilung der Gesamtrangliste in leistungsbasierte K.O.-Felder (A, B, C, D …), die jeweils separat im K.-O.-Modus ausgespielt werden. |
+| [Poule-A/B](Poule-AB) | ✓ vollständig | Strukturierte Vorrunde in 4er-Poules (Double-Elimination-Light), anschließend getrenntes A- und B-K.O.-Turnier nach Vorrundenplatzierung. |
+| [Kaskaden-K.O.](Kaskaden-KO) | ✓ vollständig | Erweitertes ABCD-K.O.: Verlierer scheiden nicht aus, sondern fallen in tiefere Consolante-Felder (bis zu A–H) – viele garantierte Spiele. |
+| [Formule X](Formule-X) | ✓ vollständig | Rundensystem ohne Ausscheiden; alle spielen gleich viele Runden, ab Runde 2 nach Ranglistenplatz gepaart. Die Rangliste entsteht über eine eigene Wertungsformel (Siegaufschlag + Punkte + Differenz). |
+| [Trip-Tête / Trio](Trip-Tete) | ✓ vollständig | Dreier-Teams treten je Begegnung in drei Disziplinen gegeneinander an – Triplette (3:3), Doublette (2:2) und Tête-à-tête (1:1); eine Begegnung umfasst drei Spiele. |
 
 ## Alle Wiki-Seiten
 
 **Einstieg**
 - [Installation](Installation)
 
-**Turniersysteme**
-- [Supermêlée](Supermelee)
-- [Schweizer System](Schweizer-System)
-- [Liga](Liga)
-- [Jeder gegen Jeden](Jeder-gegen-Jeden)
-- [K.-O.-System](KO-System)
-- [Maastrichter System](Maastrichter-System)
-- [Poule-A/B](Poule-AB)
-- [Kaskaden-K.O.](Kaskaden-KO)
-- [Formule X](Formule-X)
-- [Trip-Tête / Trio](Trip-Tete)
+**Weitere Turniersysteme** (siehe Tabelle oben für die vollständig dokumentierten Systeme)
 - [Kölner Sextet](Koelner-Sextet)
 - [Dänisches System](Daenisches-System)
 - [Monrad-System](Monrad-System)
