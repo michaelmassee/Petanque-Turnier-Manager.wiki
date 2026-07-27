@@ -29,4 +29,7 @@
 [Webserver](Webserver)
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
+**Für Entwickler**
 [Entwicklungsumgebung](Entwicklungsumgebung)
+[Architektur: Threading](Architektur-Threading)
+[Architektur: Blattschutz](Architektur-Blattschutz)
