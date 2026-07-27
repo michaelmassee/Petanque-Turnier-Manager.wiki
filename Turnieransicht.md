@@ -2,9 +2,9 @@
 
 ## Überblick
 
-Die **Turnieransicht** (auch Kiosk-Modus) blendet alle Standard-LibreOffice-Bedienelemente aus und zeigt ausschließlich das Turnierdokument mit der PTM-Toolbar. Sie ist dafür gedacht, das Dokument während eines laufenden Turniers auf einem Bildschirm zu präsentieren — z. B. für Teilnehmer, Schiedsrichter oder als öffentliche Anzeige.
+Die **Turnieransicht** (auch Kiosk-Modus) ist **nicht für die Darstellung/Präsentation** des Dokuments gedacht, sondern für die **vereinfachte Ergebnis-Erfassung durch Laien**. Sie blendet alle Standard-LibreOffice-Bedienelemente aus und zeigt ausschließlich das Turnierdokument mit der PTM-Toolbar — so kann z. B. ein Teilnehmer oder Schiedsrichter an einem Erfassungs-PC Ergebnisse eintragen, ohne sich in Calc-Menüs oder -Symbolleisten zu verirren.
 
-Im Kiosk-Modus bleibt die PTM-Sidebar eingeblendet. Der Blattschutz wird automatisch aktiviert, damit keine Daten versehentlich verändert werden können.
+Freigegeben sind ausschließlich die für die Erfassung benötigten Zellen (z. B. Ergebnisspalten); alle übrigen Zellen und nicht benötigten Calc-Funktionen sind gesperrt bzw. ausgeblendet. Die PTM-Sidebar bleibt eingeblendet. Der Blattschutz wird automatisch aktiviert, damit außerhalb der freigegebenen Felder keine Daten versehentlich verändert werden können.
 
 ## Aktivieren und Deaktivieren
 
@@ -31,7 +31,7 @@ Der Zustand (aktiv / inaktiv) wird **im Dokument gespeichert**. Beim nächsten �
 
 ## Blattschutz
 
-Beim Aktivieren der Turnieransicht wird der Blattschutz für das aktive Turniersystem automatisch gesetzt. Dadurch können Teilnehmer oder Zuschauer keine Daten versehentlich überschreiben. Beim Deaktivieren wird der Blattschutz wieder aufgehoben, damit die Turnierverwaltung weiterarbeiten kann.
+Beim Aktivieren der Turnieransicht wird der Blattschutz für das aktive Turniersystem automatisch gesetzt. Dadurch können Teilnehmer beim Erfassen der Ergebnisse keine anderen Daten versehentlich überschreiben. Beim Deaktivieren wird der Blattschutz wieder aufgehoben, damit die Turnierverwaltung weiterarbeiten kann.
 
 Der Blattschutz wird systemspezifisch über die `BlattschutzRegistry` gesteuert — jedes Turniersystem definiert seine eigenen editierbaren Bereiche (z. B. Ergebnisspalten).
 
@@ -43,7 +43,7 @@ Wenn das Dokument mit aktiver Turnieransicht gespeichert und erneut geöffnet wi
 2. Ist sie `true`, wird die Turnieransicht automatisch aktiviert
 3. Alle UI-Elemente werden ausgeblendet, Blattschutz und Sidebar werden gesetzt
 
-So kann das Turnierdokument auf einem Display-PC geöffnet werden, ohne dass jemand manuell die Ansicht umschalten muss.
+So kann das Turnierdokument an einem Erfassungs-PC geöffnet werden, ohne dass jemand manuell die Ansicht umschalten muss.
 
 ## Technische Details
 
