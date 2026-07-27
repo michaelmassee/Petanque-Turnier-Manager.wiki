@@ -29,6 +29,10 @@
 [Webserver](Webserver)
 [Composite Views](Composite-Views)
 [Webserver-Regie](Webserver-Regie)
+[Turnier-Startseite](Turnier-Startseite)
+[FTP-Server](FTP-Server)
+[KI-Assistent](KI-Assistent)
+[Siegergeld](Siegergeld)
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
 **Für Entwickler**

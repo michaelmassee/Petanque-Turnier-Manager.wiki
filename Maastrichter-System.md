@@ -30,12 +30,15 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neue Meldeliste erstellen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Maastrichter-Regeln anzeigen |
 | Meldeliste Aktualisieren | Teamliste bearbeiten |
+| Teilnehmerliste | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Neue Vorrunde | Nächste Schweizer Vorrunde generieren |
 | Vorrunde neu auslosen | Aktuelle Vorrunde neu auslosen |
 | Vorrunden-Rangliste | Rangliste nach der Vorrunde erstellen |
 | Finalrunden erstellen | K.O.-Felder (A/B/C/D) aufstellen |
-| Teilnehmerliste | Teilnehmerliste anzeigen |
+| Gruppen-Übersicht | Übersichtsblatt mit der finalen Gruppenzuordnung (A/B/C/D) nach der Vorrunde anzeigen |
 
 ## Bedienung in der Praxis
 

@@ -36,6 +36,7 @@ Das Konfigurationsmenü ist über **PétTurnMngr → Konfiguration** erreichbar:
 | Turnier | Turnierspezifische Optionen (je nach Turniersystem) |
 | Kopf-/Fußzeilen | Kopf- und Fußzeilentexte konfigurieren |
 | Farben | Hintergrundfarben der Tabellen anpassen |
+| Turnier Startseite | Logo, Turniername und Live-Teilnehmerzahl der [Turnier-Startseite](Turnier-Startseite) konfigurieren |
 | Update Dokument Plugin-Version | Versionsstempel im Dokument aktualisieren |
 
 ## Bedienung
@@ -94,6 +95,19 @@ Diese Optionen werden von den meisten implementierten Turniersystemen geerbt. Ei
 | Teilnehmerliste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |
 | Anz. Teilnehmer in Spalte | Integer | Maximale Anzahl Teilnehmer pro Spalte in Teilnehmer-/Check-in-Listen |
 
+### Export-Optionen
+
+Diese Optionen steuern, welche Inhalte beim Export über PétTurnMngr → **Export** → „Export in
+Verzeichnis" bzw. „FTP/SFTP hochladen" zusätzlich mit übernommen werden (je nach Turniersystem
+sind nicht alle Optionen verfügbar):
+
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Spielrunden exportieren | Boolean | Nein | Nimmt zusätzlich die Spielrunden-/Paarungs-Sheets in den Export auf (relevant bei Systemen, deren Export standardmäßig nur die Rangliste enthält, z. B. Schweizer, Formule X, Poule, Supermêlée) |
+| Teilnehmerliste exportieren | Boolean | Nein | Nimmt die Teilnehmerliste zusätzlich in den Export auf |
+| Abschluss-Sheet exportieren | Boolean | Nein | Hängt ein frei gestaltbares, eigenes Tabellenblatt (inkl. Bildern/Formen) als letzten Abschnitt an den Export an – z. B. für Dank an Sponsoren oder ein Abschlussfoto |
+| Name des Abschluss-Sheets | Text | (leer) | Name des Tabellenblatts, das als Abschluss-Sheet exportiert werden soll |
+
 ### Weitere Optionen
 
 | Option | Typ | Beschreibung |
@@ -136,7 +150,7 @@ Das Menü ist über **PétTurnMngr → Extra** erreichbar:
 
 `~/.petanqueTurnierManager.properties` wird nicht über dieses Menü, sondern über die
 LibreOffice-Optionsseite **Extras → Optionen → PétTurnMngr → Plugin Konfiguration** bearbeitet
-(siehe [Optionsseiten](#optionsseiten-extras--optionen--péttunmngr) unten).
+(siehe [Optionsseiten](#optionsseiten-extras--optionen--pétturnmngr) unten).
 
 ---
 
@@ -147,10 +161,10 @@ Weitere Menüpunkte direkt unter **PétTurnMngr**:
 | Menüpunkt | Beschreibung |
 |---|---|
 | Export → Export in Verzeichnis | Aktives Turniersystem als HTML/PDF in ein Verzeichnis exportieren |
-| Export → FTP/SFTP hochladen | Export zusätzlich per FTP/SFTP hochladen |
-| KI → Neues Turnier mit KI erstellen | Turnier per KI-Assistent anlegen |
-| KI → Für Gemini Notebook exportieren | Turnierdaten für NotebookLM/Gemini exportieren |
-| Siegergeld berechnen | Siegergeld-Verteilung berechnen |
+| Export → FTP/SFTP hochladen | Export zusätzlich per FTP/SFTP hochladen – Zielserver siehe [FTP-Server](FTP-Server) |
+| KI → Neues Turnier mit KI erstellen | Turnier per KI-Assistent anlegen – siehe [KI-Assistent](KI-Assistent) |
+| KI → Für Gemini Notebook exportieren | Turnierdaten für NotebookLM/Gemini exportieren – siehe [KI-Assistent](KI-Assistent#notebooklm-export) |
+| Siegergeld berechnen | Siegergeld-Verteilung berechnen – ausführlich siehe [Siegergeld](Siegergeld) |
 
 ## Optionsseiten (Extras → Optionen → PétTurnMngr)
 
@@ -161,9 +175,9 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 | Plugin Konfiguration | `~/.petanqueTurnierManager.properties` bearbeiten (siehe oben) |
 | Webserver-Regie | Aktiviert die Webserver-Regie und legt deren festen Port fest – ausführlich siehe [Webserver-Regie](Webserver-Regie) |
 | Composite Views | Zusammengesetzte Web-Ansichten (mehrere Panels pro Seite) konfigurieren – ausführlich siehe [Composite-Views](Composite-Views) |
-| FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren |
-| Tab-Farben | Farben der Tabellenreiter konfigurieren |
-| KI-Assistent | Zugangsdaten/Einstellungen für den KI-Assistenten |
+| FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren – ausführlich siehe [FTP-Server](FTP-Server) |
+| Tab-Farben | Farben der Tabellenreiter konfigurieren (dieselben Farben wie in den Konfigurationsblatt-Optionen der einzelnen Turniersysteme, hier zentral für alle Reiter einstellbar) |
+| KI-Assistent | Anbieter, API-Key und Modell für den KI-Assistenten konfigurieren – ausführlich siehe [KI-Assistent](KI-Assistent) |
 
 ---
 

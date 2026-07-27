@@ -124,4 +124,5 @@ Solange Laptop und Mobilgerät im selben WLAN sind, kann die Anzeige auch auf ei
 Für Ansichten mit mehreren Inhalten pro Seite (z. B. Rangliste + laufende Spielrunde + Timer
 nebeneinander) siehe [Composite Views](Composite-Views). Für dauerhaft stabile URLs, die auch bei
 Portwechseln gleich bleiben (praktisch für fest verkabelte Anzeigebildschirme), siehe
-[Webserver-Regie](Webserver-Regie).
+[Webserver-Regie](Webserver-Regie). Für eine öffentliche Willkommensseite mit Turnierlogo und
+Live-Teilnehmerzahl siehe [Turnier-Startseite](Turnier-Startseite).

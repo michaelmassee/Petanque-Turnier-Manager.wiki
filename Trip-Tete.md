@@ -50,12 +50,12 @@ Die Rangliste wird nach folgenden Kriterien sortiert:
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start / Neue Meldeliste | Neues Trip-Tête-Turnier mit Meldeliste anlegen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Trip-Tête-Regeln anzeigen |
 | Meldeliste aktualisieren | Teamliste prüfen und Formatierung/Formeln aktualisieren |
 | Teilnehmer | Teilnehmerliste erzeugen |
 | Check-in | Check-in-Liste für den Turniertag erzeugen |
 | Spielplan | Spielplan mit Triplette-, Doublette- und Tête-Spalten erzeugen |
 | Rangliste | Rangliste aus den eingetragenen Begegnungsergebnissen erstellen |
-| Konfiguration | Trip-Tête-Konfigurationsblatt öffnen |
 
 ## Bedienung in der Praxis
 

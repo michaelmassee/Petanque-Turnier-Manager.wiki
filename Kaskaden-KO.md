@@ -37,11 +37,14 @@ Falls ein K.O.-Feld keine Zweierpotenz ergibt, wird eine Cadrage gespielt (gleic
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neues Turnier anlegen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Kaskaden-KO-Regeln anzeigen |
 | Meldeliste Aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Neue Kaskadenrunde | Nächste Kaskaden-Runde generieren |
 | Aktuelle Runde neu erstellen | Aktuelle Runde neu generieren |
 | KO-Felder erstellen | K.O.-Felder (A/B/C/D…) aufstellen |
+| Gruppen-Übersicht | Übersichtsblatt mit der Zuordnung der Teams zu den Kaskaden-Feldern anzeigen |
 
 ## Bedienung in der Praxis
 

@@ -52,9 +52,10 @@ Cadrage    = 2 × Differenz Teams spielen eine Ausscheidungsrunde
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neues Turnier anlegen |
-| Neue Meldeliste | Meldeliste erstellen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Poule-A/B-Regeln anzeigen |
 | Meldeliste Aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Vorrunde erstellen | Poule-Vorrunde generieren |
 | Poule Spielpläne erstellen | Spielpläne für alle Poules erstellen |
 | Rangliste Vorrunde | Rangliste nach der Vorrunde erstellen |
