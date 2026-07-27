@@ -53,6 +53,8 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Sidebar](Sidebar)
 - [Konfiguration](Konfiguration)
 - [Webserver](Webserver)
+- [Composite Views](Composite-Views)
+- [Webserver-Regie](Webserver-Regie)
 - [Formeln](Formeln)
 - [Makros & Formeln](Makros-und-Formeln)
 

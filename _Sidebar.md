@@ -27,6 +27,8 @@
 [Sidebar](Sidebar)
 [Konfiguration](Konfiguration)
 [Webserver](Webserver)
+[Composite Views](Composite-Views)
+[Webserver-Regie](Webserver-Regie)
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
 **Für Entwickler**

@@ -2,7 +2,7 @@
 
 ## Überblick
 
-Die PTM-Sidebar ist ein LibreOffice-Seitenbereich, der beim Öffnen eines Turnierdokuments verfügbar ist. Sie besteht aus zwei ausklappbaren Panels und zeigt Live-Informationen zum laufenden Turnier.
+Die PTM-Sidebar ist ein LibreOffice-Seitenbereich, der beim Öffnen eines Turnierdokuments verfügbar ist. Sie besteht aus drei Panels und zeigt Live-Informationen zum laufenden Turnier.
 
 Die Sidebar erscheint unter dem Namen **PétTurnMngr** in der LibreOffice-Sidebar-Leiste (erkennbar am PTM-Logo).
 
@@ -52,6 +52,16 @@ Gruppen und Spieltage lassen sich auf- und zuklappen. Während ein Hintergrundpr
 
 ---
 
+### Panel 3 – Webserver Regie
+
+Verwaltet die Ziele der [Webserver-Regie](Webserver-Regie): pro Zeile ein Name (daraus wird die
+URL abgeleitet), eine Auswahl der Quelle (aktiver Composite View oder Turnier-Startseite) und ein
+Aktiv-Schalter. Über „+" wird eine neue Zielzeile angelegt, über „−" eine Zeile entfernt.
+Änderungen werden automatisch nach kurzer Verzögerung gespeichert und wirken sich sofort auf
+bereits geöffnete Browserfenster aus – siehe [Webserver-Regie](Webserver-Regie) für Details.
+
+---
+
 ## Automatische Aktivierung
 
 Die Sidebar öffnet sich automatisch in zwei Situationen:
@@ -70,3 +80,4 @@ Die Sidebar ist als LibreOffice-Erweiterungskomponente registriert:
 - **Factory:** `PetanqueTurnierManagerPanelFactory` (UNO-Service)
 - **Panel „PTM Info":** `InfoPanel`
 - **Panel „Blätter":** `SheetListePanel`
+- **Panel „Webserver Regie":** `WebserverRegiePanel`

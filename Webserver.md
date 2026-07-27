@@ -116,3 +116,12 @@ Für große Bildschirme empfiehlt sich ein Zoom-Wert von 150 – 200 %, damit di
 ### Verbindung über Mobilgerät
 
 Solange Laptop und Mobilgerät im selben WLAN sind, kann die Anzeige auch auf einem Smartphone oder Tablet geöffnet werden – einfach die Netzwerk-URL eingeben.
+
+---
+
+## Erweiterte Anzeigen
+
+Für Ansichten mit mehreren Inhalten pro Seite (z. B. Rangliste + laufende Spielrunde + Timer
+nebeneinander) siehe [Composite Views](Composite-Views). Für dauerhaft stabile URLs, die auch bei
+Portwechseln gleich bleiben (praktisch für fest verkabelte Anzeigebildschirme), siehe
+[Webserver-Regie](Webserver-Regie).

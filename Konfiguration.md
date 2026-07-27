@@ -159,8 +159,8 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 | Optionsseite | Beschreibung |
 |---|---|
 | Plugin Konfiguration | `~/.petanqueTurnierManager.properties` bearbeiten (siehe oben) |
-| Webserver-Regie | Einstellungen für den eingebauten Webserver (siehe [Webserver](Webserver)) |
-| Composite Views | Zusammengesetzte Web-Ansichten konfigurieren |
+| Webserver-Regie | Aktiviert die Webserver-Regie und legt deren festen Port fest – ausführlich siehe [Webserver-Regie](Webserver-Regie) |
+| Composite Views | Zusammengesetzte Web-Ansichten (mehrere Panels pro Seite) konfigurieren – ausführlich siehe [Composite-Views](Composite-Views) |
 | FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren |
 | Tab-Farben | Farben der Tabellenreiter konfigurieren |
 | KI-Assistent | Zugangsdaten/Einstellungen für den KI-Assistenten |
