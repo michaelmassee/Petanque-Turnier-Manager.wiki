@@ -49,7 +49,10 @@ Das K.-O.-Menü erscheint unter **PétTurnMngr → K.-O.**
 | Menüpunkt | Beschreibung | Verfügbar wenn |
 |---|---|---|
 | Start (neues Turnier) | Neues K.-O.-Turnier anlegen | Kein Turnier aktiv |
+| Spielsystem-Beschreibung | Kurzbeschreibung der K.-O.-Regeln anzeigen | Immer |
 | Meldeliste Aktualisieren | Einträge bearbeiten, Daten prüfen | K.-O.-Turnier aktiv |
+| Teilnehmer | Teilnehmerliste anzeigen | K.-O.-Turnier aktiv |
+| Checkin Liste | Check-in-Liste verwalten | K.-O.-Turnier aktiv |
 | Turnierbaum erstellen | K.-O.-Baum(Bäume) generieren | K.-O.-Turnier aktiv |
 
 ## Bedienung in der Praxis

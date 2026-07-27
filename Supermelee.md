@@ -25,9 +25,10 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neue Meldeliste erstellen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Supermêlée-Regeln anzeigen |
 | Meldeliste aktualisieren | Einträge in der Meldeliste bearbeiten |
-| Anmeldungen | Anmeldungen verwalten |
 | Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen auslosen) |
 | Spielrunde neu auslosen | Aktuelle Runde neu auslosen |
 | Spielrundenplan | Rundenplan anzeigen |

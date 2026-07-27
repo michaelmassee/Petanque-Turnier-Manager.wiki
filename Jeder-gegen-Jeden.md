@@ -7,6 +7,7 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 - Feste Teams über das gesamte Turnier
 - Vollständiger Spielplan wird einmalig generiert
 - Alle Teams spielen gleich viele Spiele
+- Optional Gruppenphase mit anschließender gruppenübergreifender Gesamtrangliste und Finalrunde
 
 ## Auswertungskriterien
 
@@ -19,12 +20,16 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neue Meldeliste erstellen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Regeln anzeigen |
 | Meldeliste aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Spielplan | Spielplan generieren |
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |
 | Direktvergleich | Direktvergleich anzeigen |
+| Gesamtrangliste | Gruppenübergreifende Gesamtrangliste erstellen (nur bei aktivierter Gruppenphase) |
+| Finalrunde erstellen | Finalrunde aus der Gesamtrangliste erzeugen (nur bei aktivierter Gruppenphase) |
 
 ## Bedienung in der Praxis
 
@@ -37,6 +42,20 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 7. **Rangliste** berechnen und bei Bedarf sortieren.
 8. Bei Gleichständen den **Direktvergleich** öffnen.
 
+## Gruppenphase, Gesamtrangliste und Finalrunde
+
+Ist die Option **Gruppengroesse** größer 0, wird die Meldeliste in mehrere Gruppen dieser Größe
+aufgeteilt; jede Gruppe spielt einen eigenen Jeder-gegen-Jeden-Spielplan und bekommt eine eigene
+Rangliste. Zusätzlich stehen dann folgende Schritte zur Verfügung:
+
+1. **Gesamtrangliste** erstellt eine gruppenübergreifende Rangliste, sortiert nach der Option
+   **Gesamtrangliste Sortiermodus** (Snake nach Gruppenplatz oder absolute Werte).
+2. **Finalrunde erstellen** erzeugt aus der Gesamtrangliste eine K.-O.-Finalrunde
+   (Turnierbaum) für die besten Teams.
+
+Bei Gruppengröße 0 (Standard) entfallen Gesamtrangliste und Finalrunde – das Turnier läuft als
+einfaches Jeder-gegen-Jeden.
+
 ## Konfiguration
 
 | Option | Typ | Standard | Beschreibung |
@@ -46,9 +65,10 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname im Spielplan |
 | Gruppengroesse | Integer | 0 | 0 = eine Gruppe; größer 0 teilt Teams in Gruppen dieser Größe |
+| Gesamtrangliste Sortiermodus | Auswahl | Nach Gruppenplatz | „Nach Gruppenplatz“ (Snake: 1A,1B,…,2A,2B,…) oder „Absolute Werte“ (alle Teams gemeinsam nach Siege/Punkte) |
 | Rueckrunde | Boolean | false | Rückrunde zusätzlich zum einfachen Jeder-gegen-Jeden erzeugen |
-| Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
-| Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freispiel |
+| Freispiel Punkte + | Integer | 13 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
+| Freispiel Punkte - | Integer | 7 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielplan-Ausdrucke |
 | Spielplan Hintergrund/Header | Farbe | Standardfarben | Farben des Spielplans |
 

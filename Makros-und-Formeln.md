@@ -86,7 +86,6 @@ End Sub
 | `ptm:downloadExtension` | Extension herunterladen |
 | `ptm:direktAktualisieren` | Extension direkt aktualisieren |
 | `ptm:logfileAnzeigen` | Log-Datei öffnen |
-| `ptm:pluginKonfiguration` | Plugin-Konfiguration öffnen |
 | `ptm:processboxAnzeigen` | Prozess-Box anzeigen |
 
 ---

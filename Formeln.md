@@ -1,6 +1,6 @@
 # Formeln (Calc-Funktionen)
 
-Das Plugin stellt eigene Calc-Funktionen mit dem Prefix `PTM.ALG.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
+Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADRAGE.`, `PTM.SUPERMELEE.`, `PTM.POULE.` und `PTM.DB.SPIELER.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
 
 ---
 
@@ -91,4 +91,123 @@ Berechnet den Direktvergleich zwischen zwei Teams nach Pétanque-Regeln:
 **Beispiel (Liga/JgJ):**
 ```
 =PTM.ALG.DIREKTVERGLEICH(A2; B2; Paarungen; Siege; Punkte)
+```
+
+---
+
+## PTM.ALG.BOOLEANPROPERTY(propname)
+
+**Parameter:** `propname` – Name der Dokumenteigenschaft (String)
+**Rückgabe:** Integer (0/1)
+
+Liest einen Boolean-Konfigurationswert aus den Dokumenteigenschaften.
+
+```
+=PTM.ALG.BOOLEANPROPERTY("SetzpositionenBeachten")
+```
+
+---
+
+## PTM.ALG.AKTUELLE_RUNDE()
+
+**Rückgabe:** Integer (0 wenn kein Turnier aktiv)
+
+Gibt die aktuelle Rundennummer zurück.
+
+---
+
+## PTM.ALG.AKTUELLE_SPIELTAG()
+
+**Rückgabe:** Integer (0 wenn kein Spieltag vorhanden)
+
+Gibt den aktuellen Spieltag zurück (relevant für Supermêlée).
+
+---
+
+## PTM.ALG.OPERATION_AKTIV()
+
+**Rückgabe:** Integer (1 = aktiv, 0 = inaktiv)
+
+Gibt 1 zurück, wenn gerade eine Hintergrund-Operation (z. B. Rangliste berechnen) läuft.
+
+---
+
+## PTM.ALG.TEAMANZEIGE(teamnameAnzeigen; anzSpieler; vereinsnameAnzeigen; meldelistenZeile)
+
+**Parameter:**
+- `teamnameAnzeigen` – 1, wenn die Meldeliste eine Teamname-Spalte verwendet, sonst 0
+- `anzSpieler` – Anzahl Spieler je Team laut Formation
+- `vereinsnameAnzeigen` – 1, wenn Vereinsnamen pro Spieler angezeigt werden, sonst 0
+- `meldelistenZeile` – eine komplette Meldelisten-Zeile, z. B. per INDEX/VERGLEICH
+
+**Rückgabe:** String
+
+Formatiert eine Meldelisten-Zeile als Team-Anzeigetext.
+
+---
+
+## PTM.CADRAGE.* – Cadrage-Berechnungen (KO-System)
+
+Alle Funktionen nehmen `anzTeams` (Gesamtanzahl der Teams) als Parameter.
+
+| Funktion | Rückgabe |
+|---|---|
+| `PTM.CADRAGE.ANZ_TEAMS(anzTeams)` | Anzahl der Teams, die eine Cadrage-Partie spielen müssen |
+| `PTM.CADRAGE.ZIEL_ANZ(anzTeams)` | Ziel-Teamanzahl nach der Cadrage (größte Zweierpotenz ≤ anzTeams) |
+| `PTM.CADRAGE.ANZ_OHNE_CADRAGE(anzTeams)` | Anzahl der Teams ohne Cadrage (starten direkt in der Hauptrunde) |
+
+---
+
+## PTM.SUPERMELEE.* – Doublette/Triplette-Berechnungen
+
+Alle Funktionen nehmen `anzSpieler` (Anzahl aktiver Spieler) als Parameter.
+
+| Funktion | Rückgabe |
+|---|---|
+| `PTM.SUPERMELEE.TRIPL_ANZ_DOUBLETTE(anzSpieler)` | Anzahl Doublette-Teams im Triplette-Modus |
+| `PTM.SUPERMELEE.TRIPL_ANZ_TRIPLETTE(anzSpieler)` | Anzahl Triplette-Teams im Triplette-Modus |
+| `PTM.SUPERMELEE.TRIPL_NUR_DOUBLETTE(anzSpieler)` | 1, wenn im Triplette-Modus ausschließlich Doublette-Teams möglich sind |
+| `PTM.SUPERMELEE.TRIPL_ANZ_PAARUNGEN(anzSpieler)` | Anzahl Paarungen (Spiele) im Triplette-Modus |
+| `PTM.SUPERMELEE.TRIPL_ANZ_BAHNEN(anzSpieler)` | Anzahl benötigter Bahnen im Triplette-Modus |
+| `PTM.SUPERMELEE.DOUBL_ANZ_DOUBLETTE(anzSpieler)` | Anzahl Doublette-Teams im Doublette-Modus |
+| `PTM.SUPERMELEE.DOUBL_ANZ_TRIPLETTE(anzSpieler)` | Anzahl Triplette-Teams im Doublette-Modus |
+| `PTM.SUPERMELEE.DOUBL_NUR_TRIPLETTE(anzSpieler)` | 1, wenn im Doublette-Modus ausschließlich Triplette-Teams möglich sind |
+| `PTM.SUPERMELEE.DOUBL_ANZ_PAARUNGEN(anzSpieler)` | Anzahl Paarungen (Spiele) im Doublette-Modus |
+| `PTM.SUPERMELEE.DOUBL_ANZ_BAHNEN(anzSpieler)` | Anzahl benötigter Bahnen im Doublette-Modus |
+| `PTM.SUPERMELEE.VALIDE_ANZ_SPIELER(anzSpieler)` | 1, wenn die Spieleranzahl für ein Turnier gültig ist (nicht 7) |
+| `PTM.SUPERMELEE.ANZ_TRIPLETTE_WENN_NUR_TRIPLETTE(anzSpieler)` | Anzahl Triplette-Teams, wenn ausschließlich Triplette möglich ist, sonst 0 |
+| `PTM.SUPERMELEE.ANZ_DOUBLETTE_WENN_NUR_DOUBLETTE(anzSpieler)` | Anzahl Doublette-Teams, wenn ausschließlich Doublette möglich ist, sonst 0 |
+
+---
+
+## PTM.POULE.* – Gruppeneinteilung (Poule-AB)
+
+Alle Funktionen nehmen `anzTeams` (Gesamtanzahl der Teams, mindestens 3) als Parameter.
+
+| Funktion | Rückgabe |
+|---|---|
+| `PTM.POULE.ANZ_GRUPPEN(anzTeams)` | Gesamtanzahl der Gruppen (Vierer- + Dreiergruppen) |
+| `PTM.POULE.ANZ_VIERER_GRUPPEN(anzTeams)` | Anzahl der 4er-Gruppen |
+| `PTM.POULE.ANZ_DREIER_GRUPPEN(anzTeams)` | Anzahl der 3er-Gruppen |
+
+---
+
+## PTM.DB.SPIELER.* – Zugriff auf die Spieler-Datenbank
+
+### PTM.DB.SPIELER.ANZAHL()
+
+**Rückgabe:** Integer
+
+Anzahl der Spieler in der Spieler-Datenbank.
+
+### PTM.DB.SPIELER.SUCHE(suche; wildcard)
+
+**Parameter:**
+- `suche` – Suchbegriff, Abgleich über Nachname und Vorname (Groß-/Kleinschreibung egal), wird getrimmt und auf 100 Zeichen begrenzt
+- `wildcard` – FALSCH = Anfangs-Treffer (`term%`); WAHR = Teilstring-Treffer (`%term%`)
+
+**Rückgabe:** 2D-Bereich mit Vorname, Nachname, Verein (max. 200 Treffer)
+
+```
+=PTM.DB.SPIELER.SUCHE("Meier"; FALSCH)
 ```

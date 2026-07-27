@@ -120,9 +120,9 @@ Die vollständigen Einstelltabellen stehen auf den jeweiligen Systemseiten:
 
 ---
 
-## Info-Menü
+## Extra-Menü
 
-Das Info-Menü ist über **PétTurnMngr → Info** erreichbar:
+Das Menü ist über **PétTurnMngr → Extra** erreichbar:
 
 | Menüpunkt | Beschreibung |
 |---|---|
@@ -130,8 +130,40 @@ Das Info-Menü ist über **PétTurnMngr → Info** erreichbar:
 | Plugin herunterladen | Neue Version vom GitHub herunterladen |
 | Neueste Version direkt installieren | Plugin direkt aktualisieren (ohne Browser) |
 | Logfile anzeigen | Logdatei in einem Textfenster anzeigen |
-| Plugin Konfiguration | `~/.petanqueTurnierManager.properties` bearbeiten |
 | Protokoll-Fenster anzeigen | Prozessausgabe-Fenster (ProcessBox) öffnen |
+| Projektseite im Browser öffnen | GitHub-Projektseite öffnen |
+| Fehler melden | GitHub-Issue-Seite öffnen |
+
+`~/.petanqueTurnierManager.properties` wird nicht über dieses Menü, sondern über die
+LibreOffice-Optionsseite **Extras → Optionen → PétTurnMngr → Plugin Konfiguration** bearbeitet
+(siehe [Optionsseiten](#optionsseiten-extras--optionen--péttunmngr) unten).
+
+---
+
+## Export, KI und Siegergeld
+
+Weitere Menüpunkte direkt unter **PétTurnMngr**:
+
+| Menüpunkt | Beschreibung |
+|---|---|
+| Export → Export in Verzeichnis | Aktives Turniersystem als HTML/PDF in ein Verzeichnis exportieren |
+| Export → FTP/SFTP hochladen | Export zusätzlich per FTP/SFTP hochladen |
+| KI → Neues Turnier mit KI erstellen | Turnier per KI-Assistent anlegen |
+| KI → Für Gemini Notebook exportieren | Turnierdaten für NotebookLM/Gemini exportieren |
+| Siegergeld berechnen | Siegergeld-Verteilung berechnen |
+
+## Optionsseiten (Extras → Optionen → PétTurnMngr)
+
+Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extras → Optionen → PétTurnMngr**:
+
+| Optionsseite | Beschreibung |
+|---|---|
+| Plugin Konfiguration | `~/.petanqueTurnierManager.properties` bearbeiten (siehe oben) |
+| Webserver-Regie | Einstellungen für den eingebauten Webserver (siehe [Webserver](Webserver)) |
+| Composite Views | Zusammengesetzte Web-Ansichten konfigurieren |
+| FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren |
+| Tab-Farben | Farben der Tabellenreiter konfigurieren |
+| KI-Assistent | Zugangsdaten/Einstellungen für den KI-Assistenten |
 
 ---
 

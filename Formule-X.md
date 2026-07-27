@@ -33,6 +33,13 @@ Beispiel: 7 Punkte → **7 Punkte**
 | 5–8 Runden | 200 Punkte |
 | 9–12 Runden | 300 Punkte |
 
+### Freilos
+
+Bei ungerader Teilnehmerzahl bekommt das letzte Team ein Freilos. Für die **Rangliste** zählt ein
+Freilos immer als Sieg mit fest verrechneten **126 Wertungspunkten** (100 Siegaufschlag + 13 + 13),
+unabhängig von der Konfiguration „Freispiel Punkte +/-“ (die nur die Ergebnis-Zellen im Spielplan
+vorbelegt).
+
 ## Zeitlimit
 
 Formule X erlaubt gewertete Ergebnisse unter 13 Punkten. Das macht es ideal für Abend- und Winterturniere mit hartem Zeitplan.
@@ -50,8 +57,10 @@ Rangliste sortiert nach:
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start (neues Turnier) | Neues Turnier anlegen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Formule-X-Regeln anzeigen |
 | Meldeliste Aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Nächste Spielrunde | Nächste Runde generieren |
 | Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
 | Rangliste | Rangliste nach Wertungspunkten erstellen |
@@ -77,8 +86,8 @@ Rangliste sortiert nach:
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
-| Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
-| Freispiel Punkte - | Integer | 0 | Minuspunkte für ein Freispiel |
+| Freispiel Punkte + | Integer | 13 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
+| Freispiel Punkte - | Integer | 0 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |
 | Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste |
 | Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste |

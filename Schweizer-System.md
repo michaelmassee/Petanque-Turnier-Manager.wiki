@@ -33,8 +33,10 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Menüpunkt | Beschreibung |
 |---|---|
 | Start | Neues Turnier anlegen |
-| Neue Meldeliste | Meldeliste anlegen |
+| Spielsystem-Beschreibung | Kurzbeschreibung der Schweizer-System-Regeln anzeigen |
 | Meldeliste aktualisieren | Einträge bearbeiten |
+| Teilnehmer | Teilnehmerliste anzeigen |
+| Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen berechnen) |
 | Spielrunde neu auslosen | Aktuelle Runde neu auslosen |
 | Rangliste | Rangliste generieren |
@@ -70,6 +72,12 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 
 ## Paarungsregeln
 
-- Ein Team darf im gesamten Turnier **nicht zweimal gegen dasselbe Team** spielen
+- Ziel ist, dass ein Team im gesamten Turnier **nicht zweimal gegen dasselbe Team** spielt
 - Falls keine perfekte Paarung möglich ist, wird das Team mit der niedrigsten Priorität ein zweites Mal gepaart
 - Freilose werden vergeben, wenn eine ungerade Anzahl von Teams vorliegt (das Team mit der schlechtesten Ranglistenposition bekommt das Freilos)
+
+**Hinweis zum Algorithmus:** Die Vermeidung von Wiederholungspaarungen erfolgt per Greedy-Paarung
+innerhalb der Score-Gruppen plus zwei Tausch-Heuristiken bei Konflikten – kein vollständiges
+Backtracking. In seltenen Grenzfällen (viele Wiederholungen über mehrere Runden, viele Freilose)
+kann die gefundene Lösung suboptimal sein, d. h. eine Wiederholungspaarung ist dann nicht immer
+ausgeschlossen.
