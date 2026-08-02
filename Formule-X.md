@@ -48,9 +48,16 @@ Beispiel: Spiel endet mit 10:4 nach Zeitablauf → 100 + 10 + 6 = **116 Punkte**
 
 ## Auswertungskriterien
 
-Rangliste sortiert nach:
-1. **Wertungspunkte** (gesamt)
-2. **Punktedifferenz** (bei Gleichstand)
+Rangliste (und Paarung ab Runde 2) sortiert nach:
+1. **Sieganzahl** (Hauptkriterium)
+2. **Formule-X-Wertungspunkte** (gesamt)
+
+Ab hier greifen die Tie-Breaker (nur bei Gleichstand in 1+2):
+
+3. **Punktedifferenz** (Spielpunkte+ minus Spielpunkte-)
+4. **Eigene Spielpunkte**
+5. **Direktvergleich** — sofern die betroffenen Teams gegeneinander gespielt haben
+6. **Losentscheid** — deterministisch anhand der Teamnummer (falls auch der Direktvergleich kein Ergebnis liefert, z. B. bei zyklischem Dreier-Gleichstand)
 
 ## Menü-Workflow
 
@@ -63,7 +70,7 @@ Rangliste sortiert nach:
 | Checkin Liste | Check-in-Liste verwalten |
 | Nächste Spielrunde | Nächste Runde generieren |
 | Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
-| Rangliste | Rangliste nach Wertungspunkten erstellen |
+| Rangliste | Rangliste nach den Auswertungskriterien erstellen |
 
 ## Bedienung in der Praxis
 
