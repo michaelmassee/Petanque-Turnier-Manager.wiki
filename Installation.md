@@ -1,11 +1,29 @@
 # Installation
 
-## Voraussetzungen
+## Empfohlen: Installation mit dem Installer
+
+Lade das passende Installer-Paket aus den [GitHub Releases](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunter:
+
+* **Linux:** `PetanqueTurnierManager-Installer-<version>-linux.AppImage`
+* **Windows:** `PetanqueTurnierManager-Installer-<version>-windows.exe`
+* **macOS (Apple Silicon, M1/M2/M3/…):** `PetanqueTurnierManager-Installer-<version>-macos-arm64.dmg`
+* **macOS (Intel):** `PetanqueTurnierManager-Installer-<version>-macos-intel.dmg`
+
+> **Hinweis (macOS):** Erfordert macOS 11 (Big Sur) oder neuer. macOS 10.15 (Catalina) und älter werden nicht unterstützt (Java-25-Laufzeit).
+
+Starte den Installer und folge den Anweisungen. Der Installer richtet die Erweiterung für LibreOffice ein.
+
+---
+
+## Alternative: Manuelle Installation
+
+### Voraussetzungen
 
 - **Java 25** (Temurin/Adoptium empfohlen)
 - **LibreOffice 25.x** (ab Version 7.x funktioniert ebenfalls)
+- **Betriebssystem:** Linux, Windows oder **macOS 11 (Big Sur) oder neuer** (macOS 10.15 Catalina und älter werden nicht unterstützt)
 
-## Schritte
+### Schritte
 
 1. Aktuellste `.oxt`-Datei von der [Releases-Seite](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) herunterladen (`PetanqueTurnierManager-vx.xx.oxt`)
 2. In LibreOffice: **Extras → Extension Manager → Hinzufügen** und die `.oxt`-Datei auswählen
@@ -58,6 +76,13 @@ sudo apt-get install libreoffice-java-common
 ---
 
 ## macOS
+
+> **Mindestversion:** macOS 11 (Big Sur) oder neuer. macOS 10.15 (Catalina) und älter werden nicht unterstützt, da Java 25 dort nicht läuft.
+
+**Installer (empfohlen)** – passendes DMG aus den [Releases](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases) laden:
+
+- Apple Silicon (M1/M2/M3/…): `PetanqueTurnierManager-Installer-<version>-macos-arm64.dmg`
+- Intel-Mac: `PetanqueTurnierManager-Installer-<version>-macos-intel.dmg`
 
 **Java 25 via SDKMAN:**
 ```bash

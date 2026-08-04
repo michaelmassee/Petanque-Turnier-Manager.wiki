@@ -17,7 +17,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 
 - **Java 25** (Temurin/Adoptium empfohlen)
 - **LibreOffice 25.x** (ab 7.x funktioniert ebenfalls)
-- Windows, Linux oder macOS
+- Windows, Linux oder macOS 11 (Big Sur) oder neuer
 
 ## Turniersysteme
 
