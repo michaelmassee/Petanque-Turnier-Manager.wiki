@@ -61,6 +61,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Siegergeld](Siegergeld)
 - [Formeln](Formeln)
 - [Makros & Formeln](Makros-und-Formeln)
+- [Zeitplan-Feature](Zeitplan-Feature)
 
 **Für Entwickler**
 - [Entwicklungsumgebung](Entwicklungsumgebung)

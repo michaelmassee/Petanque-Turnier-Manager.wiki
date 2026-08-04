@@ -76,6 +76,12 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 - Falls keine perfekte Paarung möglich ist, wird das Team mit der niedrigsten Priorität ein zweites Mal gepaart
 - Freilose werden vergeben, wenn eine ungerade Anzahl von Teams vorliegt (das Team mit der schlechtesten Ranglistenposition bekommt das Freilos)
 
+## Zeitplan-Feature
+
+Optional kann eine zu große Runde automatisch in mehrere zeitlich versetzte Durchgänge aufgeteilt
+werden, wenn mehr Paarungen als Bahnen vorhanden sind – inklusive berechneter Start-/Endzeiten und
+Bahn-Neu-Nummerierung pro Durchgang. Details siehe [Zeitplan-Feature](Zeitplan-Feature).
+
 **Hinweis zum Algorithmus:** Die Vermeidung von Wiederholungspaarungen erfolgt per Greedy-Paarung
 innerhalb der Score-Gruppen plus zwei Tausch-Heuristiken bei Konflikten – kein vollständiges
 Backtracking. In seltenen Grenzfällen (viele Wiederholungen über mehrere Runden, viele Freilose)

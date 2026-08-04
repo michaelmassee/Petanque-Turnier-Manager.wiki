@@ -40,6 +40,13 @@ Freilos immer als Sieg mit fest verrechneten **126 Wertungspunkten** (100 Siegau
 unabhängig von der Konfiguration „Freispiel Punkte +/-“ (die nur die Ergebnis-Zellen im Spielplan
 vorbelegt).
 
+## Zeitplan-Feature
+
+Zusätzlich zum spielinternen Zeitlimit (siehe unten) kann optional das Zeitplan-Feature aktiviert
+werden: Es teilt eine zu große Runde automatisch in mehrere zeitlich versetzte Durchgänge auf,
+berechnet deren Start-/Endzeiten und nummeriert die Bahnen pro Durchgang neu. Details siehe
+[Zeitplan-Feature](Zeitplan-Feature).
+
 ## Zeitlimit
 
 Formule X erlaubt gewertete Ergebnisse unter 13 Punkten. Das macht es ideal für Abend- und Winterturniere mit hartem Zeitplan.

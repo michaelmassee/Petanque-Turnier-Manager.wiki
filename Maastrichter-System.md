@@ -17,6 +17,12 @@ Ablauf:
 
 Die klassische Spezifikation (3 Siege → A, 2 Siege → B, 1 Sieg → C, 0 Siege → D) wird damit nicht exakt umgesetzt.
 
+## Zeitplan-Feature
+
+Für die Schweizer Vorrunden kann optional eine automatische Aufteilung großer Runden in mehrere
+zeitlich versetzte Durchgänge aktiviert werden (übernimmt die Logik des Schweizer Systems 1:1).
+Details siehe [Zeitplan-Feature](Zeitplan-Feature).
+
 ## Cadrage-Berechnung
 
 ```

@@ -35,6 +35,7 @@
 [Siegergeld](Siegergeld)
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
+[Zeitplan-Feature](Zeitplan-Feature)
 **Für Entwickler**
 [Entwicklungsumgebung](Entwicklungsumgebung)
 [Architektur: Threading](Architektur-Threading)
