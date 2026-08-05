@@ -1,5 +1,13 @@
 # Installation
 
+## Video-Anleitung
+
+[![Installation des Pétanque-Turnier-Managers](https://img.youtube.com/vi/yim81GRm-ZI/hqdefault.jpg)](https://www.youtube.com/watch?v=yim81GRm-ZI&t=43s)
+
+Das Video startet direkt beim Installationsabschnitt.
+
+---
+
 ## Systemvoraussetzungen
 
 Um den Turnier-Manager reibungslos nutzen zu können, müssen folgende Voraussetzungen erfüllt sein:
