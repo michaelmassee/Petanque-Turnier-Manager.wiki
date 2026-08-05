@@ -59,6 +59,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [FTP-Server](FTP-Server)
 - [KI-Assistent](KI-Assistent)
 - [Siegergeld](Siegergeld)
+- [Planungsrechner](Planungsrechner)
 - [Formeln](Formeln)
 - [Makros & Formeln](Makros-und-Formeln)
 - [Zeitplan-Feature](Zeitplan-Feature)

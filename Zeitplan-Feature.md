@@ -21,6 +21,10 @@ oder Wertung.
 (nutzt intern dieselbe Logik wie das Schweizer System) und [Formule X](Formule-X). Siehe
 [Warum nur diese drei Systeme?](#warum-nur-diese-drei-systeme) weiter unten.
 
+> Zur reinen **Vorab-Planung** ohne laufendes Turnier (z. B. um passende Werte für Zeitlimit,
+> Bahnenzahl oder Startzeit zu ermitteln, bevor überhaupt ein Turnier angelegt wird) eignet sich der
+> eigenständige [Planungsrechner](Planungsrechner).
+
 ## Aktivieren und konfigurieren
 
 Alle Einstellungen werden im **Zeitplan-Dialog** im Konfigurationsblatt des jeweiligen
