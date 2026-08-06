@@ -49,7 +49,7 @@ aufgeteilt; jede Gruppe spielt einen eigenen Jeder-gegen-Jeden-Spielplan und bek
 Rangliste. Zusätzlich stehen dann folgende Schritte zur Verfügung:
 
 1. **Gesamtrangliste** erstellt eine gruppenübergreifende Rangliste, sortiert nach der Option
-   **Gesamtrangliste Sortiermodus** (Snake nach Gruppenplatz oder absolute Werte).
+   **Gesamtrangliste Sortierung** (Snake nach Gruppenplatz oder absolute Werte).
 2. **Finalrunde erstellen** erzeugt aus der Gesamtrangliste eine K.-O.-Finalrunde
    (Turnierbaum) für die besten Teams.
 
@@ -65,7 +65,7 @@ einfaches Jeder-gegen-Jeden.
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname im Spielplan |
 | Gruppengroesse | Integer | 0 | 0 = eine Gruppe; größer 0 teilt Teams in Gruppen dieser Größe |
-| Gesamtrangliste Sortiermodus | Auswahl | Nach Gruppenplatz | „Nach Gruppenplatz“ (Snake: 1A,1B,…,2A,2B,…) oder „Absolute Werte“ (alle Teams gemeinsam nach Siege/Punkte) |
+| Gesamtrangliste Sortierung | Auswahl | Nach Gruppenplatz | „Nach Gruppenplatz“ (Snake: 1A,1B,…,2A,2B,…) oder „Absolute Werte“ (alle Teams gemeinsam nach Siege/Punkte) |
 | Rueckrunde | Boolean | false | Rückrunde zusätzlich zum einfachen Jeder-gegen-Jeden erzeugen |
 | Freispiel Punkte + | Integer | 13 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Freispiel Punkte - | Integer | 7 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |

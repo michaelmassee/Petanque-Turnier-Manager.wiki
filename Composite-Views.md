@@ -24,9 +24,11 @@ Composite Views werden über **Extras → Optionen → PétTurnMngr → Composit
 | + Hinzufügen | Öffnet den Detail-Dialog für einen neuen Composite View auf dem nächsten freien Port ab 9100 |
 | Bearbeiten | Öffnet den Detail-Dialog für den ausgewählten View |
 | Löschen | Entfernt den ausgewählten View (inkl. zugehöriger [Webserver-Regie](Webserver-Regie)-Verknüpfungen) |
+| Exportieren | Speichert alle konfigurierten Composite Views als JSON-Datei (siehe [Export/Import](#exportimport) unten) |
+| Importieren | Lädt Composite Views aus einer zuvor exportierten JSON-Datei und fügt sie der bestehenden Liste hinzu |
 
-Jede Aktion (Hinzufügen/Bearbeiten/Löschen) speichert sofort und aktualisiert bereits laufende
-Anzeigen live, ohne dass die Optionsseite mit „OK" verlassen werden muss.
+Jede Aktion (Hinzufügen/Bearbeiten/Löschen/Importieren) speichert sofort und aktualisiert bereits
+laufende Anzeigen live, ohne dass die Optionsseite mit „OK" verlassen werden muss.
 
 ## Der Detail-Dialog
 
@@ -84,7 +86,7 @@ Optionsseite je nach gewähltem Turniersystem ein-/ausgeblendet werden.
 
 | Einstellung | Beschreibung |
 |---|---|
-| Name | Anzeigename des Composite View (erscheint u. a. in der [Webserver-Regie](Webserver-Regie)-Auswahl) |
+| Name | Anzeigename des Composite View (erscheint u. a. in der [Webserver-Regie](Webserver-Regie)-Auswahl). **Pflichtfeld** – jeder Composite View braucht einen eigenen, nicht-leeren Namen, der unter allen Views eindeutig ist (Groß-/Kleinschreibung wird dabei unterschieden, „Ansicht" und „ansicht" gelten also als zwei verschiedene Namen) |
 | Zoom | Globaler Zoom-Faktor (10–500 %), wirkt zusätzlich zum Zoom der einzelnen Panels |
 | Kopf-/Fußzeile global | Rendert Kopf-/Fußzeile aus Panel 0 einmal für die gesamte Ansicht statt pro Panel |
 
@@ -112,12 +114,32 @@ Beim Speichern werden alle Composite Views geprüft:
 - Port darf nicht leer sein und muss zwischen 1 und 65535 liegen
 - Jeder Port darf nur einmal verwendet werden (auch nicht doppelt mit dem
   [Webserver-Regie](Webserver-Regie)-Port)
+- Name darf nicht leer sein und muss unter allen Composite Views eindeutig sein (case-sensitiv)
 - Mindestens ein Panel muss konfiguriert sein
 - Zoom muss zwischen 10 und 500 % liegen, sichtbarer Tabellenanteil zwischen 10 und 100 %
 - Randdicke muss zwischen 0 und 50, Rand-Transparenz zwischen 0 und 100 liegen
 
 Bei einem Fehler wird die betroffene Zeile in der Fehlermeldung benannt; es wird nichts
 gespeichert, bis alle Einträge gültig sind.
+
+## Export/Import
+
+Über die Buttons **Exportieren** und **Importieren** auf der Optionsseite lässt sich die
+komplette Composite-View-Konfiguration als JSON-Datei sichern und wieder einspielen – z. B. um
+eine aufwendig gebaute Ansicht auf einen anderen Rechner zu übertragen oder vor größeren
+Änderungen ein Backup anzulegen.
+
+- **Exportieren** schreibt die aktuelle Liste aller Composite Views (inkl. Panels, Split-Layout
+  und Rahmen-Konfiguration) als JSON-Datei über einen Datei-Auswahldialog.
+- **Importieren** liest eine solche JSON-Datei ein und **hängt** die enthaltenen Views an die
+  bereits vorhandene Liste **an** – bestehende Composite Views gehen dabei nicht verloren.
+- Kollidiert der Port eines importierten Views mit einem bereits vorhandenen (oder einem anderen
+  Eintrag aus derselben Import-Datei), wird automatisch ein neuer freier Port vergeben.
+- Ebenso wird bei einem doppelten oder leeren Namen automatisch ein eindeutiger Name erzeugt
+  (z. B. durch Anhängen von „(2)", „(3)", …, oder bei leerem Namen ein Platzhalter auf Basis des
+  Ports).
+- Der Import wird sofort gespeichert und bereits laufende Composite-View-Anzeigen werden live
+  aktualisiert, genau wie beim manuellen Hinzufügen/Bearbeiten.
 
 ## Zusammenspiel mit der Webserver-Regie
 

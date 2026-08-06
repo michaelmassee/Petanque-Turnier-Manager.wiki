@@ -246,6 +246,42 @@ Weitere Details: siehe [Formeln](Formeln)
 
 ---
 
+### PTM.ALG.BOOLEANPROPERTY(propname)
+
+Liest einen Boolean-Konfigurationswert aus den Dokumenteigenschaften.
+
+```
+=PTM.ALG.BOOLEANPROPERTY("SetzpositionenBeachten")
+```
+
+**Parameter:** `propname` – Name der Dokumenteigenschaft (String)
+**Rückgabe:** Integer (0/1)
+
+---
+
+### PTM.ALG.TEAMANZEIGE(teamnameAnzeigen; anzSpieler; vereinsnameAnzeigen; meldelistenZeile)
+
+Formatiert eine Meldelisten-Zeile als Team-Anzeigetext.
+
+Weitere Details: siehe [Formeln](Formeln)
+
+---
+
+## Weitere Funktionsfamilien
+
+Neben `PTM.ALG.*` stellt das Plugin noch weitere Funktionspräfixe bereit. Die vollständige
+Parameter-Referenz für alle folgenden Funktionen steht in [Formeln](Formeln):
+
+| Präfix | Zweck |
+|---|---|
+| `PTM.CADRAGE.*` | Cadrage-Berechnungen für das K.-O.-System (Anzahl Cadrage-Teams, Ziel-Teamanzahl, ...) |
+| `PTM.SUPERMELEE.*` | Doublette-/Triplette-Aufteilung und Paarungs-/Bahnenberechnung für Supermêlée |
+| `PTM.POULE.*` | Gruppeneinteilung (Vierer-/Dreiergruppen) für Poule-A/B |
+| `PTM.DB.SPIELER.*` | Zugriff auf die Spieler-Datenbank (Anzahl, Suche) |
+| `PTM.PLANUNG.*` | Eigenständiger Planungsrechner (Durchgänge pro Runde, Zeitlimit, Turnierende, kompletter Zeitplan) – siehe auch [Planungsrechner](Planungsrechner) |
+
+---
+
 ## Formeln in VB-Makros setzen
 
 Formeln können auch per Makro in Zellen eingetragen werden:

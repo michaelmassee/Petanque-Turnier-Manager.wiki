@@ -1,6 +1,6 @@
 # Formeln (Calc-Funktionen)
 
-Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADRAGE.`, `PTM.SUPERMELEE.`, `PTM.POULE.` und `PTM.DB.SPIELER.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
+Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADRAGE.`, `PTM.SUPERMELEE.`, `PTM.POULE.`, `PTM.DB.SPIELER.` und `PTM.PLANUNG.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
 
 ---
 
@@ -210,4 +210,63 @@ Anzahl der Spieler in der Spieler-Datenbank.
 
 ```
 =PTM.DB.SPIELER.SUCHE("Meier"; FALSCH)
+```
+
+---
+
+## PTM.PLANUNG.* – Eigenständiger Planungsrechner
+
+Diese Funktionen berechnen live einen Zeitplan für ein Turnier, unabhängig vom Turniersystem und
+ohne dass ein Turnierdokument angelegt sein muss. Sie werden vom [Planungsrechner](Planungsrechner)
+verwendet, lassen sich aber auch frei in eigenen Tabellenblättern nutzen. Uhrzeit-Parameter (`start`,
+`ende`) sind echte Calc-Zeitwerte (Bruchteil eines 24-Stunden-Tages, z. B. `09:00` = `0,375`) – am
+einfachsten über eine mit dem Zeitformat `HH:MM` formatierte Eingabezelle.
+
+### PTM.PLANUNG.DURCHGAENGE_PRO_RUNDE(anzTeams; anzBahnen)
+
+**Parameter:**
+- `anzTeams` – Anzahl teilnehmender Teams (Integer)
+- `anzBahnen` – Anzahl verfügbarer Spielbahnen (Integer)
+
+**Rückgabe:** Integer (Anzahl Durchgänge, die pro Runde nötig sind, damit alle Teams spielen können; `0` bei ungültigen Eingaben)
+
+```
+=PTM.PLANUNG.DURCHGAENGE_PRO_RUNDE(32; 8)
+```
+
+### PTM.PLANUNG.ZEITLIMIT(start; ende; anzTeams; anzBahnen; anzRunden; durchgangPauseMin; rundenPauseMin)
+
+**Parameter:**
+- `start` – Turnierbeginn (Zeitwert)
+- `ende` – gewünschtes Turnierende (Zeitwert)
+- `anzTeams` – Anzahl teilnehmender Teams (Integer)
+- `anzBahnen` – Anzahl verfügbarer Spielbahnen (Integer)
+- `anzRunden` – Anzahl geplanter Runden (Integer)
+- `durchgangPauseMin` – Pause zwischen zwei Durchgängen in Minuten (Integer)
+- `rundenPauseMin` – Pause zwischen zwei Runden in Minuten (Integer)
+
+**Rückgabe:** Integer (errechnetes Zeitlimit pro Durchgang in Minuten, sodass das Turnier zwischen `start` und `ende` passt; `0` bei ungültigen Eingaben)
+
+```
+=PTM.PLANUNG.ZEITLIMIT(A1; A2; 32; 8; 5; 5; 10)
+```
+
+### PTM.PLANUNG.TURNIER_ENDE(start; anzTeams; anzBahnen; anzRunden; durchgangPauseMin; rundenPauseMin; zeitlimitMin)
+
+**Parameter:** wie oben, zusätzlich `zeitlimitMin` – Zeitlimit pro Durchgang in Minuten (Integer)
+
+**Rückgabe:** String im Format `HH:MM` (voraussichtliches Turnierende; leerer String bei ungültigen Eingaben)
+
+```
+=PTM.PLANUNG.TURNIER_ENDE(A1; 32; 8; 5; 5; 10; 20)
+```
+
+### PTM.PLANUNG.ZEITPLAN(start; anzTeams; anzBahnen; anzRunden; durchgangPauseMin; rundenPauseMin; zeitlimitMin)
+
+**Parameter:** identisch zu `PTM.PLANUNG.TURNIER_ENDE`
+
+**Rückgabe:** 2D-Bereich mit einer Zeile je Runde/Durchgang: Runde-Nr., Durchgang-Nr., Startzeit (`HH:MM`), Endzeit (`HH:MM`). Bei ungültigen Eingaben wird eine leere Tabelle geliefert (keine Fehlerzelle).
+
+```
+=PTM.PLANUNG.ZEITPLAN(A1; 32; 8; 5; 5; 10; 20)
 ```

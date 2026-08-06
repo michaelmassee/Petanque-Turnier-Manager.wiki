@@ -1,7 +1,10 @@
 # Architektur: Blattschutz im Turnier-Modus
 
 > Diese Seite richtet sich an Entwickler, die am Plugin-Code arbeiten. Für die Bedienung des
-> fertigen Plugins siehe [Turnieransicht](Turnieransicht).
+> fertigen Plugins siehe [Turnieransicht](Turnieransicht). Diese Seite ist ein Überblick; die
+> vollständige, im Code-Repository gepflegte Referenz (inkl. Named-Ranges-Pflichtregeln beim
+> Registrieren neuer Blattschutz-Konfigurationen und Lebenszyklus-Verhalten bei Sheet-Umbenennung/
+> -Verschiebung/-Kopie) steht in `turniersysteme/BLATTSCHUTZ.md`.
 
 ## Zweck
 
@@ -35,7 +38,9 @@ tab-geschützt. Ausschließlich die für die Erfassung nötigen Zellen bleiben �
 
 - Klasse: `com.sun.star.util.CellProtection` (nicht `sheet`!)
 - Editierbar-Flag: **`IsLocked`** (nicht `IsProtected`)
-- Immer alle Flags (`IsHidden`, `IsFormulaHidden`, `IsPrintHidden`) mitschreiben
+- Immer den **alten Wert lesen**, ein neues `CellProtection`-Objekt schreiben und dabei alle
+  übrigen Flags (`IsHidden`, `IsFormulaHidden`, `IsPrintHidden`) unverändert übernehmen – nicht
+  einfach ein frisches Objekt nur mit `IsLocked` setzen, sonst gehen die anderen Flags verloren
 
 ## Command-Scope (Lazy-Unprotect)
 

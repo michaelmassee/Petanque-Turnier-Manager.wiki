@@ -87,18 +87,34 @@ Die UNO-Klassen werden aus `/usr/lib/libreoffice/program/classes/` eingebunden (
 
 ```
 src/main/java/de/petanqueturniermanager/
-  comp/          – LibreOffice-Integration, Startup, Menü-Dispatch
-  helper/        – UNO-API-Abstraktionen (SheetHelper, Lo, BorderFactory, ...)
-  model/         – Datenklassen (Team, Spieler, SpielErgebnis, ...)
-  basesheet/     – Basisklassen für Tabellenblatt-Typen
-  algorithmen/   – Kernalgorithmen (Schweizer System, Supermêlée, ...)
-  supermelee/    – Supermêlée-Turniersystem
-  liga/          – Liga-Turniersystem
+  comp/            – LibreOffice-Integration, Startup, Menü-Dispatch, globale Plugin-Einstellungen
+  helper/          – UNO-API-Abstraktionen (SheetHelper, Lo, BorderFactory, ...)
+  model/           – Datenklassen (Team, Spieler, SpielErgebnis, ...)
+  basesheet/       – Basisklassen für Tabellenblatt-Typen
+  algorithmen/     – Kernalgorithmen (Schweizer System, Supermêlée, Poule, Kaskaden, Formule X, ...)
+  exception/       – Projektweite Exception-Klassen
+  supermelee/      – Supermêlée-Turniersystem
+  liga/            – Liga-Turniersystem
   jedergegenjeden/ – Jeder-gegen-Jeden-System
-  schweizer/     – Schweizer System
-  konfigdialog/  – Konfigurationsdialoge
-  addin/         – Generiertes Java-Interface (XGlobal) aus IDL
-  addins/        – Calc-Add-in Implementierungen (GlobalImpl)
+  schweizer/       – Schweizer System
+  forme/           – K.-O.-Grundlagen (Cadrage, KO-Runden)
+  ko/              – K.-O.-System
+  maastrichter/    – Maastrichter System
+  poule/           – Poule-A/B-System
+  kaskade/         – Kaskaden-K.O.-System
+  formulex/        – Formule-X-System
+  triptete/        – Trip-Tête-System
+  konfigdialog/    – Konfigurationsdialoge
+  addin/           – Generiertes Java-Interface (XGlobal) aus IDL
+  addins/          – Calc-Add-in Implementierungen (GlobalImpl, PTM.ALG.*/PTM.PLANUNG.*/...)
+  ki/              – KI-Assistent (Turniererstellung, NotebookLM-Export)
+  planungsrechner/ – Eigenständiger Planungsrechner (PTM.PLANUNG.*-Live-Formeln)
+  webserver/       – Webserver, Composite Views, Webserver-Regie
+  sidebar/         – Sidebar-Panels (Info, Sheet-Liste, Webserver-Regie)
+  siegergeld/      – Siegergeld-Berechnung
+  spielerdb/       – Spieler-Datenbank (SQLite, Import/Export)
+  timer/           – Turnier-Timer
+  toolbar/         – Toolbar-Steuerung (Spieltag-/Timer-Toolbar)
 ```
 
 ---

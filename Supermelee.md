@@ -9,7 +9,7 @@ Beim Supermêlée melden sich die Spieler **individuell** an. Die Teams werden f
 - Spieler werden pro Spielrunde nur einmal im gleichen Team gelost
 - Flexibler Ein-/Ausstieg: Spieler können jederzeit ein- oder aussteigen
 - Setzpositionen: Spieler mit gleicher Setzposition werden nicht im selben Team gelost
-- Optional mit Zeitlimit: Das Spiel muss nicht bis 13 gespielt werden
+- Optional mit Zeitlimit (Schiedsrichter-/Organisationsregel, siehe [Zeitlimit-Variante](#zeitlimit-variante) unten): Das Spiel muss nicht bis 13 gespielt werden
 - Mehrere Spieltage möglich; bei mehreren Spieltagen wird der schlechteste Spieltag gestrichen
 - Fehlrunden (nicht gespielte Runden): standardmäßig 0:13
 
@@ -60,9 +60,9 @@ Die Konfiguration erfolgt über **PétTurnMngr → Konfiguration → Turnier**.
 
 | Option | Typ | Standard | Beschreibung |
 |---|---|---|---|
-| Supermêlée Modus | Auswahl | T | T=Triplette, D=Doublette |
-| Nicht ges. Runde – Punkte (−) | Integer | 13 | Verlust-Punkte für nicht gespielte Runde |
-| Nicht ges. Runde – Punkte (+) | Integer | 0 | Gewinn-Punkte für nicht gespielte Runde |
+| Supermêlée Modus | Auswahl | Triplette | Triplette (Standard) oder Doublette – legt fest, in welcher Teamgröße standardmäßig ausgelost wird |
+| Nicht gespielte Runde, - Punkte | Integer | 13 | Verlust-Punkte für nicht gespielte Runde |
+| Nicht gespielte Runde, + Punkte | Integer | 0 | Gewinn-Punkte für nicht gespielte Runde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
 | Setzpositionen beachten | Boolean | true | Setzpositionen aus Meldeliste berücksichtigen |
 | Spielrunde Plan | Boolean | false | Rundenplan mit jeder Runde erstellen |
@@ -93,8 +93,8 @@ Der Algorithmus teilt die Spieler wie folgt auf:
 - Rest 1 → zwei Doublettes
 - Rest 2 → eine Doublette
 
-Bei aktivierter Option „Nur Doublette" werden bei gerader Spielerzahl ausschließlich Doublettes gebildet.
+Ist der **Supermêlée Modus** in der Konfiguration auf „Doublette" gestellt, werden ausschließlich Doublettes gebildet (die obige Modulo-Aufteilung gilt dann nicht). Es gibt keine separate Checkbox dafür – die Teamgröße wird ausschließlich über diese eine Auswahl gesteuert.
 
 ## Zeitlimit-Variante
 
-Wenn ein Zeitlimit gesetzt ist, wird eine zusätzliche Runde aufgenommen (Zusatzaufnahme), sobald das Zeitlimit abgelaufen ist. Die Ergebnisse werden nach aktuellem Spielstand gewertet.
+Ein Zeitlimit ist keine PTM-Konfigurationsoption, sondern eine reine Schiedsrichter-/Organisationsregel: Der Turnierleiter kann z. B. „60 Minuten + 1 Aufnahme" ansagen. Läuft die Zeit ab, wird noch die laufende Aufnahme zu Ende gespielt (Zusatzaufnahme), danach zählt der aktuelle Spielstand als Endergebnis. Die Ergebnisse werden anschließend ganz normal in die Spielrunden-Tabelle eingetragen – PTM selbst kennt kein Zeitlimit und muss dafür nicht konfiguriert werden. Unentschieden sind dabei nicht möglich, siehe [Formeln](Formeln) für die reguläre bis-13-Wertung.

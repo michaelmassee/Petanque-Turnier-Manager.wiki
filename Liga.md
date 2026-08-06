@@ -46,7 +46,6 @@ Der Spielplan sollte nach Turnierbeginn nicht mehr neu erzeugt werden, wenn bere
 | Option | Typ | Standard | Beschreibung |
 |---|---|---|---|
 | Gruppenname | Text | (leer) | Gruppen-/Liganame |
-| Download URL | Text | (leer) | Basis-URL für Downloads |
 | Freispiel Punkte + | Integer | 13 | Konfigurationsoption für ein Freilos (in der Liga-Rangliste derzeit ohne erkennbare Auswirkung) |
 | Freispiel Punkte - | Integer | 7 | Konfigurationsoption für ein Freilos (in der Liga-Rangliste derzeit ohne erkennbare Auswirkung) |
 | Kopfzeile Links | Text | (leer) | Linker Kopfzeilentext |

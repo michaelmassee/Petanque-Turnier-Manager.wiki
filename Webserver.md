@@ -36,7 +36,7 @@ Der Konfigurationsdialog ist über **PétTurnMngr → Webserver → Konfiguratio
 | Einstellung | Werte | Standard | Beschreibung |
 |---|---|---|---|
 | Port | 1 – 65535 | 9000 | TCP-Port des HTTP-Servers |
-| Tabellentyp | siehe unten | `SPIELTAG_RANGLISTE` | Welches Sheet angezeigt wird |
+| Tabellentyp | siehe unten | `RANGLISTE` | Welches Sheet angezeigt wird |
 | Zoom | 10 – 500 % | 100 % | Darstellungsgröße im Browser |
 | Zentrieren | Ja / Nein | Nein | Tabelle horizontal zentrieren |
 
@@ -50,18 +50,29 @@ Der Konfigurationsdialog ist über **PétTurnMngr → Webserver → Konfiguratio
 
 ## Tabellentypen
 
+Die Tabellentypen sind **system-agnostisch**: dieselbe generische Rolle (z. B. `RANGLISTE`) löst
+sich automatisch auf das im Dokument aktive Turniersystem auf – ein Composite View oder
+Webserver-Port muss also nicht pro Turniersystem neu konfiguriert werden.
+
 | Schlüssel | Beschreibung |
 |---|---|
-| `SPIELTAG_RANGLISTE` | Aktuellste Spieltag-Rangliste (Supermêlée) – **Standard** |
-| `SPIELTAG_TEILNEHMER` | Teilnehmerliste des aktiven Spieltags (Supermêlée) |
-| `SPIELTAG_AKTUELLE_SPIELRUNDE` | Aktuelle Supermêlée Spielrunde |
-| `SUPERMELEE_ENDRANGLISTE` | Supermêlée Endrangliste |
-| `SCHWEIZER_RANGLISTE` | Schweizer System – Rangliste |
-| `SCHWEIZER_SPIELRUNDE` | Schweizer System – aktuellste Spielrunde |
-| `SCHWEIZER_AKTUELLE_SPIELRUNDE` | Schweizer System – laufende Spielrunde |
-| `TEILNEHMER` | Meldeliste / Teilnehmerliste (alle Systeme außer Supermêlée) |
-| `JGJ_RANGLISTE` | Jeder-gegen-Jeden – Rangliste |
-| `LIGA_RANGLISTE` | Liga – Rangliste |
+| `RANGLISTE` | Rangliste des aktiven Turniersystems – **Standard** |
+| `AKTUELLE_SPIELRUNDE` | Aktuelle Spielrunde/Spielplan des aktiven Turniersystems |
+| `MELDELISTE` | Meldeliste des aktiven Turniersystems |
+| `CHECKIN` | Check-in-Liste des aktiven Turniersystems |
+| `TEILNEHMER` | Teilnehmerliste des aktiven Turniersystems |
+| `SUPERMELEE_ENDRANGLISTE` | Supermêlée-spezifisch: Gesamt-/Endrangliste über alle Spieltage |
+| `MAASTRICHTER_FINALRUNDE_A` … `_D` | Maastrichter-spezifisch: einzelnes Finalfeld |
+| `FORME_KO_GRUPPE` | K.-O.-spezifisch: einzelne K.-O.-Gruppe |
+| `POULE_KO_A` / `POULE_KO_B` | Poule-A/B-spezifisch: K.-O.-Feld A bzw. B |
+| `KASKADE_FELD_A` … `_D` | Kaskaden-K.O.-spezifisch: einzelnes Feld |
+| `JGJ_FINALRUNDE_D` | Jeder-gegen-Jeden-spezifisch: Finalrunde Gruppe D |
+
+Ältere Konfigurationen mit den früheren system-spezifischen Schlüsseln (z. B.
+`SPIELTAG_RANGLISTE`, `SCHWEIZER_RANGLISTE`, `JGJ_RANGLISTE`, `LIGA_RANGLISTE`,
+`SCHWEIZER_AKTUELLE_SPIELRUNDE`, `SPIELTAG_TEILNEHMER`, `SPIELTAG_AKTUELLE_SPIELRUNDE`) bleiben
+funktionsfähig – sie werden intern automatisch auf die generischen Schlüssel oben abgebildet und
+müssen nicht manuell angepasst werden.
 
 ---
 
@@ -100,8 +111,8 @@ Für Turniere mit Projektor und separatem Anzeigebildschirm können z. B. zwei P
 
 | Port | Tabellentyp | Zweck |
 |---|---|---|
-| 9000 | `SPIELTAG_RANGLISTE` | Anzeigebildschirm – Rangliste |
-| 9001 | `SPIELTAG_AKTUELLE_SPIELRUNDE` | Projektor – laufende Paarungen |
+| 9000 | `RANGLISTE` | Anzeigebildschirm – Rangliste |
+| 9001 | `AKTUELLE_SPIELRUNDE` | Projektor – laufende Paarungen |
 
 ### Netzwerk-URL ermitteln
 
