@@ -66,6 +66,40 @@ Ab hier greifen die Tie-Breaker (nur bei Gleichstand in 1+2):
 5. **Direktvergleich** — sofern die betroffenen Teams gegeneinander gespielt haben
 6. **Losentscheid** — deterministisch anhand der Teamnummer (falls auch der Direktvergleich kein Ergebnis liefert, z. B. bei zyklischem Dreier-Gleichstand)
 
+## Paarungsalgorithmus
+
+- **Runde 1**: freie Losung.
+- **Ab Runde 2**: Sortierung nach den obigen Auswertungskriterien, dann Paarung nach Rang:
+  Rang 1 vs. Rang 2, Rang 3 vs. Rang 4, Rang 5 vs. Rang 6 usw.
+- **Rematch-Vermeidung**: Hat z. B. Rang 1 bereits gegen Rang 2 gespielt, wird stattdessen 1 vs. 3
+  und 2 vs. 4 gepaart. PTM nutzt dafür denselben Prüfen-Tauschen-Backtracking-Mechanismus wie das
+  [Schweizer System](Schweizer-System): erst benachbarte Ränge tauschen, bei anhaltender Kollision
+  tiefer im Tauschschema suchen, im Extremfall (viele Runden, kleines Feld) wird eine bereits
+  gespielte Paarung in Kauf genommen (Float), statt das System scheitern zu lassen.
+- **Freilos** bei ungerader Teamzahl zählt immer als Sieg mit dem maximal möglichen Wertungsscore
+  (100 + 13 + 13 = 126 Punkte, unabhängig vom konfigurierten Siegaufschlag), siehe [Freilos](#freilos) oben.
+
+## Vor- und Nachteile
+
+**Vorteile**: unabhängig von der Gegnerstärke (keine Buchholz-Logik nötig); geeignet für große
+Felder in Kombination mit Zeitbegrenzung; klare, eindeutige Rangliste durch reine Summenwertung;
+Rundenzahl frei wählbar; kein Team scheidet vorzeitig aus.
+
+**Nachteile**: weniger „Drama" als ein klassisches K.-O.-Finale; Teams mit hohen Punktsiegen sind
+klar im Vorteil; knappe Überraschungssiege (z. B. 13:12 nach zwischenzeitlichem 0:12) werden in
+der Wertung kaum belohnt, da nur das Endergebnis zählt.
+
+## Empfehlungen für die Turnierleitung
+
+**Rundenanzahl** (Richtwerte, bestimmt zugleich den Siegaufschlag – siehe oben): bis 16 Teams →
+4 Runden; bis 32 Teams → 5 Runden; bis 64 Teams → 6 Runden; ab 100+ Teams → 7–8 Runden.
+
+**Zeitmanagement**: übliches Zeitlimit 40–60 Minuten pro Runde plus eine laufende Aufnahme;
+Ergebnisse möglichst sofort eintragen, damit die nächste Runde zügig gepaart werden kann.
+
+**Bahnenbedarf**: etwa die Hälfte der Teamzahl an Bahnen (ein Spiel = zwei Teams); Beispiel:
+50 Teams → 25 Paarungen → 13 Bahnen.
+
 ## Menü-Workflow
 
 | Menüpunkt | Beschreibung |

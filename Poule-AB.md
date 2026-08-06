@@ -37,15 +37,69 @@ Bei ungerader Teamzahl entstehen 3er-Poules (Jeder gegen Jeden, 3 Spiele):
 
 Tie-Break: Siege → Punktdifferenz → Direktvergleich
 
+## K.-O.-Phase: A- und B-Turnier
+
+Nach der Vorrunde laufen das A- und das B-Turnier unabhängig voneinander als klassisches
+K.-O.-System (Viertelfinale → Halbfinale → Finale je nach Teamzahl). Die Setzung erfolgt „über
+Kreuz", damit Teams aus derselben Poule möglichst spät wieder aufeinandertreffen:
+
+```
+Poule 1 (Platz 1) vs Poule 2 (Platz 2)
+Poule 3 (Platz 1) vs Poule 4 (Platz 2)
+Poule 2 (Platz 1) vs Poule 1 (Platz 2)
+Poule 4 (Platz 1) vs Poule 3 (Platz 2)
+```
+
 ## Cadrage (Zwischenrunde)
 
-Wenn ein K.O.-Feld keine Zweierpotenz ergibt, wird eine Cadrage gespielt:
+Wenn ein K.O.-Feld (A- oder B-Turnier) keine Zweierpotenz ergibt, wird eine Cadrage gespielt:
 
 ```
 Ziel       = größte Zweierpotenz ≤ Teamanzahl
 Differenz  = Teamanzahl − Ziel
 Cadrage    = 2 × Differenz Teams spielen eine Ausscheidungsrunde
 ```
+
+Beispiele: 10 Teams → Cadrage auf 8 (4 Spiele); 6 Teams → Cadrage auf 4 (4 Spiele); 12 Teams →
+Cadrage auf 8 (8 Spiele).
+
+## Beispiele für größere Turniere
+
+### 16 Teams (Standardfall)
+
+4 Poules à 4 Teams → 8 Teams ins A-Turnier, 8 Teams ins B-Turnier. Beide K.O.-Felder sind bereits
+Zweierpotenzen, es ist keine Cadrage nötig.
+
+### 14 Teams (mit zwei 3er-Poules)
+
+Poule-Einteilung: A und B mit je 4 Teams, C und D mit je 3 Teams.
+
+- **A-Turnier**: je 2 Teams aus A/B + 2 Teams aus C/D = 8 Teams (keine Cadrage).
+- **B-Turnier**: je 2 Teams aus A/B + jeweils der 3.-Platzierte aus C und D = 6 Teams → Cadrage
+  auf 4.
+
+### 28 Teams (7 Poules)
+
+7 Poules ergeben je 7 Teams für das A- und das B-Turnier (14 Teams pro K.-O.-Feld). Beide Felder
+brauchen eine Cadrage auf 8 (12 Teams spielen jeweils die Cadrage-Runde).
+
+### 50 Teams
+
+Poule-Einteilung: 12 Poules à 4 Teams (48 Teams) plus eine Sonderfall-Poule mit 2 Teams (ein
+einzelnes Spiel). Sowohl A- als auch B-Turnier haben dadurch 25 Teams → Cadrage auf 16 (18 Teams
+spielen jeweils die Cadrage-Runde).
+
+## Praxis-Empfehlungen für die Turnierleitung
+
+**Bahnenplanung** (Richtwerte): 16 Teams → mindestens 8 Bahnen; 32 Teams → 16 Bahnen;
+64 Teams → 24–32 Bahnen.
+
+**Zeitplanung** (Erfahrungswerte): 4er-Poule-Vorrunde → 2–3 Stunden; 3er-Poule-Vorrunde →
+1–1,5 Stunden; K.-O.-Phase → 3–4 Stunden.
+
+**Häufige Probleme**: zu wenig Bahnen führt zu Verzögerungen; unklare Struktur beim Ausrufen der
+Spiele; unklare Cadrage-Zuteilung. Klare Poule-Anzeigetafeln (z. B. per [Webserver](Webserver)
+oder [Composite Views](Composite-Views)) und eine live aktualisierte Ergebnisführung beugen dem vor.
 
 ## Menü-Workflow
 
