@@ -125,21 +125,97 @@ gespeichert, bis alle Einträge gültig sind.
 ## Export/Import
 
 Über die Buttons **Exportieren** und **Importieren** auf der Optionsseite lässt sich die
-komplette Composite-View-Konfiguration als JSON-Datei sichern und wieder einspielen – z. B. um
-eine aufwendig gebaute Ansicht auf einen anderen Rechner zu übertragen oder vor größeren
-Änderungen ein Backup anzulegen.
+komplette Composite-View-Konfiguration als JSON-Datei sichern und wieder einspielen.
 
-- **Exportieren** schreibt die aktuelle Liste aller Composite Views (inkl. Panels, Split-Layout
-  und Rahmen-Konfiguration) als JSON-Datei über einen Datei-Auswahldialog.
-- **Importieren** liest eine solche JSON-Datei ein und **hängt** die enthaltenen Views an die
-  bereits vorhandene Liste **an** – bestehende Composite Views gehen dabei nicht verloren.
-- Kollidiert der Port eines importierten Views mit einem bereits vorhandenen (oder einem anderen
-  Eintrag aus derselben Import-Datei), wird automatisch ein neuer freier Port vergeben.
-- Ebenso wird bei einem doppelten oder leeren Namen automatisch ein eindeutiger Name erzeugt
-  (z. B. durch Anhängen von „(2)", „(3)", …, oder bei leerem Namen ein Platzhalter auf Basis des
-  Ports).
-- Der Import wird sofort gespeichert und bereits laufende Composite-View-Anzeigen werden live
-  aktualisiert, genau wie beim manuellen Hinzufügen/Bearbeiten.
+### Anwendungsfälle
+
+- **Umzug auf einen anderen Rechner**: eine aufwendig gebaute Ansicht (Split-Layout, mehrere
+  Panels, Rahmen-Animation) muss nicht am neuen Rechner manuell nachgebaut werden.
+- **Backup vor größeren Änderungen**: vor dem Umbau eines bestehenden Composite Views einmal
+  exportieren, um im Fehlerfall den alten Stand wieder importieren zu können.
+- **Vorlagen weitergeben**: ein einmal gebautes Composite-View-Set (z. B. „Anzeigebildschirm +
+  Projektor" für ein bestimmtes Turnierformat) lässt sich als Datei an andere PTM-Nutzer
+  weitergeben.
+- **Mehrere Sets parallel pflegen**: da der Import an die bestehende Liste **anhängt**, lassen
+  sich z. B. „Composite Views – Halle A.json" und „Composite Views – Halle B.json" bei Bedarf
+  nacheinander in dieselbe Installation importieren.
+
+### Exportieren
+
+1. **Exportieren** klicken – ein Dateiauswahldialog mit Titel „Composite Views exportieren"
+   öffnet sich, vorbelegt mit dem Dateinamen `composite-views.json` und dem Filter „JSON" (`*.json`).
+2. Zielordner und Dateiname wählen, Dialog bestätigen.
+3. PTM schreibt die **aktuelle Arbeitskopie** aller Composite Views (inkl. Panels, Split-Layout
+   und Rahmen-Konfiguration) als JSON-Datei – auch noch nicht mit „OK" bestätigte Änderungen der
+   aktuellen Sitzung werden dabei mit exportiert.
+4. Erfolgsmeldung: „_N_ Composite View(s) exportiert nach: _Pfad_".
+
+### Importieren
+
+1. **Importieren** klicken – ein Dateiauswahldialog mit Titel „Composite Views importieren"
+   öffnet sich, gefiltert auf `*.json`.
+2. Zuvor exportierte JSON-Datei auswählen, Dialog bestätigen.
+3. PTM liest die Datei ein und **hängt** die enthaltenen Views an die bereits vorhandene Liste
+   **an** – bestehende Composite Views bleiben unverändert erhalten, nichts wird überschrieben
+   oder ersetzt.
+4. Konflikte werden automatisch aufgelöst, bevor gespeichert wird:
+   - **Port-Konflikt** (Port bereits vergeben, auch innerhalb derselben Import-Datei): der
+     importierte View bekommt automatisch den nächsten freien Port (ab 9100, wie beim manuellen
+     Hinzufügen).
+   - **Namens-Konflikt** (Name bereits vergeben oder leer): der Name wird automatisch eindeutig
+     gemacht – bei einem bereits vergebenen Namen durch Anhängen von „ (2)", „ (3)", …, bei
+     fehlendem Namen durch einen Platzhalter auf Basis des (bereits aufgelösten) Ports, z. B.
+     „View 9103".
+5. Der Import wird sofort gespeichert und bereits laufende Composite-View-Anzeigen werden live
+   aktualisiert, genau wie beim manuellen Hinzufügen/Bearbeiten/Löschen.
+6. Erfolgsmeldung: „_N_ Composite View(s) importiert."
+
+### Fehlerfälle
+
+| Situation | Verhalten |
+|---|---|
+| Datei ist leer oder enthält kein gültiges JSON | Fehlermeldung „Die Datei enthält keine gültige Composite-View-Konfiguration.", es wird nichts importiert |
+| Datei kann nicht gelesen/geschrieben werden (z. B. Berechtigungsproblem) | Allgemeine Fehlermeldung, Vorgang wird abgebrochen |
+| Import würde trotz automatischer Konfliktauflösung eine ungültige Konfiguration ergeben (Sicherheitsnetz) | Import wird komplett verworfen, die Liste bleibt exakt im Zustand vor dem Import-Versuch |
+
+### Dateiformat
+
+Die exportierte Datei ist ein JSON-Array – dasselbe Format, in dem PTM Composite Views auch
+intern (in der LibreOffice-Konfiguration) speichert. Sie kann bei Bedarf auch von Hand
+nachbearbeitet werden, sofern die Struktur erhalten bleibt. Minimalbeispiel für einen View mit
+einem einzelnen Rangliste-Panel:
+
+```json
+[
+  {
+    "port": 9100,
+    "name": "Anzeigebildschirm",
+    "aktiv": true,
+    "zoom": 100,
+    "mitHeaderFooter": true,
+    "layoutJson": "",
+    "panels": [
+      {
+        "typ": "BLATT",
+        "sheetConfig": "RANGLISTE",
+        "zoom": 100,
+        "sichtbarerTabellenAnteil": 100,
+        "horizontalAusrichtung": "kein",
+        "vertikalAusrichtung": "kein",
+        "blattnameAnzeigen": false,
+        "externeUrl": ""
+      }
+    ],
+    "rand": { "dicke": 0, "art": "kein", "farbe": 0, "transparenz": 0, "animation": "keine" }
+  }
+]
+```
+
+Ein leeres `layoutJson` ergibt beim Import das Standard-Layout (ein Panel, volle Fläche); bei
+mehreren Panels enthält `layoutJson` den serialisierten Split-Baum (Ergebnis der
+Split-horizontal/-vertikal-Aktionen im Detail-Dialog) und muss beim Handbearbeiten entsprechend
+mit angepasst werden. `sheetConfig` verwendet dieselben system-agnostischen Rollen wie unter
+[Sheet-Auswahl](#sheet-auswahl) beschrieben (z. B. `RANGLISTE`, `AKTUELLE_SPIELRUNDE`).
 
 ## Zusammenspiel mit der Webserver-Regie
 
