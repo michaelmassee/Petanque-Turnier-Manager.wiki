@@ -26,6 +26,10 @@ bestehenden Turniers an.
 > passenden Werte für das Zeitplan-Feature zu ermitteln, bevor das eigentliche Turnier angelegt
 > wird.
 
+## Video
+
+[![PTM Zeitplanung und Planungsrechner](https://img.youtube.com/vi/2X7MMYfDq5k/maxresdefault.jpg)](https://www.youtube.com/watch?v=2X7MMYfDq5k)
+
 ## Aufbau: zwei Blöcke nebeneinander
 
 Das Sheet „Planungsrechner" zeigt zwei vollständige, unabhängige Rechenblöcke nebeneinander. Jeder

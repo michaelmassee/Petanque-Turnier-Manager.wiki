@@ -25,6 +25,10 @@ oder Wertung.
 > Bahnenzahl oder Startzeit zu ermitteln, bevor überhaupt ein Turnier angelegt wird) eignet sich der
 > eigenständige [Planungsrechner](Planungsrechner).
 
+## Video
+
+[![PTM Zeitplanung und Planungsrechner](https://img.youtube.com/vi/2X7MMYfDq5k/maxresdefault.jpg)](https://www.youtube.com/watch?v=2X7MMYfDq5k)
+
 ## Aktivieren und konfigurieren
 
 Alle Einstellungen werden im **Zeitplan-Dialog** im Konfigurationsblatt des jeweiligen
