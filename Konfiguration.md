@@ -2,16 +2,37 @@
 
 ## Globale Plugin-Einstellungen
 
-Die globalen Einstellungen werden in der Datei `~/.petanqueTurnierManager.properties` gespeichert (Heimatverzeichnis des Benutzers).
+Die globalen Plugin-Einstellungen werden über **Extras → Optionen → PétTurnMngr → Plugin Konfiguration**
+bearbeitet. Gespeichert wird primär in der LibreOffice-Benutzerkonfiguration (also im LO-Benutzerprofil,
+nicht mehr in einer eigenen Textdatei). Nur wenn die LibreOffice-Konfiguration ausnahmsweise nicht
+verfügbar ist, weicht PTM auf eine Legacy-Datei `PetanqueTurnierManager.properties` im
+Home-Verzeichnis des Benutzers aus. Beim ersten Start nach einem Update wird ein bereits vorhandener
+Altbestand aus dieser Datei einmalig automatisch in die LibreOffice-Konfiguration übernommen; die Datei
+selbst muss nicht manuell gepflegt werden.
 
-| Property | Werte | Beschreibung |
-|---|---|---|
-| `loglevel` | `""` / `"info"` / `"debug"` | Protokollierungstiefe |
-| `backup` | `true` / `false` | Backup vor wichtigen Aktionen erstellen |
-| `autosave` | `true` / `false` | Automatisch speichern nach jeder Aktion |
-| `newversioncheck` | `true` / `false` | Neue-Version-Prüfung immer aktiv (für Entwickler) |
+Die Optionsseite bietet folgende Einstellungen (in der Reihenfolge, in der sie im Dialog erscheinen):
 
-Diese Datei kann auch über das Menü **PétTurnMngr → Info → Plugin Konfiguration** bearbeitet werden.
+| Option | Typ | Standard | Beschreibung |
+|---|---|---|---|
+| Autosave nach jeder Aktion | Boolean | Aus | Speichert das Dokument automatisch nach jeder PTM-Aktion (z. B. neue Spielrunde erzeugen, Rangliste aktualisieren) |
+| Backup vor wichtigen Generierungen | Boolean | Aus | Legt vor wichtigen Generierungsschritten automatisch eine Sicherungskopie des Dokuments an |
+| Beim Start auf neue Version prüfen und Dialog anzeigen | Boolean | An | Prüft nach dem Öffnen von LibreOffice einmal pro Sitzung im Hintergrund auf eine neue PTM-Version und zeigt bei Verfügbarkeit automatisch den Update-Dialog an (Optionen: direkt aktualisieren oder „nicht mehr für diese Version" anzeigen) |
+| ProzessBox automatisch anzeigen | Boolean | An | Öffnet das Protokoll-/Fortschrittsfenster (ProcessBox) automatisch bei länger laufenden PTM-Aktionen |
+| ProzessBox nach Erfolg automatisch schließen | Boolean | An | Schließt die ProcessBox nach erfolgreichem Abschluss einer Aktion automatisch wieder. Wirkt nur, solange „ProzessBox automatisch anzeigen" ebenfalls aktiv ist |
+| Performance-/Zeitmessungen loggen | Boolean | Aus | Protokolliert Zeitmessungen einzelner interner Abläufe (z. B. Generierungsschritte) im Logfile – nützlich zur Performance-Diagnose, erzeugt aber deutlich mehr Log-Ausgabe |
+| Log-Level | Auswahl | leer (= `info`) | Protokollierungstiefe der Anwendung: leer, `error`, `warn`, `info`, `debug` oder `trace`. Eine leere Auswahl entspricht `info` |
+
+### Entfernte Dev-Option „Neue Version immer aktiv"
+
+Die frühere Checkbox „Neue-Version-Prüfung immer aktiv (Entwicklungsmodus)" wurde aus der Optionsseite
+entfernt, da sie ausschließlich für die PTM-Entwicklung gedacht war und im normalen Betrieb nicht
+benötigt wird. Die zugrunde liegende Funktion besteht im Code weiterhin, ist aber nicht mehr über die
+Options-UI erreichbar. Wer sie dennoch benötigt (z. B. um den Update-Dialog testweise auch ohne
+tatsächlich neues Release anzuzeigen), kann LibreOffice mit folgender JVM-System-Property starten:
+
+```
+-Dde.petanqueturniermanager.newVersionCheck=true
+```
 
 ---
 
@@ -21,7 +42,7 @@ PTM unterscheidet drei Arten von Einstellungen:
 
 | Ebene | Speicherort | Gilt für | Typische Beispiele |
 |---|---|---|---|
-| Globale Plugin-Einstellungen | `~/.petanqueTurnierManager.properties` | Alle PTM-Dokumente dieses Benutzers | Backup, Autosave, Log-Level |
+| Globale Plugin-Einstellungen | LibreOffice-Benutzerkonfiguration (Legacy-Fallback: `PetanqueTurnierManager.properties` im Home-Verzeichnis) | Alle PTM-Dokumente dieses Benutzers | Backup, Autosave, Log-Level |
 | Turnier-Konfiguration | Konfigurationsblatt im aktuellen Calc-Dokument | Nur das geöffnete Turnier | Formation, Rundenzahl, Spielbahnspalte, Farben |
 | Dokumenteigenschaften | LibreOffice UserDefinedProperties | Internes Speichern von Statuswerten | Aktives Turniersystem, aktuelle Runde, aktuelle Spieltage |
 
@@ -148,9 +169,10 @@ Das Menü ist über **PétTurnMngr → Extra** erreichbar:
 | Projektseite im Browser öffnen | GitHub-Projektseite öffnen |
 | Fehler melden | GitHub-Issue-Seite öffnen |
 
-`~/.petanqueTurnierManager.properties` wird nicht über dieses Menü, sondern über die
-LibreOffice-Optionsseite **Extras → Optionen → PétTurnMngr → Plugin Konfiguration** bearbeitet
-(siehe [Optionsseiten](#optionsseiten-extras--optionen--pétturnmngr) unten).
+Die globalen Plugin-Einstellungen werden nicht über dieses Menü, sondern über die LibreOffice-Optionsseite
+**Extras → Optionen → PétTurnMngr → Plugin Konfiguration** bearbeitet (siehe
+[Globale Plugin-Einstellungen](#globale-plugin-einstellungen) oben bzw.
+[Optionsseiten](#optionsseiten-extras--optionen--pétturnmngr) unten).
 
 ---
 
@@ -172,7 +194,7 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 
 | Optionsseite | Beschreibung |
 |---|---|
-| Plugin Konfiguration | `~/.petanqueTurnierManager.properties` bearbeiten (siehe oben) |
+| Plugin Konfiguration | Globale Plugin-Einstellungen (Autosave, Backup, Update-Prüfung, ProcessBox, Performance-Logging, Log-Level) – siehe [Globale Plugin-Einstellungen](#globale-plugin-einstellungen) oben |
 | Webserver-Regie | Aktiviert die Webserver-Regie und legt deren festen Port fest – ausführlich siehe [Webserver-Regie](Webserver-Regie) |
 | Composite Views | Zusammengesetzte Web-Ansichten (mehrere Panels pro Seite) konfigurieren – ausführlich siehe [Composite-Views](Composite-Views) |
 | FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren – ausführlich siehe [FTP-Server](FTP-Server) |
