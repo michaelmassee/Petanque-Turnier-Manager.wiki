@@ -17,6 +17,10 @@ verfügbar (z. B. auf abgelegenen Boulodromes), lässt sich WhatsApp-Posting nic
 übrigen PTM-Funktionen (Turnierverwaltung, Auslosung, Ranglisten, Export) bleiben davon
 unberührt und funktionieren weiterhin komplett offline.
 
+## Video
+
+[![PTM Update v5.37.0: Ergebnisse direkt per WhatsApp an Spieler & Gruppen senden](https://img.youtube.com/vi/_hkxscYmBhw/maxresdefault.jpg)](https://www.youtube.com/watch?v=_hkxscYmBhw)
+
 ## Installation
 
 Ein separates Zusatzmodul ist nicht nötig — die Einrichtung erfolgt automatisch beim ersten
