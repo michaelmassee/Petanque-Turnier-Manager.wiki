@@ -26,6 +26,7 @@
 [Turnieransicht](Turnieransicht)
 [Sidebar](Sidebar)
 [Konfiguration](Konfiguration)
+[WhatsApp](WhatsApp)
 [Webserver](Webserver)
 [Composite Views](Composite-Views)
 [Webserver-Regie](Webserver-Regie)

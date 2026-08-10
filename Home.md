@@ -52,6 +52,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Turnieransicht](Turnieransicht)
 - [Sidebar](Sidebar)
 - [Konfiguration](Konfiguration)
+- [WhatsApp](WhatsApp)
 - [Webserver](Webserver)
 - [Composite Views](Composite-Views)
 - [Webserver-Regie](Webserver-Regie)
