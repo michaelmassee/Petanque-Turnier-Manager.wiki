@@ -48,6 +48,97 @@ Gebrauch:
 Wird die Einrichtung im Dialog abgebrochen, bleibt WhatsApp-Posting schlicht deaktiviert; die
 Einrichtung kann jederzeit erneut über **Login / QR-Code** gestartet werden.
 
+## Manuelle Installation der Bridge
+
+Schlägt die automatische Einrichtung fehl — typische Meldung: „Portable Node.js konnte nicht
+installiert werden" bzw. „Verbindung zu https://nodejs.org/... fehlgeschlagen" — obwohl
+`https://nodejs.org` im normalen Browser problemlos erreichbar ist, steckt die Ursache fast immer
+**nicht** in einer fehlenden Internetverbindung, sondern in einer Eigenheit der Java-Laufzeit von
+LibreOffice, die von der des Browsers abweicht: eine TLS-Zertifikatsprüfung, die dem
+Browser-Truststore vertraut, aber nicht dem der JVM, ein IPv6-Pfad, der im Browser per
+Happy-Eyeballs übersprungen wird, aber in Java hängen bleibt, oder ein HTTP/2-Verhalten, das an
+CDN-Edges/Proxies anders reagiert als das des Browsers. PTM versucht seit Version 5.37.x, den
+Download automatisch bis zu dreimal zu wiederholen — hilft das nicht, lässt sich Node.js und die
+Bridge auch komplett manuell einrichten.
+
+Es gibt drei Wege, in aufsteigender Reihenfolge des Aufwands:
+
+### Weg A — vorhandenes System-Node.js nutzen (einfachster Weg)
+
+PTM sucht beim Start automatisch nach einem `node`-Programm im `PATH` (Mindestversion 20), bevor
+es überhaupt an einen Download denkt. Ist bereits ein Node.js installiert oder lässt sich eines
+regulär nachinstallieren, ist damit nichts weiter zu tun:
+
+1. Node.js ≥ 20 installieren — z. B. über den Installer von https://nodejs.org, den
+   Paketmanager der Distribution (`apt install nodejs npm`, `dnf install nodejs`, …) oder `nvm`.
+2. Prüfen, dass `node` in genau der Umgebung im `PATH` liegt, aus der LibreOffice gestartet wird:
+   ```
+   node --version
+   ```
+   in demselben Terminal ausführen, aus dem LibreOffice startet. Wird LibreOffice über ein
+   Desktop-Icon gestartet, hat es unter Umständen einen minimalen `PATH` ohne die
+   Shell-Profil-Ergänzungen (`.bashrc`/`.profile`) — im Zweifel LibreOffice testweise direkt aus
+   einem Terminal starten (`soffice` bzw. `soffice.exe`).
+3. **Login / QR-Code** in der PTM-Optionsseite erneut klicken. PTM findet das System-Node.js
+   automatisch, kein Download nötig.
+
+### Weg B — portables Node.js manuell platzieren
+
+Ohne System-Node.js lässt sich exakt das Archiv, das PTM sonst automatisch herunterlädt, auch von
+Hand besorgen und an die erwartete Stelle legen:
+
+1. Die von PTM erwartete Node-Version steht im Logfile (Meldung „Portable Node.js konnte nicht
+   installiert werden: …node-v**22.22.2**-…") bzw. lässt sich im Zweifel direkt bei
+   https://nodejs.org/dist/ nachsehen (aktueller PTM-Standard: `22.22.2`, LTS-Zweig).
+2. Passendes Archiv unter `https://nodejs.org/dist/v<VERSION>/` herunterladen:
+
+   | Plattform | Dateiname |
+   |---|---|
+   | Linux x64 | `node-v<VERSION>-linux-x64.tar.xz` |
+   | Linux arm64 | `node-v<VERSION>-linux-arm64.tar.xz` |
+   | macOS Intel | `node-v<VERSION>-darwin-x64.tar.gz` |
+   | macOS Apple Silicon | `node-v<VERSION>-darwin-arm64.tar.gz` |
+   | Windows x64 | `node-v<VERSION>-win-x64.zip` |
+
+3. Archiv entpacken und den entstandenen Ordner (z. B. `node-v22.22.2-linux-x64`) **komplett,
+   unverändert** verschieben nach:
+   - Linux/macOS: `~/.petanqueturniermanager/whatsapp/runtime/`
+   - Windows: `%APPDATA%\PetanqueTurnierManager\whatsapp\runtime\`
+
+   Ergebnis muss z. B. so aussehen: `~/.petanqueturniermanager/whatsapp/runtime/node-v22.22.2-linux-x64/bin/node`
+   (Windows: `...\node-v22.22.2-win-x64\node.exe`).
+4. **Login / QR-Code** erneut klicken — PTM erkennt das vorhandene Node.js in diesem Verzeichnis
+   und überspringt Download und Prüfsummenprüfung komplett.
+
+### Weg C — Node-Pfad explizit vorgeben
+
+Statt der festen Verzeichnisstruktur aus Weg B lässt sich auch ein beliebiger, bereits
+vorhandener Node-Pfad direkt vorgeben:
+
+- Umgebungsvariable `PTM_WHATSAPP_NODE=/pfad/zu/node` setzen, bevor LibreOffice gestartet wird,
+  oder
+- JVM-Systemeigenschaft `ptm.whatsapp.node.path=/pfad/zu/node` (z. B. über die
+  LibreOffice-Java-Startoptionen unter Extras → Optionen → LibreOffice → Erweitert →
+  „Java-Startparameter zur Klassenpfad-Verwendung").
+
+### Falls zusätzlich die Bridge-Abhängigkeiten fehlschlagen
+
+Node.js allein reicht nicht — anschließend installiert PTM per `npm install` noch die
+JavaScript-Abhängigkeiten der Bridge (Zugriff auf `registry.npmjs.org`, unabhängig vom
+Node-Download). Schlägt auch das fehl:
+
+1. Sicherstellen, dass der Bridge-Ordner existiert (wird beim ersten Setup-Versuch automatisch
+   angelegt, sobald Node gefunden wurde): `~/.petanqueturniermanager/whatsapp/bridge/`
+   (Windows: `%APPDATA%\PetanqueTurnierManager\whatsapp\bridge\`).
+2. Manuell im Terminal in diesen Ordner wechseln und ausführen:
+   ```
+   npm install --omit=dev
+   ```
+   (mit dem `npm`, das neben dem in Weg A/B/C verwendeten `node` liegt, bzw. dem System-`npm`,
+   falls im `PATH`).
+3. **Login / QR-Code** erneut klicken — PTM erkennt die vorhandenen `node_modules` und überspringt
+   die eigene Installation.
+
 ## Konfiguration
 
 Erreichbar über **Extras → Optionen → PétTurnMngr → WhatsApp-Chats für Turnier-Posts**.
@@ -140,6 +231,7 @@ Postet nur den aktuell markierten Zellbereich des aktiven Blatts. Voraussetzunge
 | „Bitte zuerst Zellen markieren, die gepostet werden sollen." | **Selektion posten** wurde ohne aktive Zellauswahl aufgerufen | Gewünschten Zellbereich markieren, dann erneut posten |
 | „Mehrfachauswahl wird nicht unterstützt. Bitte einen einzelnen zusammenhängenden Bereich auswählen." | Bei **Selektion posten** war mehr als ein getrennter Bereich markiert | Nur einen zusammenhängenden Bereich markieren |
 | WhatsApp-Bridge-Prozess startet nicht / bricht ab | Häufig ein blockierter Port, eine unterbrochene Erstinstallation oder fehlende Internetverbindung | LibreOffice neu starten und erneut versuchen; bei dauerhaftem Fehler das Verzeichnis `~/.petanqueturniermanager/whatsapp/` löschen, damit die Einrichtung beim nächsten Login-Versuch neu durchläuft |
+| „Portable Node.js konnte nicht installiert werden" / „Verbindung zu https://nodejs.org/... fehlgeschlagen" trotz erreichbarem nodejs.org im Browser | JVM-spezifisches Netzwerkproblem (TLS-Truststore, IPv6, HTTP/2-Interop) statt echtem Verbindungsausfall | Siehe [Manuelle Installation der Bridge](#manuelle-installation-der-bridge) — Node.js manuell bereitstellen (System-Node.js oder portables Archiv) |
 | Setup-Dialog wurde abgebrochen | Der Einrichtungsdialog wurde mit „Nein" beantwortet | **Login / QR-Code** erneut klicken und den Dialog diesmal bestätigen |
 
 Alle Post-Vorgänge protokollieren Fehler zusätzlich im PTM-Logfile (siehe
