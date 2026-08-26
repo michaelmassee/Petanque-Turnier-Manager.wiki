@@ -49,6 +49,18 @@ curl -s "https://get.sdkman.io" | bash
 sdk install java 25-tem
 ```
 
+> ⚠️ **Wichtig unter Linux: zusätzliches LibreOffice-Java-Paket erforderlich**
+> Damit LibreOffice eine Java-Erweiterung wie den Pétanque-Turnier-Manager überhaupt laden kann, braucht es neben dem JDK/JRE die Java-UNO-Bridge von LibreOffice. Fehlt sie, erscheint beim Öffnen der `.oxt`-Datei die Fehlermeldung **„Could not create Java implementation loader“** — auch wenn Java korrekt installiert ist.
+>
+> | Distribution | Paketmanager | Befehl |
+> |---|---|---|
+> | Debian / Ubuntu / Mint | `apt` | `sudo apt-get install libreoffice-java-common` |
+> | Fedora / RHEL / CentOS | `dnf` | kein separates Paket nötig – JRE genügt: `sudo dnf install java-latest-openjdk` |
+> | openSUSE | `zypper` | kein separates Paket nötig – JRE genügt: `sudo zypper install java-11-openjdk` |
+> | Arch Linux / Manjaro | `pacman` | kein separates Paket nötig – JRE genügt: `sudo pacman -S jre-openjdk` |
+>
+> **Hintergrund:** Nur Debian/Ubuntu-basierte Distributionen splitten LibreOffice in viele Einzelpakete und lagern die Java-Unterstützung dabei in das separate Paket `libreoffice-java-common` aus — dort ist es zudem nur als *„Empfiehlt“* (Recommends), nicht als harte Abhängigkeit eingetragen, weshalb es auf schlanken Systemen (Server, CI, manche WSL-Minimalinstallationen mit `--no-install-recommends`) fehlen kann. Fedora, openSUSE und Arch bündeln die Java-UNO-Bridge dagegen direkt in den LibreOffice-Hauptpaketen.
+
 **Linux/Ubuntu – via apt (Temurin):**
 ```bash
 # Adoptium-Repository einrichten (siehe https://adoptium.net/installation/linux/)
@@ -61,6 +73,7 @@ sudo apt-get install libreoffice-java-common
 curl -s "https://get.sdkman.io" | bash
 sdk install java 25-tem
 ```
+> Für macOS ist kein zusätzliches Paket nötig – `LibreOffice.app` bringt die Java-UNO-Bridge bereits mit.
 
 > **Windows-Hinweis:** Die Bit-Version von Java muss zur Bit-Version von LibreOffice passen (beide 64-Bit oder beide 32-Bit).
 > Fehlermeldung `Could not create Java implementation loader` → falsche Bit-Version.
