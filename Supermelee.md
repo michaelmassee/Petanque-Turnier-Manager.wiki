@@ -4,6 +4,10 @@
 
 Beim Supermêlée melden sich die Spieler **individuell** an. Die Teams werden für jede Spielrunde neu ausgelost. Es gibt keine festen Teams über mehrere Runden.
 
+> Nicht zu verwechseln mit der [Mêlée-Anmeldung](Melee-Anmeldung): Dort melden sich Spieler ebenfalls
+> individuell an, die daraus gebildeten Teams sind aber **fest** und spielen anschließend eines der
+> regulären Turniersysteme (Schweizer, K.-O. usw.) – keine rundenweise Neuauslosung wie hier.
+
 - Keine Freilose
 - Paarungen: Triplette; bei ungerader Spielerzahl werden Doublettes aufgefüllt (Modulo-Algorithmus)
 - Spieler werden pro Spielrunde nur einmal im gleichen Team gelost
