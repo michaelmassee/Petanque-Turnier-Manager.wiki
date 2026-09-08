@@ -1,0 +1,133 @@
+# Mêlée-Anmeldung: lose Einzelspieler vor der Teambildung erfassen
+
+## Was ist die Mêlée-Anmeldung?
+
+Bei den meisten Turniersystemen in PTM (Schweizer System, Jeder gegen Jeden, K.-O.-System,
+Kaskaden-K.O., Poule-A/B, Formule X, Maastrichter System) werden **feste Teams** gemeldet: Die
+Meldeliste erwartet von Anfang an fertige Doubletten oder Tripletten mit Namen. In der Praxis kommen
+aber viele Spieler ohne festen Partner zum Turnier – klassisch das Szenario einer **Mêlée** bzw.
+**Supermêlée**, wo Teams erst am Turniertag ausgelost werden.
+
+Bisher war dafür eigens das SuperMêlée-System nötig. Die **Mêlée-Anmeldung** bringt genau dieses
+Konzept – lose Einzelspieler erfassen, einchecken, zu Teams mischen – als **optionale Vorstufe** in
+alle sieben oben genannten Systeme, ohne deren übrige Turnierlogik (Spielrunden, Auswertung, K.-O.)
+zu verändern. Nach der Übernahme in die Meldeliste läuft das Turnier exakt so weiter, als wären die
+Teams von Anfang an fest gemeldet gewesen.
+
+**Verfügbar für:** [Schweizer System](Schweizer-System), [Jeder gegen Jeden](Jeder-gegen-Jeden),
+[K.-O.-System](KO-System), [Kaskaden-K.O.](Kaskaden-KO), [Poule-A/B](Poule-AB),
+[Formule X](Formule-X) und [Maastrichter System](Maastrichter-System). Nicht verfügbar für Liga,
+Supermêlée (dort ist die lose Einzelanmeldung bereits der Normalfall) und Trip-Tête.
+
+Das Feature ist **rein additiv**: Ist die Option deaktiviert (Standardeinstellung), verhält sich das
+jeweilige System genau wie vorher – kein zusätzliches Tabellenblatt, keine neuen Menüpunkte außer den
+beiden hier beschriebenen (die dann inaktiv bleiben).
+
+## Voraussetzung: passende Meldeliste-Formation
+
+Die Mêlée-Anmeldung ist nur bei den Formationen **Doublette** oder **Triplette** sinnvoll und daher
+auch nur dann nutzbar:
+
+- Bei **Tête** ist jeder Einzelspieler bereits sein eigenes Team – eine Vorstufe ergäbe keinen Sinn.
+- Bei **Nur Teamname** werden ganze Teams am Stück gemeldet, ebenfalls ohne Einzelspieler-Erfassung.
+
+Passt die eingestellte Formation nicht, bleibt die Option im Konfigurationsdialog zwar sichtbar,
+aber ausgegraut.
+
+## Aktivieren und konfigurieren
+
+Im Konfigurationsblatt des jeweiligen Turniersystems, Abschnitt „Meldelisten und Teilnehmerlisten":
+
+| Option | Typ | Standard | Bedeutung |
+|---|---|---|---|
+| Mêlée Anmeldung | Ja/Nein | Nein | Hauptschalter. Schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die kombinierte Anzeige in Check-in-Liste und Turnier-Startseite. |
+| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette (Rest wird mit Doubletten aufgefüllt) oder bevorzugt Doublette (Rest wird mit Tripletten aufgefüllt) – identische Logik wie beim Team-Mix-Modus bei Supermêlée. |
+
+## Menü-Workflow
+
+Zwei neue Menüpunkte erscheinen im jeweiligen Turniersystem-Menü, direkt vor „Meldeliste
+Aktualisieren":
+
+| Menüpunkt | Beschreibung | Verfügbar wenn |
+|---|---|---|
+| Mêlée Anmeldung | Öffnet/erstellt das Mêlée-Anmeldung-Tabellenblatt | Mêlée Anmeldung aktiviert |
+| Mêlée Anmeldungen übernehmen | Mischt alle offenen, eingecheckten Anmeldungen zu Teams und schreibt sie in die Meldeliste | Mêlée Anmeldung aktiviert **und** mindestens zwei offene, eingecheckte Anmeldungen vorhanden |
+
+## Das Mêlée-Anmeldung-Tabellenblatt
+
+Ein schlankes Tabellenblatt mit den Spalten:
+
+| Nr | Vorname | Nachname | SP | Eingecheckt | Übernommen |
+|---|---|---|---|---|---|
+
+- **Nr / Vorname / Nachname** – wie in der Meldeliste, blockweise editierbar.
+- **SP (Setzposition)** – optional. Spieler mit derselben, von 0 verschiedenen SP landen beim Mischen
+  garantiert **nicht** im selben Team (typischer Einsatz: alle Spieler eines Vereins bekommen dieselbe
+  SP, damit kein reines Vereinsteam entsteht). Ungültige Werte (Text, negative Zahlen) werden wie in
+  der Meldeliste rot markiert.
+- **Eingecheckt** – Markierung, sobald der Spieler vor Ort erschienen ist. Nur eingecheckte Spieler
+  werden bei „Übernehmen" berücksichtigt.
+- **Übernommen** – wird automatisch gesetzt, sobald eine Zeile in ein Team übernommen wurde. Die Zeile
+  bleibt danach stehen (nichts wird gelöscht) und wird beim nächsten „Übernehmen" nicht noch einmal
+  verarbeitet.
+
+## Bedienung in der Praxis
+
+1. Im Konfigurationsdialog des Turniersystems **Mêlée Anmeldung** aktivieren und bei Bedarf die
+   Team-Aufteilung (Triplette/Doublette bevorzugt) einstellen.
+2. Menüpunkt **Mêlée Anmeldung** ausführen – legt das Tabellenblatt an (oder öffnet es, falls schon
+   vorhanden).
+3. Anmeldungen eintragen, sobald Spieler sich melden – auch schon vor dem Turniertag.
+4. Am Turniertag: Spieler bei Ankunft in der Spalte **Eingecheckt** markieren.
+5. Menüpunkt **Mêlée Anmeldungen übernehmen** ausführen, sobald genügend Spieler eingecheckt sind.
+   PTM mischt alle offenen, eingecheckten Anmeldungen zu Teams (siehe unten) und schreibt sie als
+   neuen Block ans Ende der Meldeliste – vorhandene Meldungen bleiben unangetastet.
+6. Ab hier läuft das Turnier normal weiter: **Meldeliste Aktualisieren**, Spielrunden/Runden
+   erzeugen usw., wie bei fest gemeldeten Teams.
+7. Kommen später weitere Spieler dazu, einfach neue Zeilen im Mêlée-Anmeldung-Blatt ergänzen und
+   **Übernehmen** erneut ausführen – bereits übernommene Zeilen werden dabei nicht noch einmal
+   verarbeitet, offene werden zu weiteren Teams gemischt.
+
+Die Übernahme ist **beliebig oft wiederholbar**, solange mindestens zwei neue offene, eingecheckte
+Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der Meldeliste.
+
+## Die Teambildung im Detail
+
+Die Team-Größen ergeben sich aus derselben Berechnung wie bei Supermêlée: Im Modus „Bevorzugt
+Triplette" werden möglichst viele Dreier-Teams gebildet, der Rest mit Doubletten aufgefüllt (und
+umgekehrt bei „Bevorzugt Doublette"). Kleinstfelder (2, 3 oder 7 Spieler) werden fachlich eindeutig
+direkt aufgeteilt.
+
+**Setzpositionen:** Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
+200 Mal neu, um eine Verteilung ohne SP-Konflikt im selben Team zu finden. Das gebildete Team erhält
+als eigene Setzposition die niedrigste SP > 0 seiner Mitglieder, sodass die SP-Logik der Meldeliste
+(z. B. bei der Auslosung von Runde 1) unverändert weiterwirkt. Ist die SP-Bedingung fachlich gar nicht
+erfüllbar (z. B. alle Spieler mit derselben SP), gibt PTM nach 200 Versuchen auf und verwendet die
+letzte Verteilung – die Übernahme schlägt bewusst nie hart fehl.
+
+**Formation-Kontrolle:** Bildet der Team-Mix-Modus zufällig größere Teams, als die eingestellte
+Meldeliste-Formation vorsieht (z. B. Triplette-Teams bei auf Doublette gestellter Formation), bricht
+„Übernehmen" mit einem Hinweis ab, statt Spieler stillschweigend abzuschneiden. In diesem Fall
+Team-Modus und Formation aufeinander abstimmen.
+
+## Zusammenspiel mit Check-in-Liste und Turnier-Startseite
+
+Ist die Mêlée-Anmeldung aktiv, zeigen sowohl die gedruckte **Check-in-Liste** als auch die
+[Turnier-Startseite](Turnier-Startseite) dieselbe kombinierte Sicht:
+
+- die noch **offenen** Mêlée-Einzelspieler (links: noch nicht eingecheckt, rechts: eingecheckt, aber
+  noch nicht übernommen),
+- **plus** die bereits per Übernahme gebildeten Teams, die als reguläre (aktive) Meldungen in der
+  Meldeliste stehen.
+
+Nach einer Übernahme entsteht dadurch **keine Lücke** in der Anzeige: Ein Spieler verschwindet nicht
+einfach, sondern taucht ab dem Zeitpunkt der Übernahme als Teil seines neuen Teams auf.
+
+## Warum nicht für alle Systeme?
+
+Liga, Supermêlée und Trip-Tête sind bewusst ausgenommen:
+
+- **Supermêlée** ist bereits von Grund auf ein Einzelspieler-System – die Mêlée-Anmeldung würde hier
+  eine bereits vorhandene Funktion duplizieren.
+- **Liga** und **Trip-Tête** kennen keine über den Konfigurationsdialog wählbare Meldeliste-Formation
+  (Doublette/Triplette/Tête) – die fachliche Grundvoraussetzung fehlt.

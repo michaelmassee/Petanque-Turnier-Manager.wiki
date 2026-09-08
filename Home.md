@@ -57,6 +57,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Composite Views](Composite-Views)
 - [Webserver-Regie](Webserver-Regie)
 - [Turnier-Startseite](Turnier-Startseite)
+- [Mêlée-Anmeldung](Melee-Anmeldung)
 - [FTP-Server](FTP-Server)
 - [KI-Assistent](KI-Assistent)
 - [Siegergeld](Siegergeld)

@@ -88,6 +88,8 @@ Baumstrukturen für die Zuschauer – hier hilft eine klare, live aktualisierte
 |---|---|
 | Start (neues Turnier) | Neues Turnier anlegen |
 | Spielsystem-Beschreibung | Kurzbeschreibung der Kaskaden-KO-Regeln anzeigen |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen (nur bei aktivierter Option) |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen |
 | Meldeliste Aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
@@ -115,6 +117,8 @@ Baumstrukturen für die Zuschauer – hier hilft eine klare, live aktualisierte
 | Meldeliste Formation | Auswahl | DOUBLETTE | TETE / DOUBLETTE / TRIPLETTE |
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
+| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 | Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
 | Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freispiel |
 | Aktive Kaskadenrunde | Integer | 0 | Interner Fortschrittswert der aktuellen Kaskadenrunde |

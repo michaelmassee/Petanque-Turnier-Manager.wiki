@@ -21,6 +21,8 @@ Beim „Jeder gegen Jeden" (Round-Robin) spielt **jedes Team gegen jedes andere 
 |---|---|
 | Start (neues Turnier) | Neue Meldeliste erstellen |
 | Spielsystem-Beschreibung | Kurzbeschreibung der Regeln anzeigen |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen (nur bei aktivierter Option) |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen |
 | Meldeliste aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
@@ -55,6 +57,11 @@ Rangliste. Zusätzlich stehen dann folgende Schritte zur Verfügung:
 
 Bei Gruppengröße 0 (Standard) entfallen Gesamtrangliste und Finalrunde – das Turnier läuft als
 einfaches Jeder-gegen-Jeden.
+
+## Mêlée-Anmeldung
+
+Statt fester Teams können auch lose Einzelspieler vorab erfasst und am Turniertag zu Teams gemischt
+werden – siehe [Mêlée-Anmeldung](Melee-Anmeldung).
 
 ## Konfiguration
 

@@ -34,6 +34,8 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 |---|---|
 | Start | Neues Turnier anlegen |
 | Spielsystem-Beschreibung | Kurzbeschreibung der Schweizer-System-Regeln anzeigen |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen (nur bei aktivierter Option) |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen |
 | Meldeliste aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
@@ -75,6 +77,11 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 - Ziel ist, dass ein Team im gesamten Turnier **nicht zweimal gegen dasselbe Team** spielt
 - Falls keine perfekte Paarung möglich ist, wird das Team mit der niedrigsten Priorität ein zweites Mal gepaart
 - Freilose werden vergeben, wenn eine ungerade Anzahl von Teams vorliegt (das Team mit der schlechtesten Ranglistenposition bekommt das Freilos)
+
+## Mêlée-Anmeldung
+
+Statt fester Teams können auch lose Einzelspieler vorab erfasst und am Turniertag zu Teams gemischt
+werden – siehe [Mêlée-Anmeldung](Melee-Anmeldung).
 
 ## Zeitplan-Feature
 

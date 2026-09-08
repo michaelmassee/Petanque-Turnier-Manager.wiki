@@ -107,6 +107,8 @@ oder [Composite Views](Composite-Views)) und eine live aktualisierte Ergebnisfü
 |---|---|
 | Start (neues Turnier) | Neues Turnier anlegen |
 | Spielsystem-Beschreibung | Kurzbeschreibung der Poule-A/B-Regeln anzeigen |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen (nur bei aktivierter Option) |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen |
 | Meldeliste Aktualisieren | Einträge bearbeiten |
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
@@ -134,6 +136,8 @@ Die K.O.-Runden sollten erst erstellt werden, wenn alle Vorrundenergebnisse voll
 | Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
+| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 | Spielplan Bahnspalte | Auswahl | N | Leere Bahnspalte im Poule-Spielplan anzeigen |
 | Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste |
 | Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste |

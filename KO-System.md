@@ -50,6 +50,8 @@ Das K.-O.-Menü erscheint unter **PétTurnMngr → K.-O.**
 |---|---|---|
 | Start (neues Turnier) | Neues K.-O.-Turnier anlegen | Kein Turnier aktiv |
 | Spielsystem-Beschreibung | Kurzbeschreibung der K.-O.-Regeln anzeigen | Immer |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen | K.-O.-Turnier aktiv, Option eingeschaltet |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen | Zusätzlich mind. 2 offene, eingecheckte Anmeldungen |
 | Meldeliste Aktualisieren | Einträge bearbeiten, Daten prüfen | K.-O.-Turnier aktiv |
 | Teilnehmer | Teilnehmerliste anzeigen | K.-O.-Turnier aktiv |
 | Checkin Liste | Check-in-Liste verwalten | K.-O.-Turnier aktiv |
@@ -108,6 +110,8 @@ Alle Einstellungen werden im Tabellenblatt **„KO Konfiguration"** gespeichert 
 | `Meldeliste Formation` | Auswahl | DOUBLETTE | TETE / DOUBLETTE / TRIPLETTE |
 | `Meldeliste Teamname` | J/N | J | Teamname in der Meldeliste anzeigen |
 | `Meldeliste Vereinsname` | J/N | N | Vereinsname in der Meldeliste anzeigen |
+| `Mêlée Anmeldung` | J/N | N | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
+| `Mêlée Anmeldung: Team-Aufteilung` | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 
 ### Turnierbaum
 

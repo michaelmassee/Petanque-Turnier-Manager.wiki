@@ -37,6 +37,8 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 |---|---|
 | Start (neues Turnier) | Neue Meldeliste erstellen |
 | Spielsystem-Beschreibung | Kurzbeschreibung der Maastrichter-Regeln anzeigen |
+| Mêlée Anmeldung | Mêlée-Anmeldung-Blatt öffnen/erstellen (nur bei aktivierter Option) |
+| Mêlée Anmeldungen übernehmen | Offene, eingecheckte Mêlée-Anmeldungen zu Teams mischen und in die Meldeliste übernehmen |
 | Meldeliste Aktualisieren | Teamliste bearbeiten |
 | Teilnehmerliste | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
@@ -66,6 +68,8 @@ Die Finalrunden sollten erst erstellt werden, wenn alle Vorrundenergebnisse voll
 | Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
+| Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
+| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in der Vorrunde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
 | Schweizer Ranking Modus | Auswahl | Mit Buchholz | Mit Buchholz / Ohne Buchholz |
