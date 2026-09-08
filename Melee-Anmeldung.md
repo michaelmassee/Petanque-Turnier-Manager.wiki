@@ -74,6 +74,11 @@ Ein schlankes Tabellenblatt mit den Spalten:
   bleibt danach stehen (nichts wird gelöscht) und wird beim nächsten „Übernehmen" nicht noch einmal
   verarbeitet.
 
+Im [Turnier-Modus](Turnieransicht) (Kiosk-Modus) sind – wie bei der Meldeliste – nur die vom Nutzer
+zu befüllenden Spalten **Vorname, Nachname, SP und Eingecheckt** editierbar. **Nr** (wird beim Öffnen
+des Sheets automatisch durchnummeriert) und **Übernommen** (wird vom „Übernehmen"-Kommando gesetzt)
+bleiben gesperrt.
+
 ## Bedienung in der Praxis
 
 1. Im Konfigurationsdialog des Turniersystems **Mêlée Anmeldung** aktivieren.

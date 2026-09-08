@@ -85,9 +85,16 @@ BlattschutzManager.get().ensureUnprotectedInScope();
 
 ## Global gesperrte Sheets
 
-`BlattschutzManager.mitGlobalenSchutzInfos()` ergänzt automatisch das Teilnehmer-Sheet als
-vollständig gesperrt — unabhängig von der systemspezifischen `IBlattschutzKonfiguration`. Eine
-neue Konfiguration muss dieses Sheet also nicht separat behandeln.
+`BlattschutzManager.mitGlobalenSchutzInfos()` ergänzt automatisch Sheets, die unabhängig von der
+systemspezifischen `IBlattschutzKonfiguration` geschützt werden müssen — eine neue Konfiguration
+muss diese Sheets also nicht separat behandeln:
+
+- **Teilnehmer-Sheet** — vollständig gesperrt.
+- **Planungsrechner** — mit editierbaren Eingabezellen (`PlanungsrechnerSheet.editierbareEingabeBereiche()`).
+- **[Mêlée-Anmeldung](Melee-Anmeldung)-Sheets** (alle sieben Systeme, identisches Layout) — editierbar
+  sind Vorname/Nachname/SP/Eingecheckt, gesperrt bleiben Nr (vom System durchnummeriert) und
+  Übernommen (vom Übernehmen-Kommando gesetzt). *Fix 2026-09-08: das Sheet war zuvor in keiner
+  `IBlattschutzKonfiguration` verzeichnet und blieb dadurch im Kiosk-Modus komplett ungeschützt.*
 
 ## Neues Turniersystem anschließen
 
