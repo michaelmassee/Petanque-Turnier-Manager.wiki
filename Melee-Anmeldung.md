@@ -96,14 +96,17 @@ Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der 
 ## Die Teambildung im Detail
 
 Alle gebildeten Teams haben exakt dieselbe Größe – die der eingestellten Meldeliste-Formation
-(Doublette = 2, Triplette = 3). PTM mischt die offenen, eingecheckten Anmeldungen zufällig und
-bildet daraus so viele **volle** Teams dieser Größe wie möglich.
+(Doublette = 2, Triplette = 3). PTM verteilt die offenen, eingecheckten Anmeldungen zufällig auf die
+Teams (Team-**Zusammensetzung** ist gemischt) und bildet daraus so viele **volle** Teams dieser
+Größe wie möglich.
 
 **Reicht die Spielerzahl nicht für eine ganze Anzahl Teams**, bleiben die überzähligen Spieler
-einfach offen stehen, statt ein zu großes oder zu kleines Team zu erzwingen. Beispiel: 7
-eingecheckte Anmeldungen bei Formation Doublette ergeben 3 volle Doubletten (6 Spieler); der 7.
-Spieler bleibt in der Mêlée-Anmeldung offen, bis ein weiterer Spieler eingecheckt wird und
-„Übernehmen" erneut ausgeführt wird. PTM zeigt in diesem Fall nach der Übernahme einen Hinweis mit
+einfach offen stehen, statt ein zu großes oder zu kleines Team zu erzwingen. Welche Spieler das
+sind, ist dabei **nicht zufällig**: PTM verarbeitet die Anmeldungen in ihrer Zeilenreihenfolge und
+lässt bei einem Rest immer die **zuletzt** eingecheckten Anmeldungen offen. Beispiel: 7 eingecheckte
+Anmeldungen (Nr. 1–7) bei Formation Doublette ergeben 3 volle Doubletten aus Nr. 1–6; Nr. 7 (die
+zuletzt eingecheckte) bleibt offen, bis ein weiterer Spieler eingecheckt wird und „Übernehmen"
+erneut ausgeführt wird. PTM zeigt in diesem Fall nach der Übernahme einen Hinweis mit
 der genauen Anzahl der offen gebliebenen Spieler, damit das nicht unbemerkt bleibt.
 
 **Setzpositionen:** Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
