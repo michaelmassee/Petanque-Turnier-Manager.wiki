@@ -13,7 +13,7 @@ Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADR
 Gibt den Namen des im Dokument aktiven Turniersystems zurück.
 
 Mögliche Rückgabewerte:
-- `"Supermelée"`
+- `"Supermêlée"`
 - `"Liga"`
 - `"Jeder gegen Jeden"`
 - `"Maastricht"`

@@ -107,7 +107,7 @@ Für Makros, die **Daten zurückbekommen** müssen, steht der `PtmPublicService`
 
 ### Mögliche Rückgabewerte von `getTurniersystem()`
 
-- `"Supermelée"`
+- `"Supermêlée"`
 - `"Liga"`
 - `"Jeder gegen Jeden"`
 - `"Maastricht"`
@@ -168,7 +168,7 @@ Gibt den Namen des aktiven Turniersystems zurück.
 =PTM.ALG.TURNIERSYSTEM()
 ```
 
-**Rückgabe:** String, z. B. `"Supermelée"`, `"Liga"`, `"Jeder gegen Jeden"`, `"Schweizer"`, `"Formule X"`, `"Trip-Tête"` oder `"Kein"`.
+**Rückgabe:** String, z. B. `"Supermêlée"`, `"Liga"`, `"Jeder gegen Jeden"`, `"Schweizer"`, `"Formule X"`, `"Trip-Tête"` oder `"Kein"`.
 
 ---
 
@@ -327,7 +327,7 @@ Sub NaechsteRundeUndReport()
     Select Case system
         Case "Schweizer"
             oDispatcher.executeDispatch(oFrame, "ptm:schweizer_naechste_spielrunde", "", 0, Array())
-        Case "Supermelée"
+        Case "Supermêlée"
             oDispatcher.executeDispatch(oFrame, "ptm:naechste_spielrunde", "", 0, Array())
         Case "Liga"
             oDispatcher.executeDispatch(oFrame, "ptm:liga_spielplan", "", 0, Array())
