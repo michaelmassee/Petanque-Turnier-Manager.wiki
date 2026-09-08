@@ -2,18 +2,23 @@
 
 ## Was ist die Mêlée-Anmeldung?
 
-Bei den meisten Turniersystemen in PTM (Schweizer System, Jeder gegen Jeden, K.-O.-System,
-Kaskaden-K.O., Poule-A/B, Formule X, Maastrichter System) werden **feste Teams** gemeldet: Die
-Meldeliste erwartet von Anfang an fertige Doubletten oder Tripletten mit Namen. In der Praxis kommen
-aber häufig Spieler ohne festen Partner zum Turnier – sei es spontan, oder weil das Turnier von
-vornherein bewusst auch für Einzelanmeldungen ohne Partner ausgeschrieben wurde. Klassisch das
-Szenario einer **Mêlée** bzw. **Supermêlée**, wo Teams erst am Turniertag ausgelost werden.
+In der Praxis wird ein Turnier vorab als eine von drei Anmeldearten ausgeschrieben:
 
-Bisher war dafür eigens das SuperMêlée-System nötig. Die **Mêlée-Anmeldung** bringt genau dieses
-Konzept – lose Einzelspieler erfassen, einchecken, zu Teams mischen – als **optionale Vorstufe** in
-alle sieben oben genannten Systeme, ohne deren übrige Turnierlogik (Spielrunden, Auswertung, K.-O.)
-zu verändern. Nach der Übernahme in die Meldeliste läuft das Turnier exakt so weiter, als wären die
-Teams von Anfang an fest gemeldet gewesen.
+- **Feste Teams**: Doubletten/Tripletten melden sich komplett an – der Normalfall bei den meisten
+  Turniersystemen in PTM (Schweizer System, Jeder gegen Jeden, K.-O.-System, Kaskaden-K.O.,
+  Poule-A/B, Formule X, Maastrichter System). Die Meldeliste erwartet von Anfang an fertige Teams
+  mit Namen.
+- **Mêlée**: Spieler melden sich einzeln, ohne Partner, an. Die Teams werden erst am Turniertag
+  ausgelost, das eigentliche Turniersystem (Schweizer, K.-O. usw.) läuft danach wie gewohnt weiter.
+- **Supermêlée**: wie Mêlée, aber die Teams werden in jeder Runde neu ausgelost – ein eigenständiges
+  Turniersystem mit eigener Auswertung, nicht nur eine Anmeldeart.
+
+Bisher ließ sich eine Mêlée-Anmeldeart nur über das eigenständige Supermêlée-System abbilden. Die
+**Mêlée-Anmeldung** bringt das Mêlée-Konzept – lose Einzelspieler erfassen, einchecken, zu Teams
+mischen – jetzt als **optionale Vorstufe** in alle sieben Systeme mit fester Teamanmeldung, ohne
+deren übrige Turnierlogik (Spielrunden, Auswertung, K.-O.) zu verändern. Nach der Übernahme in die
+Meldeliste läuft das Turnier exakt so weiter, als wären die Teams von Anfang an fest gemeldet
+gewesen.
 
 **Verfügbar für:** [Schweizer System](Schweizer-System), [Jeder gegen Jeden](Jeder-gegen-Jeden),
 [K.-O.-System](KO-System), [Kaskaden-K.O.](Kaskaden-KO), [Poule-A/B](Poule-AB),
