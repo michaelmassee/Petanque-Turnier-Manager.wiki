@@ -31,6 +31,8 @@ Lade das passende Installer-Paket aus den [GitHub Releases](https://github.com/m
 
 Starte den Installer und folge den Anweisungen. Der Installer richtet die Erweiterung für LibreOffice ein.
 
+> **Fehlt LibreOffice oder eine passende Java-Version**, zeigt der Installer bei den Systemvoraussetzungen einen Download-Button an (auf allen drei Plattformen, inkl. macOS) und öffnet direkt die passende Download-Seite – z. B. „Java 25 (Temurin) herunterladen…“ → https://adoptium.net/temurin. Nach der Installation im Installer auf „Aktualisieren“ klicken.
+
 ---
 
 ## Alternative: Manuelle Installation
