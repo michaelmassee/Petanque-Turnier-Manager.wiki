@@ -111,7 +111,6 @@ Alle Einstellungen werden im Tabellenblatt **„KO Konfiguration"** gespeichert 
 | `Meldeliste Teamname` | J/N | J | Teamname in der Meldeliste anzeigen |
 | `Meldeliste Vereinsname` | J/N | N | Vereinsname in der Meldeliste anzeigen |
 | `Mêlée Anmeldung` | J/N | N | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
-| `Mêlée Anmeldung: Team-Aufteilung` | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 
 ### Turnierbaum
 

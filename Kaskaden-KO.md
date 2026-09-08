@@ -118,7 +118,6 @@ Baumstrukturen für die Zuschauer – hier hilft eine klare, live aktualisierte
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
-| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 | Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freispiel |
 | Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freispiel |
 | Aktive Kaskadenrunde | Integer | 0 | Interner Fortschrittswert der aktuellen Kaskadenrunde |

@@ -41,7 +41,10 @@ Im Konfigurationsblatt des jeweiligen Turniersystems, Abschnitt „Meldelisten u
 | Option | Typ | Standard | Bedeutung |
 |---|---|---|---|
 | Mêlée Anmeldung | Ja/Nein | Nein | Hauptschalter. Schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die kombinierte Anzeige in Check-in-Liste und Turnier-Startseite. |
-| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette (Rest wird mit Doubletten aufgefüllt) oder bevorzugt Doublette (Rest wird mit Tripletten aufgefüllt) – identische Logik wie beim Team-Mix-Modus bei Supermêlée. |
+
+Eine eigene Team-Größen-Option gibt es nicht: Die Team-Größe ergibt sich beim Übernehmen
+automatisch aus der im Turnier eingestellten **Meldeliste Formation** (Doublette → 2er-Teams,
+Triplette → 3er-Teams) – siehe [Die Teambildung im Detail](#die-teambildung-im-detail) unten.
 
 ## Menü-Workflow
 
@@ -73,8 +76,7 @@ Ein schlankes Tabellenblatt mit den Spalten:
 
 ## Bedienung in der Praxis
 
-1. Im Konfigurationsdialog des Turniersystems **Mêlée Anmeldung** aktivieren und bei Bedarf die
-   Team-Aufteilung (Triplette/Doublette bevorzugt) einstellen.
+1. Im Konfigurationsdialog des Turniersystems **Mêlée Anmeldung** aktivieren.
 2. Menüpunkt **Mêlée Anmeldung** ausführen – legt das Tabellenblatt an (oder öffnet es, falls schon
    vorhanden).
 3. Anmeldungen eintragen, sobald Spieler sich melden – auch schon vor dem Turniertag.
@@ -93,10 +95,15 @@ Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der 
 
 ## Die Teambildung im Detail
 
-Die Team-Größen ergeben sich aus derselben Berechnung wie bei Supermêlée: Im Modus „Bevorzugt
-Triplette" werden möglichst viele Dreier-Teams gebildet, der Rest mit Doubletten aufgefüllt (und
-umgekehrt bei „Bevorzugt Doublette"). Kleinstfelder (2, 3 oder 7 Spieler) werden fachlich eindeutig
-direkt aufgeteilt.
+Alle gebildeten Teams haben exakt dieselbe Größe – die der eingestellten Meldeliste-Formation
+(Doublette = 2, Triplette = 3). PTM mischt die offenen, eingecheckten Anmeldungen zufällig und
+bildet daraus so viele **volle** Teams dieser Größe wie möglich.
+
+**Reicht die Spielerzahl nicht für eine ganze Anzahl Teams**, bleiben die überzähligen Spieler
+einfach offen stehen, statt ein zu großes oder zu kleines Team zu erzwingen. Beispiel: 7
+eingecheckte Anmeldungen bei Formation Doublette ergeben 3 volle Doubletten (6 Spieler); der 7.
+Spieler bleibt in der Mêlée-Anmeldung offen, bis ein weiterer Spieler eingecheckt wird und
+„Übernehmen" erneut ausgeführt wird.
 
 **Setzpositionen:** Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
 200 Mal neu, um eine Verteilung ohne SP-Konflikt im selben Team zu finden. Das gebildete Team erhält
@@ -104,11 +111,6 @@ als eigene Setzposition die niedrigste SP > 0 seiner Mitglieder, sodass die SP-L
 (z. B. bei der Auslosung von Runde 1) unverändert weiterwirkt. Ist die SP-Bedingung fachlich gar nicht
 erfüllbar (z. B. alle Spieler mit derselben SP), gibt PTM nach 200 Versuchen auf und verwendet die
 letzte Verteilung – die Übernahme schlägt bewusst nie hart fehl.
-
-**Formation-Kontrolle:** Bildet der Team-Mix-Modus zufällig größere Teams, als die eingestellte
-Meldeliste-Formation vorsieht (z. B. Triplette-Teams bei auf Doublette gestellter Formation), bricht
-„Übernehmen" mit einem Hinweis ab, statt Spieler stillschweigend abzuschneiden. In diesem Fall
-Team-Modus und Formation aufeinander abstimmen.
 
 ## Zusammenspiel mit Check-in-Liste und Turnier-Startseite
 

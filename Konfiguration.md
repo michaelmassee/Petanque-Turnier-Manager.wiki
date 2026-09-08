@@ -116,7 +116,6 @@ Diese Optionen werden von den meisten implementierten Turniersystemen geerbt. Ei
 | Teilnehmerliste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |
 | Anz. Teilnehmer in Spalte | Integer | Maximale Anzahl Teilnehmer pro Spalte in Teilnehmer-/Check-in-Listen |
 | Mêlée Anmeldung | Ja/Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren (nur bei Formation Doublette/Triplette). Details siehe [Mêlée-Anmeldung](Melee-Anmeldung). |
-| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen der Mêlée-Anmeldungen zu Teams |
 
 ### Export-Optionen
 

@@ -137,7 +137,6 @@ Die K.O.-Runden sollten erst erstellt werden, wenn alle Vorrundenergebnisse voll
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
-| Mêlée Anmeldung: Team-Aufteilung | Auswahl | Bevorzugt Triplette | Bevorzugt Triplette oder bevorzugt Doublette beim Mischen zu Teams |
 | Spielplan Bahnspalte | Auswahl | N | Leere Bahnspalte im Poule-Spielplan anzeigen |
 | Check-in-Liste Sortierung | Auswahl | Name | Sortierung der Check-in-Liste |
 | Teilnehmerliste Sortierung | Auswahl | Name | Sortierung der Teilnehmerliste |
