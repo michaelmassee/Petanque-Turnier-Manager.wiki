@@ -103,7 +103,8 @@ bildet daraus so viele **volle** Teams dieser Größe wie möglich.
 einfach offen stehen, statt ein zu großes oder zu kleines Team zu erzwingen. Beispiel: 7
 eingecheckte Anmeldungen bei Formation Doublette ergeben 3 volle Doubletten (6 Spieler); der 7.
 Spieler bleibt in der Mêlée-Anmeldung offen, bis ein weiterer Spieler eingecheckt wird und
-„Übernehmen" erneut ausgeführt wird.
+„Übernehmen" erneut ausgeführt wird. PTM zeigt in diesem Fall nach der Übernahme einen Hinweis mit
+der genauen Anzahl der offen gebliebenen Spieler, damit das nicht unbemerkt bleibt.
 
 **Setzpositionen:** Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
 200 Mal neu, um eine Verteilung ohne SP-Konflikt im selben Team zu finden. Das gebildete Team erhält
