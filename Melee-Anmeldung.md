@@ -5,8 +5,9 @@
 Bei den meisten Turniersystemen in PTM (Schweizer System, Jeder gegen Jeden, K.-O.-System,
 Kaskaden-K.O., Poule-A/B, Formule X, Maastrichter System) werden **feste Teams** gemeldet: Die
 Meldeliste erwartet von Anfang an fertige Doubletten oder Tripletten mit Namen. In der Praxis kommen
-aber viele Spieler ohne festen Partner zum Turnier – klassisch das Szenario einer **Mêlée** bzw.
-**Supermêlée**, wo Teams erst am Turniertag ausgelost werden.
+aber häufig Spieler ohne festen Partner zum Turnier – sei es spontan, oder weil das Turnier von
+vornherein bewusst auch für Einzelanmeldungen ohne Partner ausgeschrieben wurde. Klassisch das
+Szenario einer **Mêlée** bzw. **Supermêlée**, wo Teams erst am Turniertag ausgelost werden.
 
 Bisher war dafür eigens das SuperMêlée-System nötig. Die **Mêlée-Anmeldung** bringt genau dieses
 Konzept – lose Einzelspieler erfassen, einchecken, zu Teams mischen – als **optionale Vorstufe** in
