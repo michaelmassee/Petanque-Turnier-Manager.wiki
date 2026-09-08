@@ -134,6 +134,9 @@ Ist die Mêlée-Anmeldung aktiv, zeigen sowohl die gedruckte **Check-in-Liste** 
 Nach einer Übernahme entsteht dadurch **keine Lücke** in der Anzeige: Ein Spieler verschwindet nicht
 einfach, sondern taucht ab dem Zeitpunkt der Übernahme als Teil seines neuen Teams auf.
 
+In der [Sidebar](Sidebar) (Panel „Blätter") erscheint das Mêlée-Anmeldung-Sheet – als fachliche
+Vorstufe – direkt **vor** der Meldeliste des jeweiligen Turniersystems.
+
 ## Warum nicht für alle Systeme?
 
 Liga, Supermêlée und Trip-Tête sind bewusst ausgenommen:

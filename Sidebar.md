@@ -43,7 +43,7 @@ Einträge werden in Gruppen zusammengefasst:
 
 | Gruppe | Inhalt |
 |---|---|
-| Turniersystem-Gruppe | Meldeliste, Spielrunden, Ranglisten des aktiven Systems |
+| Turniersystem-Gruppe | [Mêlée-Anmeldung](Melee-Anmeldung) (falls aktiviert, direkt vor der Meldeliste), Meldeliste, Spielrunden, Ranglisten des aktiven Systems |
 | Spieltag X | Spielrunden und Rangliste des jeweiligen Spieltags (Supermêlée) |
 | KO-Felder / Finalrunden | Einzelne K.O.-Bäume (Maastrichter, Kaskade, Poule) |
 | Allgemein | Konfigurationsblatt, Timer, sonstige PTM-Blätter |
