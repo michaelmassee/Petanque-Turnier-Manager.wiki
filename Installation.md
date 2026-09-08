@@ -85,6 +85,18 @@ sdk install java 25-tem
 ```
 > Für macOS ist kein zusätzliches Paket nötig – `LibreOffice.app` bringt die Java-UNO-Bridge bereits mit.
 
+> ⚠️ **macOS-Hinweis: Architektur muss übereinstimmen (arm64 vs. x86_64)**
+> Ein `java -version`-Aufruf im Terminal funktioniert auf Apple Silicon auch mit der falschen Architektur, weil macOS per Rosetta übersetzt. LibreOffice lädt die JVM beim Aktivieren einer Extension aber direkt in-process (JNI) – dort führt ein Mismatch zur Fehlermeldung **„Could not create Java implementation loader“**, obwohl `java -version` zuvor unauffällig war.
+>
+> Prüfen im Terminal:
+> ```bash
+> file /Applications/LibreOffice.app/Contents/MacOS/soffice.bin   # Architektur von LibreOffice
+> /usr/libexec/java_home -V                                        # installierte JVMs mit Architektur
+> ```
+> Passt die Architektur nicht zusammen, die jeweils andere Variante (arm64/aarch64 bzw. x64) von [adoptium.net](https://adoptium.net/de/) installieren und in LibreOffice neu auswählen.
+>
+> Ab der nächsten Installer-Version (nach 5.37.35) erkennt der **Pétanque Turnier Manager Installer** diesen Mismatch bereits bei den Systemvoraussetzungen automatisch und zeigt eine klare Fehlermeldung, bevor die Installation fehlschlägt.
+
 > **Windows-Hinweis:** Die Bit-Version von Java muss zur Bit-Version von LibreOffice passen (beide 64-Bit oder beide 32-Bit).
 > Fehlermeldung `Could not create Java implementation loader` → falsche Bit-Version.
 > Details: https://newyear2006.wordpress.com/2018/08/12/beim-versuch-eine-libreoffice-erweiterung-hinzuzufgen-kommt-die-fehlermeldung-could-not-create-java-implementation-loader/
