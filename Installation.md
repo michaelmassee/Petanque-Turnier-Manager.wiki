@@ -43,6 +43,14 @@ Falls noch kein Java installiert ist, lade eine aktuelle Version herunter und in
 * **Temurin Adoptium JDK (LTS):** [Kostenloser Download hier](https://adoptium.net/de/)
 * **Oracle Java:** [Offizieller Download hier](https://www.oracle.com/java/technologies/downloads/)
 
+**macOS – Temurin JDK 25 (empfohlen):**
+Auf [adoptium.net](https://adoptium.net/de/) das passende `.pkg`-Paket wählen:
+* Apple Silicon (M1–M4): **aarch64**
+* Intel-Mac: **x64**
+
+Nach der Installation liegt Temurin unter `/Library/Java/JavaVirtualMachines/temurin-25.jdk`. Erscheint es in LibreOffice (siehe Schritt 2) nicht automatisch in der Liste, diesen Pfad manuell über „Hinzufügen…“ auswählen:
+`/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home`
+
 **Linux/Ubuntu – via SDKMAN (empfohlen für Entwickler):**
 ```bash
 curl -s "https://get.sdkman.io" | bash
