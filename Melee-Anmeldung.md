@@ -63,7 +63,10 @@ Ein schlankes Tabellenblatt mit den Spalten:
 | Nr | Vorname | Nachname | SP | Eingecheckt | Übernommen |
 |---|---|---|---|---|---|
 
-- **Nr / Vorname / Nachname** – wie in der Meldeliste, blockweise editierbar.
+- **Nr** – wird automatisch fortlaufend vergeben, sobald das Blatt geöffnet oder „Übernehmen"
+  ausgeführt wird. Nachträglich per Copy-Paste eingefügte Zeilen ohne Nummer werden dabei
+  spätestens beim nächsten „Übernehmen" lückenlos durchnummeriert.
+- **Vorname / Nachname** – wie in der Meldeliste, blockweise editierbar.
 - **SP (Setzposition)** – optional. Spieler mit derselben, von 0 verschiedenen SP landen beim Mischen
   garantiert **nicht** im selben Team (typischer Einsatz: alle Spieler eines Vereins bekommen dieselbe
   SP, damit kein reines Vereinsteam entsteht). Ungültige Werte (Text, negative Zahlen) werden wie in
