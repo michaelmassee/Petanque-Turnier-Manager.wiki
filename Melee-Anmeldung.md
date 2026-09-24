@@ -29,6 +29,47 @@ Das Feature ist **rein additiv**: Ist die Option deaktiviert (Standardeinstellun
 jeweilige System genau wie vorher – kein zusätzliches Tabellenblatt, keine neuen Menüpunkte außer den
 beiden hier beschriebenen (die dann inaktiv bleiben).
 
+## Mêlée, Formée und Supermêlée: der genaue Unterschied
+
+Die Begriffe beschreiben zwei verschiedene Dinge: **wie die Teams entstehen** und **ob sie für das
+ganze Turnier bestehen bleiben**.
+
+| Variante | Anmeldung | Wann entstehen Teams? | Bleiben Teams zusammen? | Was geschieht in der nächsten Runde? |
+|---|---|---|---|---|
+| **Formée** | Ein vollständiges Team meldet sich gemeinsam an. | Schon bei der Anmeldung. | Ja, für das ganze Turnier. | Dasselbe Team erhält einen neuen Gegner. |
+| **Mêlée-Anmeldung** | Einzelspieler melden sich ohne Partner an. | Einmalig beim Kommando **Mêlée Anmeldungen übernehmen**, normalerweise nach dem Check-in. | Ja, ab der Übernahme für das ganze Turnier. | Dasselbe, einmal ausgeloste Team erhält einen neuen Gegner. |
+| **Supermêlée** | Einzelspieler nehmen teil. | Vor jeder Spielrunde. | Nein. | PTM lost die Teams für die nächste Runde neu aus. |
+
+### Formée: Teams sind schon bei der Anmeldung fertig
+
+Bei einer **Formée** meldet ein Team seine Spieler als zusammengehörige Doublette oder Triplette.
+Beispiel: Anna und Bernd melden sich als Doublette „Boulefreunde" an. PTM übernimmt diese
+Zusammensetzung unverändert in die Meldeliste. Das Team spielt alle Runden zusammen; im Schweizer
+System wechselt nur der Gegner.
+
+### Mêlée-Anmeldung: aus Einzelpersonen wird einmal ein festes Team
+
+Bei der **Mêlée-Anmeldung** gibt es zunächst keine Teams. Anna, Bernd, Claudia und Dieter tragen
+sich einzeln ein und werden am Turniertag eingecheckt. Beim Kommando **Mêlée Anmeldungen
+übernehmen** mischt PTM die anwesenden, noch offenen Personen zu vollständigen Doubletten oder
+Tripletten. Diese Teamfindung geschieht **einmal**. Danach stehen die ausgelosten Teams als normale,
+aktive Teams in der Meldeliste und werden vom gewählten Turniersystem – etwa Schweizer System –
+genau wie Formée-Teams behandelt.
+
+Damit ist die Mêlée-Anmeldung eine **Anmelde- und Teamfindungsart**, kein eigenes
+Rundensystem. Sie kann deshalb vor mehreren Turniersystemen eingesetzt werden.
+
+### Supermêlée: Mêlée-Teamfindung in jeder Runde
+
+**Supermêlée** ist dagegen ein eigenständiges Turniersystem. Die Teilnehmer sind ebenfalls
+Einzelspieler, aber die Teamfindung wird nicht nur vor Turnierbeginn vorgenommen: PTM lost die
+Teams für jede Runde neu aus. Anna und Bernd können also in Runde 1 zusammen spielen, in Runde 2
+aber in unterschiedlichen Teams stehen. Die Rangliste bewertet die einzelnen Spieler, nicht ein
+einmal gebildetes dauerhaftes Team.
+
+**Kurzform:** Formée = Team vorher fest; Mêlée-Anmeldung = Team einmal am Turniertag losen;
+Supermêlée = Teams in jeder Runde neu losen.
+
 ## Voraussetzung: passende Meldeliste-Formation
 
 Die Mêlée-Anmeldung ist nur bei den Formationen **Doublette** oder **Triplette** sinnvoll und daher
