@@ -83,11 +83,14 @@ aber ausgegraut.
 
 ## Aktivieren und konfigurieren
 
-Im Konfigurationsblatt des jeweiligen Turniersystems, Abschnitt „Meldelisten und Teilnehmerlisten":
+Die Mêlée-Anmeldung wird bereits beim Anlegen des Turniers im **Turnier-Startdialog** gewählt. Im
+Schweizer System ist das der Dialog, der nach **Schweizer System → Start** erscheint. Dort befindet
+sich die Auswahl **Mêlée-Anmeldung (lose Einzelspieler)** direkt bei den Einstellungen zur
+Meldeliste. Sie wird nur bei der Formation Doublette oder Triplette angeboten bzw. aktiviert.
 
 | Option | Typ | Standard | Bedeutung |
 |---|---|---|---|
-| Mêlée Anmeldung | Ja/Nein | Nein | Hauptschalter. Schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die kombinierte Anzeige in Check-in-Liste und Turnier-Startseite. |
+| Mêlée-Anmeldung (lose Einzelspieler) | Auswahl im Turnier-Startdialog | Nein | Hauptschalter. Schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die kombinierte Anzeige in Check-in-Liste und Turnier-Startseite. |
 
 Eine eigene Team-Größen-Option gibt es nicht: Die Team-Größe ergibt sich beim Übernehmen
 automatisch aus der im Turnier eingestellten **Meldeliste Formation** (Doublette → 2er-Teams,
@@ -131,7 +134,9 @@ bleiben gesperrt.
 
 ## Bedienung in der Praxis
 
-1. Im Konfigurationsdialog des Turniersystems **Mêlée Anmeldung** aktivieren.
+1. Beim Anlegen des Turniers im **Turnier-Startdialog** die Option
+   **Mêlée-Anmeldung (lose Einzelspieler)** aktivieren. Dafür muss als Meldeliste-Formation
+   **Doublette** oder **Triplette** gewählt sein.
 2. Menüpunkt **Mêlée Anmeldung** ausführen – legt das Tabellenblatt an (oder öffnet es, falls schon
    vorhanden).
 3. Anmeldungen eintragen, sobald Spieler sich melden – auch schon vor dem Turniertag.
@@ -158,10 +163,12 @@ sie werden **nicht** nach jeder Runde neu gemischt (das wäre [Supermêlée](Sup
 ### 1. Schweizer Turnier anlegen
 
 1. Im Menü **Schweizer System → Start** ausführen.
-2. Im Start-/Konfigurationsdialog bei **Meldeliste Formation** `Doublette` wählen.
-3. Bei **Mêlée Anmeldung** `Ja` wählen und die übrigen Turnierparameter (zum Beispiel
-   Ranglistenmodus und Anzahl der Bahnen) festlegen.
-4. Den Dialog abschließen.
+2. Im daraufhin geöffneten **Turnier-Startdialog** bei **Meldeliste Formation** `Doublette`
+   wählen.
+3. Im selben Dialog die Option **Mêlée-Anmeldung (lose Einzelspieler)** aktivieren. Sie erscheint
+   nur für Doublette und Triplette.
+4. Die übrigen Turnierparameter (zum Beispiel Ranglistenmodus und Anzahl der Bahnen) festlegen.
+5. Den Dialog abschließen.
 
 **Ergebnis:** Das Dokument ist ein Schweizer Turnier. Weil die Formation Doublette ist und die
 Mêlée-Anmeldung eingeschaltet wurde, sind die Menüpunkte **Mêlée Anmeldung** und
