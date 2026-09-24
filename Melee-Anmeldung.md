@@ -107,6 +107,103 @@ bleiben gesperrt.
 Die Übernahme ist **beliebig oft wiederholbar**, solange mindestens zwei neue offene, eingecheckte
 Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der Meldeliste.
 
+## Durchgängiges Beispiel: Schweizer System mit Mêlée-Anmeldung
+
+Dieses Beispiel beschreibt einen Turniertag mit **12 einzeln gemeldeten Spielern** und der
+Formation **Doublette**. Nach der Mêlée-Übernahme enthält die Schweizer-Meldeliste sechs feste
+Teams. Ab diesem Zeitpunkt ist es ein normales Schweizer Turnier: Die Teams bleiben zusammen;
+sie werden **nicht** nach jeder Runde neu gemischt (das wäre [Supermêlée](Supermelee)).
+
+### 1. Schweizer Turnier anlegen
+
+1. Im Menü **Schweizer System → Start** ausführen.
+2. Im Start-/Konfigurationsdialog bei **Meldeliste Formation** `Doublette` wählen.
+3. Bei **Mêlée Anmeldung** `Ja` wählen und die übrigen Turnierparameter (zum Beispiel
+   Ranglistenmodus und Anzahl der Bahnen) festlegen.
+4. Den Dialog abschließen.
+
+**Ergebnis:** Das Dokument ist ein Schweizer Turnier. Weil die Formation Doublette ist und die
+Mêlée-Anmeldung eingeschaltet wurde, sind die Menüpunkte **Mêlée Anmeldung** und
+**Mêlée Anmeldungen übernehmen** verfügbar. Die normale Meldeliste bleibt zunächst leer.
+
+### 2. Einzelanmeldungen erfassen
+
+1. **Schweizer System → Mêlée Anmeldung** ausführen.
+2. Im Blatt *Mêlée Anmeldung* die zwölf Spieler zeilenweise in **Vorname** und **Nachname**
+   eintragen.
+3. Falls erwünscht, eine **SP** (Setzposition) eintragen. Gleiche SP-Werte größer als `0` sollen
+   nicht zusammen in einem ausgelosten Team stehen; `0` bzw. leer bedeutet keine Setzposition.
+4. Die Anmeldungen können schon vor dem Turniertag eingetragen werden. Ein erneutes Öffnen des
+   Menüpunkts erhält die vorhandenen Daten.
+
+**Ergebnis:** PTM vergibt die laufenden Nummern. Die zwölf Personen sind noch keine Teams und
+stehen deshalb noch nicht in der Meldeliste.
+
+### 3. Am Turniertag einchecken
+
+1. Bei Ankunft jede anwesende Person in der Spalte **Eingecheckt** markieren.
+2. Nicht erschienene oder noch nicht eingetroffene Personen unmarkiert lassen.
+3. Vor dem Übernehmen kurz prüfen, ob Namen und Setzpositionen stimmen; die Spalte
+   **Übernommen** bleibt leer und wird nicht manuell bearbeitet.
+
+**Ergebnis:** Nur die eingecheckten und noch offenen Zeilen bilden den Los-Pool. In diesem
+Beispiel sind alle zwölf Spieler eingecheckt.
+
+### 4. Lose Einzelspieler in Doubletten übernehmen
+
+1. **Schweizer System → Mêlée Anmeldungen übernehmen** ausführen.
+2. PTM nummeriert bei Bedarf fehlende Zeilen nach und liest ausschließlich offene,
+   eingecheckte Anmeldungen.
+3. Die zwölf Spieler werden zufällig zu **sechs Doubletten** gemischt. Bei gültigen
+   Setzpositionen versucht PTM, gleiche SP-Werte größer als `0` innerhalb eines Teams zu
+   vermeiden.
+4. PTM schreibt diese sechs Teams als neue aktive Zeilen ans Ende der Schweizer-Meldeliste.
+   Ein eventuell aktivierter Teamname bleibt leer und kann bei Bedarf ergänzt werden.
+5. PTM aktualisiert die Meldeliste und markiert genau die verwendeten zwölf Quellzeilen mit
+   **Übernommen**.
+
+**Ergebnis:** Die Mêlée-Anmeldung bleibt als nachvollziehbare Quelle erhalten; die sechs Teams
+sind nun reguläre, aktive Schweizer-Teams. Ein erneutes Übernehmen verarbeitet diese zwölf
+Personen nicht nochmals.
+
+### 5. Sonderfall: noch kein vollständiges Team
+
+Sind beispielsweise nur **11** Personen eingecheckt, entstehen bei Doublette fünf Teams aus den
+ersten zehn offenen Zeilen. Die letzte offene Zeile bleibt im Mêlée-Anmeldungsblatt ohne
+Übernommen-Markierung; PTM weist darauf hin. Sobald eine zwölfte Person eingecheckt ist, wird
+**Mêlée Anmeldungen übernehmen** erneut ausgeführt und daraus entsteht die sechste Doublette.
+
+Bei Triplette gilt derselbe Ablauf mit Dreier-Teams: 12 eingecheckte Personen ergeben vier
+Tripletten. PTM bildet bewusst keine unvollständigen oder gemischten Teamgrößen.
+
+### 6. Meldeliste vor der ersten Runde prüfen
+
+1. Die Schweizer-Meldeliste öffnen und die sechs übernommenen Teams kontrollieren.
+2. Falls weitere, bereits fest gemeldete Teams existieren, bleiben sie unverändert in der
+   Meldeliste; die Mêlée-Teams wurden nur angehängt.
+3. **Schweizer System → Meldeliste aktualisieren** ausführen, nachdem die Liste geprüft oder
+   bearbeitet wurde.
+
+**Ergebnis:** Die Meldeliste ist die verbindliche Grundlage für das Schweizer Turnier. Ab jetzt
+arbeitet die Rundenlogik mit Teams, nicht mehr mit den losen Anmeldezeilen.
+
+### 7. Schweizer Runden durchführen
+
+1. **Schweizer System → Neue Spielrunde** ausführen. In Runde 1 werden die sechs Teams gelost;
+   Setzpositionen aus der Meldeliste werden dabei berücksichtigt.
+2. Die Ergebnisse der Runde in das erzeugte Spielrundenblatt eintragen.
+3. **Schweizer System → Rangliste** ausführen. Sie ordnet die Teams nach dem gewählten
+   Schweizer-Ranglistenmodus.
+4. Für jede weitere Runde wieder **Neue Spielrunde**, Ergebnisse erfassen und **Rangliste**
+   ausführen. Ab Runde 2 erzeugt PTM Paarungen aus dem aktuellen Ranglistenstand und vermeidet
+   nach Möglichkeit Wiederholungspaarungen.
+5. Nach der letzten Runde **Rangliste sortieren** ausführen, um die Abschlussrangliste zu
+   erhalten.
+
+**Ergebnis:** Die beim Mêlée einmal gebildeten Doubletten bleiben für alle Schweizer Runden
+bestehen. Die Mêlée-Anmeldung war die Vorstufe zur Teamfindung; sie verändert weder die
+Schweizer Paarungs- noch die Wertungsregeln.
+
 ## Die Teambildung im Detail
 
 Alle gebildeten Teams haben exakt dieselbe Größe – die der eingestellten Meldeliste-Formation

@@ -83,6 +83,9 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 Statt fester Teams können auch lose Einzelspieler vorab erfasst und am Turniertag zu Teams gemischt
 werden – siehe [Mêlée-Anmeldung](Melee-Anmeldung).
 
+Für einen vollständigen Turniertag vom Anlegen der Einzelanmeldungen über Check-in und Team-Mischung
+bis zu den Schweizer Runden siehe das [Schritt-für-Schritt-Beispiel mit Doubletten](Melee-Anmeldung#durchgängiges-beispiel-schweizer-system-mit-mêlée-anmeldung).
+
 ## Zeitplan-Feature
 
 Optional kann eine zu große Runde automatisch in mehrere zeitlich versetzte Durchgänge aufgeteilt
