@@ -34,7 +34,7 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen auslosen) |
-| Spielrunde neu auslosen | Aktuelle Runde neu auslosen |
+| Spielrunde neu auslosen | Aktuelle Runde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
 | Spielrundenplan | Rundenplan anzeigen |
 | Spieltag Rangliste | Tagesrangliste erstellen |
 | Spieltag-Rangliste sortieren | Tagesrangliste sortieren |
@@ -56,7 +56,10 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 7. **Spieltag Rangliste** berechnen und bei Bedarf sortieren.
 8. Nach der letzten Runde eines Tages entweder **Nächster Spieltag** starten oder die **Endrangliste** erzeugen.
 
-**Spielrunde neu auslosen** ersetzt die aktuelle Runde. Diese Funktion sollte nur genutzt werden, solange noch keine Ergebnisse der Runde feststehen.
+**Spielrunde neu auslosen** ersetzt die aktuelle Runde. Die ausführliche
+Anleitung einschließlich Voraussetzungen und Folgen steht unter
+[Spielrunde neu auslosen](Spielrunde-neu-auslosen). Die Funktion sollte nur
+genutzt werden, solange noch keine Ergebnisse der Runde feststehen.
 
 ## Konfiguration
 

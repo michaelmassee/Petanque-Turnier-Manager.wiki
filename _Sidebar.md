@@ -39,6 +39,7 @@
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
 [Zeitplan-Feature](Zeitplan-Feature)
+[Spielrunde neu auslosen](Spielrunde-neu-auslosen)
 **Für Entwickler**
 [Entwicklungsumgebung](Entwicklungsumgebung)
 [Architektur: Threading](Architektur-Threading)

@@ -40,7 +40,7 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Teilnehmer | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen berechnen) |
-| Spielrunde neu auslosen | Aktuelle Runde neu auslosen |
+| Spielrunde neu auslosen | Aktuelle Runde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |
 
@@ -55,7 +55,9 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 7. Schritte 4 bis 6 bis zur gewünschten Rundenzahl wiederholen.
 8. Zum Abschluss **Rangliste sortieren** ausführen.
 
-**Spielrunde neu auslosen** sollte nur genutzt werden, solange die aktuelle Runde noch nicht gespielt wurde.
+Die ausführliche Anleitung einschließlich Voraussetzungen und Folgen steht unter
+[Spielrunde neu auslosen](Spielrunde-neu-auslosen). Die Aktion sollte nur
+genutzt werden, solange die aktuelle Runde noch nicht gespielt wurde.
 
 ## Konfiguration
 

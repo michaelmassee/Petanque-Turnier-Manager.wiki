@@ -79,6 +79,14 @@ Ab hier greifen die Tie-Breaker (nur bei Gleichstand in 1+2):
 - **Freilos** bei ungerader Teamzahl zählt immer als Sieg mit dem maximal möglichen Wertungsscore
   (100 + 13 + 13 = 126 Punkte, unabhängig vom konfigurierten Siegaufschlag), siehe [Freilos](#freilos) oben.
 
+## Aktuelle Spielrunde neu auslosen
+
+Eine noch nicht gespielte aktuelle Runde kann über **Spielrunde neu auslosen**
+unter derselben Rundennummer neu aufgebaut werden. Dabei wird die Rangfolge
+aus den vorherigen Runden erneut für die Paarung verwendet. Voraussetzungen,
+genauer Ablauf und die wichtigen Hinweise zu bereits eingetragenen Ergebnissen
+stehen unter [Spielrunde neu auslosen](Spielrunde-neu-auslosen).
+
 ## Vor- und Nachteile
 
 **Vorteile**: unabhängig von der Gegnerstärke (keine Buchholz-Logik nötig); geeignet für große

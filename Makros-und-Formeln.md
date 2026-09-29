@@ -74,6 +74,25 @@ End Sub
 | `ptm:schweizer_rangliste` | Rangliste berechnen |
 | `ptm:schweizer_rangliste_sortieren` | Rangliste sortieren |
 
+### Maastrichter System
+
+| Befehl | Beschreibung |
+|---|---|
+| `ptm:maastrichter_naechste_vorrunde` | Nächste Vorrunde erzeugen |
+| `ptm:maastrichter_aktuelle_vorrunde` | Aktuelle Vorrunde neu auslosen |
+| `ptm:maastrichter_vorrunden_rangliste` | Vorrunden-Rangliste berechnen |
+
+### Formule X
+
+| Befehl | Beschreibung |
+|---|---|
+| `ptm:formulex_naechste_spielrunde` | Nächste Spielrunde auslosen |
+| `ptm:formulex_aktuelle_spielrunde` | Aktuelle Spielrunde neu auslosen |
+| `ptm:formulex_rangliste` | Rangliste berechnen |
+
+Die Hinweise zum sicheren Einsatz der Neu-Auslosung stehen unter
+[Spielrunde neu auslosen](Spielrunde-neu-auslosen).
+
 ### Sonstige
 
 | Befehl | Beschreibung |

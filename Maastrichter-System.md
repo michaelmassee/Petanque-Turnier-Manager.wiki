@@ -43,7 +43,7 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 | Teilnehmerliste | Teilnehmerliste anzeigen |
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Vorrunde | Nächste Schweizer Vorrunde generieren |
-| Vorrunde neu auslosen | Aktuelle Vorrunde neu auslosen |
+| Vorrunde neu auslosen | Aktuelle Vorrunde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
 | Vorrunden-Rangliste | Rangliste nach der Vorrunde erstellen |
 | Finalrunden erstellen | K.O.-Felder (A/B/C/D) aufstellen |
 | Gruppen-Übersicht | Übersichtsblatt mit der finalen Gruppenzuordnung (A/B/C/D) nach der Vorrunde anzeigen |
@@ -58,6 +58,10 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 6. Ergebnisse in den Finalfeldern eintragen.
 
 Die Finalrunden sollten erst erstellt werden, wenn alle Vorrundenergebnisse vollständig eingetragen und die Vorrunden-Rangliste aktuell ist.
+
+Die aktuelle Vorrunde kann vor Spielbeginn mit **Vorrunde neu auslosen**
+ersetzt werden. Voraussetzungen, Ablauf und Folgen beschreibt
+[Spielrunde neu auslosen](Spielrunde-neu-auslosen).
 
 ## Konfiguration
 
