@@ -39,6 +39,7 @@
 [Formeln](Formeln)
 [Makros & Formeln](Makros-und-Formeln)
 [Zeitplan-Feature](Zeitplan-Feature)
+[Meldeliste und Check-in](Meldeliste)
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen)
 **Für Entwickler**
 [Entwicklungsumgebung](Entwicklungsumgebung)

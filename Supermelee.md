@@ -45,6 +45,8 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Spieltag prüfen | Spieltagdaten validieren |
 | Rangliste prüfen | Ranglistendaten validieren |
 
+Die Bedeutung von **SP**, der spieltagbezogenen Teilnahme-Spalte, Check-in und Neu-Auslosen steht unter [Meldeliste und Check-in](Meldeliste).
+
 ## Bedienung in der Praxis
 
 1. **Start (neues Turnier)** ausführen und die Meldeliste anlegen.

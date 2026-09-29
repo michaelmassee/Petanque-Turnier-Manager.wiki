@@ -48,6 +48,8 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 | Finalrunden erstellen | K.O.-Felder (A/B/C/D) aufstellen |
 | Gruppen-Übersicht | Übersichtsblatt mit der finalen Gruppenzuordnung (A/B/C/D) nach der Vorrunde anzeigen |
 
+Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meldeliste und Check-in](Meldeliste).
+
 ## Bedienung in der Praxis
 
 1. **Start (neues Turnier)** ausführen und Teams in die Meldeliste eintragen.

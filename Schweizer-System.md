@@ -44,6 +44,8 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |
 
+Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meldeliste und Check-in](Meldeliste).
+
 ## Bedienung in der Praxis
 
 1. **Start** ausführen und Formation, Teamnamen/Vereinsnamen und Ranglistenmodus festlegen.

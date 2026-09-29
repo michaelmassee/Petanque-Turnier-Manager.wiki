@@ -123,6 +123,8 @@ Ergebnisse möglichst sofort eintragen, damit die nächste Runde zügig gepaart 
 | Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
 | Rangliste | Rangliste nach den Auswertungskriterien erstellen |
 
+Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meldeliste und Check-in](Meldeliste).
+
 ## Bedienung in der Praxis
 
 1. **Start (neues Turnier)** ausführen und Teams eintragen.
