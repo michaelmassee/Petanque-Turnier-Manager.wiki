@@ -35,6 +35,14 @@ Beim Aktivieren der Turnieransicht wird der Blattschutz für das aktive Turniers
 
 Der Blattschutz wird systemspezifisch über die `BlattschutzRegistry` gesteuert — jedes Turniersystem definiert seine eigenen editierbaren Bereiche (z. B. Ergebnisspalten).
 
+## Sicher arbeiten im laufenden Turnier
+
+In den PTM-Tabellen stehen außerhalb der vorgesehenen Eingabefelder häufig Formeln und interne Daten. Sie werden für Paarungen, Ranglisten und die weitere Turnierverwaltung benötigt. Deshalb gilt: **Nur die farblich hervorgehobenen Eingabefelder bearbeiten.** Änderungen an anderen Zellen können dazu führen, dass einzelne Turnierfunktionen oder Berechnungen nicht mehr richtig arbeiten.
+
+Für die Ergebniserfassung während eines laufenden Turniers sollte deshalb immer die **Turnieransicht** eingeschaltet sein. Sie sperrt alle nicht freigegebenen Bereiche und lässt nur die für das jeweilige Turniersystem vorgesehenen Felder bearbeiten. Die Turnierleitung kann die Ansicht zum Verwalten des Turniers wieder ausschalten.
+
+Auch Bahnangaben nicht direkt in einer erzeugten Spielrunde überschreiben. Die Vergabe wird in der Turnier-Konfiguration festgelegt: **PétTurnMngr → Konfiguration → Turnier**. Je nach Turniersystem heißt die Option beispielsweise **Spielrunde Spielbahn** oder **Spielbaum Spielbahn**; ihre genaue Beschreibung steht in den [turnierspezifischen Konfigurationsoptionen](Konfiguration#turnierspezifische-optionen). Nach einer Änderung die betroffene Spielrunde erst dann neu erzeugen, wenn noch keine Ergebnisse eingetragen wurden; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen).
+
 ## Automatische Wiederherstellung beim Öffnen
 
 Wenn das Dokument mit aktiver Turnieransicht gespeichert und erneut geöffnet wird:
