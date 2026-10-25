@@ -173,9 +173,12 @@ bleiben gesperrt.
 Die Übernahme ist **beliebig oft wiederholbar**, solange mindestens zwei neue offene, eingecheckte
 Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der Meldeliste.
 
-> **Tipp für die Modi „ohne Freilos“:** Die gerade Teamzahl gilt für jede einzelne Übernahme.
-> Damit am Ende das ganze Feld gerade ist, am besten erst übernehmen, wenn alle Spieler
-> eingecheckt sind, und Nachzügler gesammelt in einer weiteren Übernahme verarbeiten.
+> **Tipp für die Modi „ohne Freilos“:** Jede einzelne Übernahme erzeugt eine gerade Anzahl Teams.
+> War die Meldeliste vorher leer oder gerade, bleibt sie es auch nach jeder weiteren Übernahme.
+> Trotzdem lohnt es sich, erst zu übernehmen, wenn (fast) alle Spieler eingecheckt sind: Dann
+> wird über das ganze Feld gemischt, und es bleiben am wenigsten Spieler offen. Nachzügler
+> lassen sich später gesammelt in einer weiteren Übernahme verarbeiten – siehe
+> [Beispiele](#beispiele-zur-übernahme).
 
 ## Durchgängiges Beispiel: Schweizer System mit Mêlée-Anmeldung
 
@@ -346,6 +349,224 @@ als eigene Setzposition die niedrigste SP > 0 seiner Mitglieder, sodass die SP-L
 (z. B. bei der Auslosung von Runde 1) unverändert weiterwirkt. Ist die SP-Bedingung fachlich gar nicht
 erfüllbar (z. B. alle Spieler mit derselben SP), gibt PTM nach 200 Versuchen auf und verwendet die
 letzte Verteilung – die Übernahme schlägt bewusst nie hart fehl.
+
+## Was beim Übernehmen genau passiert
+
+Das Kommando **Mêlée Anmeldungen übernehmen** arbeitet immer in derselben Reihenfolge:
+
+1. **Prüfen, ob die Mêlée-Anmeldung eingeschaltet ist.** Wenn nicht, erscheint der Hinweis
+   *„Die Mêlée-Anmeldung ist für dieses Turnier nicht eingeschaltet oder mit der gewählten
+   Formation nicht möglich.“* und es passiert nichts.
+2. **Nummerieren.** Zeilen ohne Nr (z. B. per Copy-Paste eingefügt) erhalten eine fortlaufende
+   Nummer.
+3. **Los-Pool bilden.** Berücksichtigt werden nur Zeilen, die in **Eingecheckt** ein `X` haben
+   **und** in **Übernommen** noch leer sind. Sind das weniger als zwei, erscheint *„Es sind keine
+   offenen, eingecheckten Mêlée-Anmeldungen vorhanden.“*
+4. **Modus und Formation abgleichen.** Ist ein Modus „ohne Freilos“ eingestellt, die Meldeliste
+   aber keine Triplette-Meldeliste, erscheint *„Der Modus … benötigt eine Meldeliste mit der
+   Formation Triplette …“* und es wird nichts übernommen.
+5. **Teams bilden.** Je nach Modus mit fester Teamgröße (Einfach) oder gemischt (ohne Freilos),
+   jeweils zufällig und unter Beachtung der Setzpositionen. Passen nicht alle Spieler in volle
+   Teams, bleiben die Zeilen, die im Blatt **weiter unten** stehen, offen. Lässt sich aus dem Pool
+   gar kein Team bilden (Modus „ohne Freilos“ mit 2 oder 3 Spielern), erscheint ebenfalls der
+   Hinweis aus Schritt 3.
+6. **In die Meldeliste schreiben.** Die Teams werden als Block an die erste freie Zeile **unter**
+   den vorhandenen Meldungen angehängt: Spielernamen, Setzposition des Teams (niedrigste SP > 0 der
+   Mitglieder), Aktiv = `1`. Teamname und Verein bleiben leer. Bei gemischten Teams stehen die
+   Triplettes vor den Doubletten; bei Doubletten bleibt Spieler 3 leer. Anschließend wird die
+   Meldeliste aktualisiert, dabei erhalten die neuen Teams ihre Teamnummern.
+7. **Markieren.** Im Mêlée-Anmeldung-Blatt bekommen genau die übernommenen Zeilen in
+   **Übernommen** ein `X`.
+8. **Rest melden.** Sind Spieler offen geblieben, erscheint *„n Spieler konnten zu keinem vollen
+   Team ergänzt werden und bleiben offen. …“*
+
+Vorhandene Meldungen in der Meldeliste werden dabei nie verändert, gelöscht oder umsortiert.
+
+## Beispiele zur Übernahme
+
+Die folgenden Beispiele gelten für alle sieben Turniersysteme gleich. Die konkreten
+Teamzusammensetzungen sind ausgelost und daher nur beispielhaft; die **Anzahl** und **Größe** der
+Teams ist dagegen fest vorgegeben.
+
+In den Tabellen steht `X` für eine markierte Zelle, „–“ für eine leere.
+
+### Beispiel 1: Einfach / Doublette mit einem Nachzügler
+
+**Einstellung:** Formation Doublette, Mêlée-Anmeldung **Einfach**. Neun Spieler sind gemeldet und
+eingecheckt.
+
+| Nr | Vorname | Nachname | SP | Eingecheckt | Übernommen |
+|---|---|---|---|---|---|
+| 1 | Anna | Albers | – | X | – |
+| 2 | Bernd | Bauer | – | X | – |
+| 3 | Claudia | Christ | – | X | – |
+| 4 | Dieter | Dahl | – | X | – |
+| 5 | Eva | Ernst | – | X | – |
+| 6 | Frank | Fuchs | – | X | – |
+| 7 | Gabi | Graf | – | X | – |
+| 8 | Hans | Haas | – | X | – |
+| 9 | Ines | Igel | – | X | – |
+
+**1. Übernahme:** Neun Spieler ergeben vier volle Doubletten. Nr. 1–8 werden ausgelost, Nr. 9
+steht am weitesten unten und bleibt offen. PTM meldet *„1 Spieler konnten zu keinem vollen Team
+ergänzt werden …“*.
+
+Meldeliste danach (z. B., Vor- und Nachname hier zusammengefasst):
+
+| Nr | Spieler 1 | Spieler 2 | SP | Aktiv |
+|---|---|---|---|---|
+| 1 | Claudia Christ | Hans Haas | – | 1 |
+| 2 | Anna Albers | Frank Fuchs | – | 1 |
+| 3 | Gabi Graf | Bernd Bauer | – | 1 |
+| 4 | Eva Ernst | Dieter Dahl | – | 1 |
+
+Im Mêlée-Blatt haben Nr. 1–8 jetzt ein `X` in **Übernommen**, Nr. 9 nicht.
+
+**Nachzügler:** Jan Jung kommt dazu. Er wird als Nr. 10 eingetragen und eingecheckt.
+
+**2. Übernahme:** Der Los-Pool besteht jetzt nur aus Nr. 9 und Nr. 10 – die bereits übernommenen
+Zeilen zählen nicht mehr mit. Es entsteht die Doublette *Ines Igel / Jan Jung* als Team 5. Kein
+Spieler bleibt offen.
+
+**Ergebnis:** 5 Teams – im Schweizer System bekommt also in jeder Runde ein Team ein Freilos. Wer
+das vermeiden möchte, nutzt einen Modus „ohne Freilos“ (Beispiel 3).
+
+### Beispiel 2: Einfach / Triplette mit Rest
+
+**Einstellung:** Formation Triplette, Mêlée-Anmeldung **Einfach**. 14 Spieler sind eingecheckt.
+
+| Übernahme | Los-Pool | Gebildete Teams | Offen geblieben |
+|---|---|---|---|
+| 1. | Nr. 1–14 | 4 Triplettes aus Nr. 1–12 | Nr. 13, 14 (Hinweis „2 Spieler …“) |
+| Nr. 15 checkt ein | | | |
+| 2. | Nr. 13, 14, 15 | 1 Triplette | – |
+
+**Ergebnis:** 5 Triplettes mit allen 15 Spielern.
+
+Wären nur Nr. 13 und 14 offen und niemand käme mehr dazu, könnten die beiden manuell in der
+Meldeliste zu einem Team zusammengefasst oder auf vorhandene Teams verteilt werden – PTM erzwingt
+im Modus Einfach keine unvollständigen Teams.
+
+### Beispiel 3: Doublette ohne Freilos mit 10 Spielern
+
+**Einstellung:** Im Startdialog **Doublette ohne Freilos** gewählt – die Formation wurde dadurch
+automatisch auf **Triplette** gestellt. Zehn Spieler sind eingecheckt.
+
+Zum Vergleich: Im Modus Einfach mit Doubletten gäbe es 5 Teams und damit ein Freilos.
+
+**Übernahme:** 10 geteilt durch 4 ergibt den Rest 2, also werden 2 Teams zu Triplettes. Es
+entstehen **2 Triplettes + 2 Doubletten = 4 Teams**. Alle zehn Spieler sind untergebracht, kein
+Freilos.
+
+Meldeliste danach (z. B.):
+
+| Nr | Spieler 1 | Spieler 2 | Spieler 3 | SP | Aktiv |
+|---|---|---|---|---|---|
+| 1 | Bernd Bauer | Ines Igel | Eva Ernst | – | 1 |
+| 2 | Hans Haas | Anna Albers | Jan Jung | – | 1 |
+| 3 | Dieter Dahl | Gabi Graf | – | – | 1 |
+| 4 | Frank Fuchs | Claudia Christ | – | – | 1 |
+
+Die Triplettes stehen oben, die Doubletten darunter; bei den Doubletten bleibt Spieler 3 leer.
+In Spielrunden und Ranglisten erscheinen die Doubletten mit zwei Namen.
+
+### Beispiel 4: Doublette oder Triplette ohne Freilos – derselbe Pool, unterschiedliche Teams
+
+Bei vielen Spielerzahlen liefern beide Modi dasselbe Ergebnis (siehe Tabelle oben). Unterschiede
+gibt es vor allem, wenn sich die Spielerzahl glatt durch 4 oder durch 6 teilen lässt:
+
+| Eingecheckt | Doublette ohne Freilos | Triplette ohne Freilos |
+|---|---|---|
+| 12 | 6 Doubletten (6 Teams) | 4 Triplettes (4 Teams) |
+| 16 | 8 Doubletten (8 Teams) | 4 Triplettes + 2 Doubletten (6 Teams) |
+| 24 | 12 Doubletten (12 Teams) | 8 Triplettes (8 Teams) |
+
+**Faustregel:** *Doublette ohne Freilos* ergibt mehr, kleinere Teams (mehr Spiele, mehr Bahnen
+nötig); *Triplette ohne Freilos* ergibt weniger, größere Teams (weniger Bahnen nötig).
+
+### Beispiel 5: Ohne Freilos mit 7 Spielern und Nachzüglern
+
+**Einstellung:** Triplette ohne Freilos. Zunächst sind sieben Spieler eingecheckt.
+
+| Schritt | Offen + eingecheckt | Ergebnis |
+|---|---|---|
+| 1. Übernahme | Nr. 1–7 (7 Spieler) | 7 lässt sich nicht gerade aufteilen → Nr. 1–6 werden zu **2 Triplettes**; Nr. 7 bleibt offen (Hinweis „1 Spieler …“). |
+| Nr. 8 und 9 checken ein | Nr. 7, 8, 9 (3 Spieler) | – |
+| 2. Übernahme | 3 Spieler | Unter 4 Spielern lässt sich kein gerades Teampaar bilden → nichts wird übernommen, Hinweis *„Es sind keine offenen, eingecheckten Mêlée-Anmeldungen vorhanden.“* Die drei Zeilen bleiben offen. |
+| Nr. 10 checkt ein | Nr. 7–10 (4 Spieler) | – |
+| 3. Übernahme | 4 Spieler | **2 Doubletten** werden angehängt. |
+
+**Ergebnis:** 2 Triplettes + 2 Doubletten = 4 Teams – die Teamzahl ist nach jeder erfolgreichen
+Übernahme gerade geblieben.
+
+Hätte man mit der Übernahme gewartet, bis alle zehn Spieler da sind, hätte PTM dieselbe Aufteilung
+(2 Triplettes + 2 Doubletten) in einem Schritt gebildet, dabei aber alle zehn Spieler gemeinsam
+gemischt.
+
+### Beispiel 6: Setzpositionen gegen Vereinsteams
+
+**Einstellung:** Doublette, Einfach. Acht Spieler, davon zwei vom BC Nord und zwei vom
+SV Süd. Damit sie nicht zusammen spielen, bekommen die Nord-Spieler SP `1`, die Süd-Spieler SP `2`.
+
+| Nr | Vorname | Nachname | SP | Eingecheckt |
+|---|---|---|---|---|
+| 1 | Anna | Albers | 1 | X |
+| 2 | Bernd | Bauer | 1 | X |
+| 3 | Claudia | Christ | 2 | X |
+| 4 | Dieter | Dahl | 2 | X |
+| 5 | Eva | Ernst | – | X |
+| 6 | Frank | Fuchs | – | X |
+| 7 | Gabi | Graf | – | X |
+| 8 | Hans | Haas | – | X |
+
+**Übernahme:** PTM mischt so lange neu (höchstens 200 Mal), bis weder Anna und Bernd noch Claudia
+und Dieter im selben Team stehen. Ein mögliches Ergebnis:
+
+| Team | Spieler | SP des Teams |
+|---|---|---|
+| 1 | Anna Albers / Claudia Christ | 1 (niedrigste SP > 0) |
+| 2 | Bernd Bauer / Gabi Graf | 1 |
+| 3 | Dieter Dahl / Eva Ernst | 2 |
+| 4 | Frank Fuchs / Hans Haas | – |
+
+Die Team-SP steht anschließend in der SP-Spalte der Meldeliste und wird dort wie jede andere
+Setzposition behandelt, z. B. bei der Auslosung der ersten Spielrunde.
+
+### Beispiel 7: Fest gemeldete Teams und Mêlée gemischt
+
+**Einstellung:** Schweizer System, Triplette, Doublette ohne Freilos. In der Meldeliste stehen
+bereits **6 fest gemeldete Triplettes** (Nr. 1–6) mit Teamnamen. Zusätzlich haben sich 11
+Einzelspieler über die Mêlée-Anmeldung gemeldet.
+
+**Übernahme:** 11 geteilt durch 4 ergibt den Rest 3 → **3 Triplettes + 1 Doublette**. Die vier Teams
+werden **unter** den vorhandenen sechs Teams angehängt und erhalten die Nummern 7–10. Ihre
+Teamnamen-Zelle bleibt leer und kann nachgetragen werden (z. B. „Mêlée 1“).
+
+**Ergebnis:** 10 Teams, gerade Anzahl, kein Freilos. Die fest gemeldeten Teams bleiben unverändert.
+
+Hinweis: Die gerade Teamzahl bezieht sich nur auf die Teams **einer** Übernahme. Wären vorher
+5 fest gemeldete Teams vorhanden gewesen, ergäbe sich insgesamt 9 Teams – in diesem Fall also mit
+einem Freilos rechnen oder ein fest gemeldetes Team hinzunehmen.
+
+### Beispiel 8: Modus nachträglich umgestellt
+
+**Ausgangslage:** Das Turnier wurde mit Formation Doublette und **Einfach** angelegt. Später wird
+im Turnier-Konfigurationsdialog **Mêlée-Anmeldung Teams** auf **Doublette ohne Freilos** gestellt.
+
+**Übernahme:** PTM bricht ab mit *„Der Modus „Doublette ohne Freilos“ bildet gemischte Doubletten
+und Triplettes und benötigt eine Meldeliste mit der Formation Triplette. Bitte in der Konfiguration
+den Modus „Einfach“ wählen.“* Weder Meldeliste noch Mêlée-Blatt werden verändert.
+
+**Lösung:** Entweder den Modus wieder auf **Einfach** stellen, oder – solange noch keine Spielrunde
+existiert – das Turnier neu mit **Doublette ohne Freilos** anlegen; der Startdialog stellt die
+Formation dann automatisch auf Triplette.
+
+### Beispiel 9: Niemand oder nur eine Person eingecheckt
+
+Sind alle Zeilen ohne `X` in **Eingecheckt**, oder ist nur eine einzige offene Zeile eingecheckt,
+erscheint *„Es sind keine offenen, eingecheckten Mêlée-Anmeldungen vorhanden.“* Das passiert auch,
+wenn alle eingecheckten Spieler schon übernommen wurden – ein versehentlich doppelter Aufruf des
+Kommandos ist daher harmlos.
 
 ## Zusammenspiel mit Check-in-Liste und Turnier-Startseite
 
