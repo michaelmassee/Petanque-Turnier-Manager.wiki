@@ -81,20 +81,39 @@ auch nur dann nutzbar:
 Passt die eingestellte Formation nicht, bleibt die Option im Konfigurationsdialog zwar sichtbar,
 aber ausgegraut.
 
+Die Modi **Doublette ohne Freilos** und **Triplette ohne Freilos** bilden gemischte 2er- und
+3er-Teams und brauchen deshalb immer eine Meldeliste mit der Formation **Triplette** (siehe
+[Modi „ohne Freilos“](#modi-ohne-freilos-gemischte-teams-mit-gerader-teamzahl)).
+
 ## Aktivieren und konfigurieren
 
 Die Mêlée-Anmeldung wird bereits beim Anlegen des Turniers im **Turnier-Startdialog** gewählt. Im
 Schweizer System ist das der Dialog, der nach **Schweizer System → Start** erscheint. Dort befindet
-sich die Auswahl **Mêlée-Anmeldung (lose Einzelspieler)** direkt bei den Einstellungen zur
-Meldeliste. Sie wird nur bei der Formation Doublette oder Triplette angeboten bzw. aktiviert.
+sich die Auswahlliste **Mêlée-Anmeldung** direkt bei den Einstellungen zur Meldeliste. Sie ist nur
+bei der Formation Doublette oder Triplette aktiv, bei Tête und Nur Teamname steht sie ausgegraut
+auf „Keine“.
 
-| Option | Typ | Standard | Bedeutung |
-|---|---|---|---|
-| Mêlée-Anmeldung (lose Einzelspieler) | Auswahl im Turnier-Startdialog | Nein | Hauptschalter. Schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die kombinierte Anzeige in Check-in-Liste und Turnier-Startseite. |
+| Eintrag | Teambildung beim Übernehmen | Meldeliste-Formation |
+|---|---|---|
+| **Keine** (Standard) | – keine Mêlée-Anmeldung, die Meldeliste erwartet fest gemeldete Teams | beliebig |
+| **Einfach** | Alle Teams haben die Größe der Formation (Doublette → 2er-Teams, Triplette → 3er-Teams). Überzählige Spieler bleiben offen, eine ungerade Teamzahl und damit ein Freilos ist möglich. | Doublette oder Triplette |
+| **Doublette ohne Freilos** | Überwiegend Doubletten, ergänzt um so viele Triplettes, dass die Teamzahl **gerade** ist – wie die Doublette-Runden im [Supermêlée](Supermelee). | Triplette (wird automatisch gesetzt) |
+| **Triplette ohne Freilos** | Überwiegend Triplettes, ergänzt um so viele Doubletten, dass die Teamzahl **gerade** ist – wie die Triplette-Runden im [Supermêlée](Supermelee). | Triplette (wird automatisch gesetzt) |
 
-Eine eigene Team-Größen-Option gibt es nicht: Die Team-Größe ergibt sich beim Übernehmen
-automatisch aus der im Turnier eingestellten **Meldeliste Formation** (Doublette → 2er-Teams,
-Triplette → 3er-Teams) – siehe [Die Teambildung im Detail](#die-teambildung-im-detail) unten.
+Die Auswahl im Dialog ist an die Formation gekoppelt:
+
+- Wird ein Modus **„ohne Freilos“** gewählt, stellt der Dialog die Formation automatisch auf
+  **Triplette** um.
+- Wird die Formation danach wieder auf **Doublette** gestellt, fällt die Auswahl auf **Einfach**
+  zurück; bei **Tête** oder **Nur Teamname** auf **Keine**.
+
+Jede andere Auswahl als „Keine“ schaltet die beiden Mêlée-Menüpunkte frei und aktiviert die
+kombinierte Anzeige in Check-in-Liste und Turnier-Startseite.
+
+Der Modus lässt sich später im Turnier-Konfigurationsdialog über die Option
+**Mêlée-Anmeldung Teams** ändern. Wird dort ein Modus „ohne Freilos“ gewählt, obwohl die
+Meldeliste die Formation Doublette hat, bricht **Mêlée Anmeldungen übernehmen** mit einem Hinweis
+ab, ohne etwas zu übernehmen – in diesem Fall den Modus wieder auf **Einfach** stellen.
 
 ## Menü-Workflow
 
@@ -134,9 +153,10 @@ bleiben gesperrt.
 
 ## Bedienung in der Praxis
 
-1. Beim Anlegen des Turniers im **Turnier-Startdialog** die Option
-   **Mêlée-Anmeldung (lose Einzelspieler)** aktivieren. Dafür muss als Meldeliste-Formation
-   **Doublette** oder **Triplette** gewählt sein.
+1. Beim Anlegen des Turniers im **Turnier-Startdialog** bei **Mêlée-Anmeldung** einen Modus
+   wählen (**Einfach**, **Doublette ohne Freilos** oder **Triplette ohne Freilos**). Für „Einfach“
+   muss als Meldeliste-Formation **Doublette** oder **Triplette** gewählt sein; die Modi „ohne
+   Freilos“ stellen die Formation selbst auf Triplette.
 2. Menüpunkt **Mêlée Anmeldung** ausführen – legt das Tabellenblatt an (oder öffnet es, falls schon
    vorhanden).
 3. Anmeldungen eintragen, sobald Spieler sich melden – auch schon vor dem Turniertag.
@@ -153,6 +173,10 @@ bleiben gesperrt.
 Die Übernahme ist **beliebig oft wiederholbar**, solange mindestens zwei neue offene, eingecheckte
 Anmeldungen vorliegen – es entstehen dadurch keine doppelten Einträge in der Meldeliste.
 
+> **Tipp für die Modi „ohne Freilos“:** Die gerade Teamzahl gilt für jede einzelne Übernahme.
+> Damit am Ende das ganze Feld gerade ist, am besten erst übernehmen, wenn alle Spieler
+> eingecheckt sind, und Nachzügler gesammelt in einer weiteren Übernahme verarbeiten.
+
 ## Durchgängiges Beispiel: Schweizer System mit Mêlée-Anmeldung
 
 Dieses Beispiel beschreibt einen Turniertag mit **12 einzeln gemeldeten Spielern** und der
@@ -165,8 +189,8 @@ sie werden **nicht** nach jeder Runde neu gemischt (das wäre [Supermêlée](Sup
 1. Im Menü **Schweizer System → Start** ausführen.
 2. Im daraufhin geöffneten **Turnier-Startdialog** bei **Meldeliste Formation** `Doublette`
    wählen.
-3. Im selben Dialog die Option **Mêlée-Anmeldung (lose Einzelspieler)** aktivieren. Sie erscheint
-   nur für Doublette und Triplette.
+3. Im selben Dialog bei **Mêlée-Anmeldung** den Eintrag **Einfach** wählen. Die Auswahl ist nur
+   bei Doublette und Triplette aktiv.
 4. Die übrigen Turnierparameter (zum Beispiel Ranglistenmodus und Anzahl der Bahnen) festlegen.
 5. Den Dialog abschließen.
 
@@ -222,7 +246,10 @@ ersten zehn offenen Zeilen. Die letzte offene Zeile bleibt im Mêlée-Anmeldungs
 **Mêlée Anmeldungen übernehmen** erneut ausgeführt und daraus entsteht die sechste Doublette.
 
 Bei Triplette gilt derselbe Ablauf mit Dreier-Teams: 12 eingecheckte Personen ergeben vier
-Tripletten. PTM bildet bewusst keine unvollständigen oder gemischten Teamgrößen.
+Tripletten. Im Modus **Einfach** bildet PTM bewusst keine unvollständigen oder gemischten
+Teamgrößen. Wer stattdessen alle Spieler unterbringen und ein Freilos vermeiden möchte, wählt
+einen Modus „ohne Freilos“ – mit 11 Spielern entstehen dann z. B. drei Triplettes und eine
+Doublette (siehe unten).
 
 ### 6. Meldeliste vor der ersten Runde prüfen
 
@@ -254,6 +281,8 @@ Schweizer Paarungs- noch die Wertungsregeln.
 
 ## Die Teambildung im Detail
 
+### Modus „Einfach“
+
 Alle gebildeten Teams haben exakt dieselbe Größe – die der eingestellten Meldeliste-Formation
 (Doublette = 2, Triplette = 3). PTM verteilt die offenen, eingecheckten Anmeldungen zufällig auf die
 Teams (Team-**Zusammensetzung** ist gemischt) und bildet daraus so viele **volle** Teams dieser
@@ -268,7 +297,50 @@ zuletzt eingecheckte) bleibt offen, bis ein weiterer Spieler eingecheckt wird un
 erneut ausgeführt wird. PTM zeigt in diesem Fall nach der Übernahme einen Hinweis mit
 der genauen Anzahl der offen gebliebenen Spieler, damit das nicht unbemerkt bleibt.
 
-**Setzpositionen:** Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
+### Modi „ohne Freilos“: gemischte Teams mit gerader Teamzahl
+
+Mit **Doublette ohne Freilos** und **Triplette ohne Freilos** verteilt PTM die Spieler auf
+Doubletten **und** Triplettes, sodass immer eine **gerade** Anzahl Teams entsteht und in Runde 1
+niemand ein Freilos bekommt. Die Aufteilung wird mit derselben Rechenregel wie bei der
+Teamauslosung im [Supermêlée](Supermelee) bestimmt:
+
+- **Doublette ohne Freilos:** So viele Doubletten wie möglich. Bleibt bei der Division der
+  Spielerzahl durch 4 ein Rest, wird diese Anzahl Teams zu Triplettes.
+- **Triplette ohne Freilos:** So viele Triplettes wie möglich. Fehlen Spieler bis zum nächsten
+  Vielfachen von 6, werden entsprechend viele Teams zu Doubletten.
+
+| Eingecheckt | Doublette ohne Freilos | Triplette ohne Freilos |
+|---|---|---|
+| 4 | 2 Doubletten | 2 Doubletten |
+| 5 | 1 Triplette + 1 Doublette | 1 Triplette + 1 Doublette |
+| 6 | 2 Triplettes | 2 Triplettes |
+| 7 | wie 6 – 1 Spieler bleibt offen | wie 6 – 1 Spieler bleibt offen |
+| 8 | 4 Doubletten | 4 Doubletten |
+| 9 | 1 Triplette + 3 Doubletten | 1 Triplette + 3 Doubletten |
+| 10 | 2 Triplettes + 2 Doubletten | 2 Triplettes + 2 Doubletten |
+| 11 | 3 Triplettes + 1 Doublette | 3 Triplettes + 1 Doublette |
+| 12 | 6 Doubletten | 4 Triplettes |
+| 13 | 1 Triplette + 5 Doubletten | 1 Triplette + 5 Doubletten |
+| 14 | 2 Triplettes + 4 Doubletten | 2 Triplettes + 4 Doubletten |
+| 18 | 2 Triplettes + 6 Doubletten | 6 Triplettes |
+| 20 | 10 Doubletten | 4 Triplettes + 4 Doubletten |
+
+**Nicht aufteilbare Spielerzahlen:** Mit **7** Spielern lässt sich keine gerade Teamzahl aus
+Doubletten und Triplettes bilden. PTM übernimmt dann die ersten 6 und lässt den zuletzt
+eingecheckten Spieler offen. Bei **weniger als 4** eingecheckten Spielern wird nichts übernommen;
+PTM zeigt nur einen Hinweis. In beiden Fällen bleiben die offenen Zeilen für die nächste
+Übernahme stehen.
+
+**Darstellung in der Meldeliste:** Weil gemischte Teams bis zu drei Spieler haben, ist die
+Meldeliste in diesen Modi immer eine **Triplette-Meldeliste**. Bei Doubletten bleibt die Spalte
+für Spieler 3 einfach leer. Das ist gewollt: Meldeliste, Spielrunden, Ranglisten, Check-in-Liste
+und Webserver zeigen das Team dann mit zwei Namen an, ohne zusätzliche Trennzeichen. Die Teams
+selbst werden wie im Modus „Einfach“ zufällig zusammengesetzt; die Triplettes stehen in der
+Meldeliste vor den Doubletten.
+
+### Setzpositionen
+
+Enthält die zu mischende Gruppe Spieler mit identischer SP > 0, mischt PTM bis zu
 200 Mal neu, um eine Verteilung ohne SP-Konflikt im selben Team zu finden. Das gebildete Team erhält
 als eigene Setzposition die niedrigste SP > 0 seiner Mitglieder, sodass die SP-Logik der Meldeliste
 (z. B. bei der Auslosung von Runde 1) unverändert weiterwirkt. Ist die SP-Bedingung fachlich gar nicht

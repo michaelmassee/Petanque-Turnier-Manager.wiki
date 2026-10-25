@@ -75,6 +75,7 @@ ersetzt werden. Voraussetzungen, Ablauf und Folgen beschreibt
 | Meldeliste Teamname | Auswahl | J | Teamnamen in der Meldeliste anzeigen |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
+| Mêlée-Anmeldung Teams | Auswahl | Einfach | Teambildung beim Übernehmen: Einfach, Doublette ohne Freilos oder Triplette ohne Freilos (gemischte Teams, benötigt Triplette-Meldeliste), siehe [Mêlée-Anmeldung](Melee-Anmeldung#modi-ohne-freilos-gemischte-teams-mit-gerader-teamzahl) |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in der Vorrunde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
 | Schweizer Ranking Modus | Auswahl | Mit Buchholz | Mit Buchholz / Ohne Buchholz |
