@@ -41,6 +41,7 @@ In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen berechnen) |
 | Spielrunde neu auslosen | Aktuelle Runde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
+| Spielrunde werten / nicht werten | Aktive Runde aus der Wertung nehmen bzw. wieder aufnehmen; siehe [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) |
 | Rangliste | Rangliste generieren |
 | Rangliste sortieren | Rangliste sortieren |
 
@@ -60,6 +61,9 @@ Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meld
 Die ausführliche Anleitung einschließlich Voraussetzungen und Folgen steht unter
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen). Die Aktion sollte nur
 genutzt werden, solange die aktuelle Runde noch nicht gespielt wurde.
+
+Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
+[Spielrunde werten / nicht werten](Spielrunde-nicht-werten).
 
 ## Konfiguration
 

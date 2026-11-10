@@ -90,6 +90,12 @@ End Sub
 | `ptm:formulex_aktuelle_spielrunde` | Aktuelle Spielrunde neu auslosen |
 | `ptm:formulex_rangliste` | Rangliste berechnen |
 
+### Alle Spielrunden-Systeme
+
+| Befehl | Beschreibung |
+|---|---|
+| `ptm:spielrunde_wertung` | Aktive Spielrunde werten / nicht werten (Supermêlée, Schweizer, Maastrichter, Formule X); siehe [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) |
+
 Die Hinweise zum sicheren Einsatz der Neu-Auslosung stehen unter
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen).
 

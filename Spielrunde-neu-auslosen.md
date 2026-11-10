@@ -65,7 +65,9 @@ Die neue Paarung verwendet den Stand **vor der aktuellen Runde**:
 Ein Neu-Auslosen ist daher nicht der richtige Weg, um eine bereits beendete
 Runde nachträglich zu korrigieren. In diesem Fall zuerst die Ergebnisse und
 die daraus entstandene Rangliste fachlich berichtigen und anschließend die
-nächste Runde wie gewohnt erzeugen.
+nächste Runde wie gewohnt erzeugen. Soll eine solche Runde gar nicht zählen,
+kann sie mit [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) aus
+der Wertung genommen werden.
 
 ## Makro-Aufruf
 

@@ -35,6 +35,7 @@ Ein Turnier kann aus mehreren **Spieltagen** bestehen, jeder Spieltag aus mehrer
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Spielrunde | Nächste Runde generieren (Paarungen auslosen) |
 | Spielrunde neu auslosen | Aktuelle Runde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
+| Spielrunde werten / nicht werten | Aktive Runde aus der Wertung nehmen bzw. wieder aufnehmen; siehe [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) |
 | Spielrundenplan | Rundenplan anzeigen |
 | Spieltag Rangliste | Tagesrangliste erstellen |
 | Spieltag-Rangliste sortieren | Tagesrangliste sortieren |
@@ -62,6 +63,9 @@ Die Bedeutung von **SP**, der spieltagbezogenen Teilnahme-Spalte, Check-in und N
 Anleitung einschließlich Voraussetzungen und Folgen steht unter
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen). Die Funktion sollte nur
 genutzt werden, solange noch keine Ergebnisse der Runde feststehen.
+
+Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
+[Spielrunde werten / nicht werten](Spielrunde-nicht-werten).
 
 ## Konfiguration
 

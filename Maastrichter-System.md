@@ -44,6 +44,7 @@ Cadrage   = 2 × Differenz Teams spielen Ausscheidungsrunde
 | Checkin Liste | Check-in-Liste verwalten |
 | Neue Vorrunde | Nächste Schweizer Vorrunde generieren |
 | Vorrunde neu auslosen | Aktuelle Vorrunde neu auslosen; siehe [Spielrunde neu auslosen](Spielrunde-neu-auslosen) |
+| Spielrunde werten / nicht werten | Aktive Vorrunde aus der Wertung nehmen bzw. wieder aufnehmen (nur vor den Finalrunden); siehe [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) |
 | Vorrunden-Rangliste | Rangliste nach der Vorrunde erstellen |
 | Finalrunden erstellen | K.O.-Felder (A/B/C/D) aufstellen |
 | Gruppen-Übersicht | Übersichtsblatt mit der finalen Gruppenzuordnung (A/B/C/D) nach der Vorrunde anzeigen |
@@ -64,6 +65,10 @@ Die Finalrunden sollten erst erstellt werden, wenn alle Vorrundenergebnisse voll
 Die aktuelle Vorrunde kann vor Spielbeginn mit **Vorrunde neu auslosen**
 ersetzt werden. Voraussetzungen, Ablauf und Folgen beschreibt
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen).
+
+Eine Vorrunde kann bis zur Erstellung der Finalrunden mit
+[Spielrunde werten / nicht werten](Spielrunde-nicht-werten) aus der Wertung
+genommen werden.
 
 ## Konfiguration
 

@@ -41,6 +41,7 @@
 [Zeitplan-Feature](Zeitplan-Feature)
 [Meldeliste und Check-in](Meldeliste)
 [Spielrunde neu auslosen](Spielrunde-neu-auslosen)
+[Spielrunde werten / nicht werten](Spielrunde-nicht-werten)
 **Für Entwickler**
 [Entwicklungsumgebung](Entwicklungsumgebung)
 [Architektur: Threading](Architektur-Threading)

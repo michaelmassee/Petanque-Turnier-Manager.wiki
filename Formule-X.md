@@ -87,6 +87,10 @@ aus den vorherigen Runden erneut für die Paarung verwendet. Voraussetzungen,
 genauer Ablauf und die wichtigen Hinweise zu bereits eingetragenen Ergebnissen
 stehen unter [Spielrunde neu auslosen](Spielrunde-neu-auslosen).
 
+Eine bereits gespielte oder ältere Runde lässt sich mit
+[Spielrunde werten / nicht werten](Spielrunde-nicht-werten) aus der Wertung
+nehmen; der Siegaufschlag richtet sich dabei weiterhin nach der Gesamtzahl der Runden.
+
 ## Vor- und Nachteile
 
 **Vorteile**: unabhängig von der Gegnerstärke (keine Buchholz-Logik nötig); geeignet für große
@@ -121,6 +125,7 @@ Ergebnisse möglichst sofort eintragen, damit die nächste Runde zügig gepaart 
 | Checkin Liste | Check-in-Liste verwalten |
 | Nächste Spielrunde | Nächste Runde generieren |
 | Aktuelle Spielrunde aktualisieren | Aktuelle Runde neu berechnen |
+| Spielrunde werten / nicht werten | Aktive Runde aus der Wertung nehmen bzw. wieder aufnehmen; siehe [Spielrunde werten / nicht werten](Spielrunde-nicht-werten) |
 | Rangliste | Rangliste nach den Auswertungskriterien erstellen |
 
 Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meldeliste und Check-in](Meldeliste).
