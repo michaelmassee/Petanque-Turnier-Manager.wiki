@@ -29,7 +29,7 @@ Runden fest geplant. Dort erscheint der Hinweis „nicht verfügbar“.
    Hinweis und es passiert nichts.
 2. Im Turniermenü **Spielrunde werten / nicht werten** wählen.
 3. Die Rückfrage bestätigen.
-4. PTM färbt den Tab der Runde **grau** und baut eine vorhandene Rangliste neu auf.
+4. PTM färbt den Tab der Runde **grau**, streicht sie in der Sidebar-Blätterliste durch und baut eine vorhandene Rangliste neu auf.
 
 Zum Zurücknehmen dieselbe Runde anzeigen und den Menüpunkt erneut wählen. Der
 Tab bekommt wieder die normale Spielrunden-Farbe.
@@ -40,7 +40,7 @@ Tab bekommt wieder die normale Spielrunden-Farbe.
 
 | Bereich | Wirkung |
 |---|---|
-| Spielrunden-Blatt | bleibt unverändert, Tab wird grau |
+| Spielrunden-Blatt | bleibt unverändert, Tab wird grau, in der Sidebar-Blätterliste durchgestrichen |
 | Rundennummern | bleiben unverändert, keine Lücke und kein Nachrücken |
 | Rangliste | zählt die Runde nicht mehr |
 | Nächste Auslosung | Paarungen der Runde dürfen sich wiederholen, ein Freilos dieser Runde zählt nicht |
