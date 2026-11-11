@@ -20,6 +20,27 @@ Die Rangliste wird nach folgenden Kriterien sortiert (in dieser Reihenfolge):
 5. **Direktvergleich** (Ergebnis aus dem direkten Aufeinandertreffen)
 6. **Los** (bei vollständiger Gleichheit)
 
+Buchholz und Feinbuchholz werden mit einer Nachkommastelle angezeigt (z. B. `4,5`), weil ein Freilos halbe Punkte bringen kann.
+
+### Freilos und Buchholz
+
+Ein Freilos zählt als Sieg mit den Freispiel-Punkten. Welchen Buchholz-Beitrag es dem Freilos-Team selbst bringt, legt die Option **Freilos-Buchholz** fest:
+
+| Einstellung | Beitrag je Freilos | Wann |
+|---|---|---|
+| **Neutral (fiktiver Gegner)** | Buchholz `(r − 1) / 2`, Feinbuchholz `eigene Siege + (r − 1) · r / 2` | Standard für neu angelegte Turniere |
+| **Null (BPV-Regel)** | 0 Buchholz, 0 Feinbuchholz | Turniere, die vor dieser Option angelegt wurden |
+
+`r` ist die Zahl der gewerteten Runden, in denen schon mindestens ein Ergebnis eingetragen ist. Bei **Neutral** wird das Freilos wie ein Gegner mit ausgeglichener Bilanz gewertet: Er verliert gegen das eigene Team und gewinnt in den übrigen Runden die Hälfte. Nach Runde 1 hat das Freilos-Team damit dieselben Werte wie jeder andere Sieger (Buchholz 0, Feinbuchholz 1). Mit **Null** hätte es Feinbuchholz 0 und stünde immer am Ende der Sieger.
+
+| Gewertete Runden | Eigene Siege | Buchholz je Freilos | Feinbuchholz je Freilos |
+|---|---|---|---|
+| 1 | 1 | 0 | 1 |
+| 3 | 2 | 1 | 5 |
+| 5 | 3 | 2 | 13 |
+
+Ein Freilos in einer ausgelosten, aber noch ungespielten Runde zählt noch nicht. Die Option lässt sich jederzeit ändern; die Rangliste wird beim nächsten Aktualisieren neu berechnet. Bei „Ohne Buchholz" hat sie keine Wirkung.
+
 ### Variante „Ohne Buchholz"
 
 In dieser Variante werden Buchholz und Feinbuchholz übersprungen:
@@ -77,6 +98,7 @@ Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
 | Schweizer Ranking Modus | Auswahl | — | Mit Buchholz / Ohne Buchholz |
 | Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freilos |
 | Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freilos |
+| Schweizer Freilos Buchholz | Auswahl | Neutral (neue Turniere) | Neutral / Null, siehe [Freilos und Buchholz](#freilos-und-buchholz) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |
 | Spielrunde Hintergrund/Header | Farbe | Standardfarben | Farben der Spielrundenblätter |
 
@@ -85,6 +107,19 @@ Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
 - Ziel ist, dass ein Team im gesamten Turnier **nicht zweimal gegen dasselbe Team** spielt
 - Falls keine perfekte Paarung möglich ist, wird das Team mit der niedrigsten Priorität ein zweites Mal gepaart
 - Freilose werden vergeben, wenn eine ungerade Anzahl von Teams vorliegt (das Team mit der schlechtesten Ranglistenposition bekommt das Freilos)
+
+### Herunterlosen bei ungerader Sieggruppe
+
+Ist eine Sieggruppe ungerade, spielt ein Team gegen einen Gegner aus der nächsttieferen Gruppe („herunterlosen"). Welches Team das trifft, entscheidet diese Reihenfolge:
+
+1. nicht in der letzten Runde heruntergelost
+2. nicht in der vorletzten Runde heruntergelost
+3. bisher möglichst selten heruntergelost
+4. rangniedrigstes Team der Gruppe
+
+**Ein Freilos zählt dabei wie eine Herunterlosung:** Beides ist eine Runde ohne gleich starken Gegner. Das Freilos-Team wird deshalb in der folgenden Runde möglichst nicht auch noch heruntergelost.
+
+Das ist eine Bevorzugung und kein Verbot: Die Auslosung blockiert nie, und die Vermeidung von Gegnerwiederholungen hat Vorrang.
 
 ## Mêlée-Anmeldung
 
