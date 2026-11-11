@@ -17,8 +17,9 @@ Die Rangliste wird nach folgenden Kriterien sortiert (in dieser Reihenfolge):
 2. **Buchholz** (Summe der Siege der Gegner)
 3. **Feinbuchholz** (Summe der Buchholz-Werte der Gegner)
 4. **Punktedifferenz** (Kugelpunkte: gewonnene minus verlorene Punkte)
-5. **Direktvergleich** (Ergebnis aus dem direkten Aufeinandertreffen)
-6. **Los** (bei vollständiger Gleichheit)
+5. **Punkte+** (erzielte Kugelpunkte)
+
+Sind Teams in allen Kriterien gleich, **teilen sie sich den Platz** (z. B. 1, 1, 3). Einen Direktvergleich oder Losentscheid gibt es nicht. Die Teamnummer ist **kein** Wertungskriterium; sie bestimmt nur, in welcher Reihenfolge Teams mit gleichem Platz in der Liste stehen (aufsteigend).
 
 Buchholz und Feinbuchholz sind ganze Zahlen: Im Pétanque gibt es kein Unentschieden und damit keine halben Buchholz-Punkte.
 
