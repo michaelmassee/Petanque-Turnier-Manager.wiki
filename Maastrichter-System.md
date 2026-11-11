@@ -84,7 +84,7 @@ genommen werden.
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in der Vorrunde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
 | Schweizer Ranking Modus | Auswahl | Mit Buchholz | Mit Buchholz / Ohne Buchholz |
-| Schweizer Freilos Buchholz | Auswahl | Neutral (neue Turniere) | Buchholz-Wertung eines Freiloses in den Vorrunden: Neutral / Null, siehe [Schweizer System](Schweizer-System#freilos-und-buchholz) |
+| Schweizer Freilos Buchholz | Auswahl | Null | Buchholz-Wertung eines Freiloses in den Vorrunden: Null / Neutral, siehe [Schweizer System](Schweizer-System#freilos-und-buchholz) |
 | Turnierbaum Gruppen Größe | Auswahl | 16 | Maximale Teamanzahl pro Finalfeld |
 | Turnierbaum Min. letzte Gruppe | Auswahl | 4 | Mindestgröße für ein eigenständiges Restfeld |
 | Spielbaum Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in den Finalfeldern |

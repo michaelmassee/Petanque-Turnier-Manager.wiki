@@ -20,7 +20,7 @@ Die Rangliste wird nach folgenden Kriterien sortiert (in dieser Reihenfolge):
 5. **Direktvergleich** (Ergebnis aus dem direkten Aufeinandertreffen)
 6. **Los** (bei vollständiger Gleichheit)
 
-Buchholz und Feinbuchholz werden mit einer Nachkommastelle angezeigt (z. B. `4,5`), weil ein Freilos halbe Punkte bringen kann.
+Buchholz und Feinbuchholz sind ganze Zahlen: Im Pétanque gibt es kein Unentschieden und damit keine halben Buchholz-Punkte.
 
 ### Freilos und Buchholz
 
@@ -28,18 +28,34 @@ Ein Freilos zählt als Sieg mit den Freispiel-Punkten. Welchen Buchholz-Beitrag 
 
 | Einstellung | Beitrag je Freilos | Wann |
 |---|---|---|
-| **Neutral (fiktiver Gegner)** | Buchholz `(r − 1) / 2`, Feinbuchholz `eigene Siege + (r − 1) · r / 2` | Standard für neu angelegte Turniere |
-| **Null (BPV-Regel)** | 0 Buchholz, 0 Feinbuchholz | Turniere, die vor dieser Option angelegt wurden |
+| **Null (BPV-Regel)** | 0 Buchholz, 0 Feinbuchholz | **Standard** |
+| **Neutral (fiktiver Gegner)** | Buchholz `(r − 1) / 2` abgerundet, Feinbuchholz `eigene Siege + (r − 1) · r / 2` | Option; bevorzugt Freilos-Teams |
 
-`r` ist die Zahl der gewerteten Runden, in denen schon mindestens ein Ergebnis eingetragen ist. Bei **Neutral** wird das Freilos wie ein Gegner mit ausgeglichener Bilanz gewertet: Er verliert gegen das eigene Team und gewinnt in den übrigen Runden die Hälfte. Nach Runde 1 hat das Freilos-Team damit dieselben Werte wie jeder andere Sieger (Buchholz 0, Feinbuchholz 1). Mit **Null** hätte es Feinbuchholz 0 und stünde immer am Ende der Sieger.
+`r` ist die Zahl der gewerteten Runden, in denen schon mindestens ein Ergebnis eingetragen ist. Bei **Neutral** wird das Freilos wie ein Gegner mit ausgeglichener Bilanz gewertet: Er verliert gegen das eigene Team und gewinnt in den übrigen Runden die Hälfte, abgerundet. Nach Runde 1 hat das Freilos-Team damit dieselben Werte wie jeder andere Sieger (Buchholz 0, Feinbuchholz 1). Mit **Null** hat es Feinbuchholz 0 und steht am Ende seiner Sieggruppe.
 
 | Gewertete Runden | Eigene Siege | Buchholz je Freilos | Feinbuchholz je Freilos |
 |---|---|---|---|
 | 1 | 1 | 0 | 1 |
+| 2 | 2 | 0 | 3 |
 | 3 | 2 | 1 | 5 |
+| 4 | 3 | 1 | 9 |
 | 5 | 3 | 2 | 13 |
 
 Ein Freilos in einer ausgelosten, aber noch ungespielten Runde zählt noch nicht. Die Option lässt sich jederzeit ändern; die Rangliste wird beim nächsten Aktualisieren neu berechnet. Bei „Ohne Buchholz" hat sie keine Wirkung.
+
+#### Warum Null der Standard ist
+
+Ein Freilos ist ein geschenkter Sieg – gegen einen typischen Gegner im Schnitt rund 0,6 Siege wert. Das Freilos-Team landet dadurch in einer höheren Sieggruppe, als es erspielt hat. **Null** setzt es dort ans Ende und gleicht den geschenkten Sieg so weitgehend aus. **Neutral** nimmt diesen Ausgleich weg und bevorzugt Freilos-Teams.
+
+Eine Simulation mit Teams bekannter Spielstärke (5 Runden, je 600–3000 Turniere) zeigt, wie viele Plätze ein Freilos-Team besser landet als ein gleich starkes Team ohne Freilos (Freilos in Runde 1 / Freilos ab Runde 2):
+
+| Teilnehmerfeld | Null | Neutral |
+|---|---|---|
+| 15 Teams | −0,8 / −0,5 | +0,2 / +0,1 |
+| 25 Teams | ±0 / +0,4 | +1,8 / +1,3 |
+| 57 Teams | +2,2 / +2,3 | +6,6 / +4,7 |
+
+Zum Vergleich: Die Regel „Freilos zählt wie der Buchholz des schlechtesten Teams“ (Pétanque-Verband NRW) bevorzugt Freilos-Teams noch stärker (+2 bis +12 Plätze). **Neutral** bleibt als Option für Ausrichter, die das Freilos-Team nicht ans Ende seiner Sieggruppe setzen wollen; das sollte dann in der Ausschreibung stehen.
 
 ### Variante „Ohne Buchholz"
 
@@ -98,7 +114,7 @@ Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
 | Schweizer Ranking Modus | Auswahl | — | Mit Buchholz / Ohne Buchholz |
 | Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freilos |
 | Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freilos |
-| Schweizer Freilos Buchholz | Auswahl | Neutral (neue Turniere) | Neutral / Null, siehe [Freilos und Buchholz](#freilos-und-buchholz) |
+| Schweizer Freilos Buchholz | Auswahl | Null | Null / Neutral, siehe [Freilos und Buchholz](#freilos-und-buchholz) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |
 | Spielrunde Hintergrund/Header | Farbe | Standardfarben | Farben der Spielrundenblätter |
 
