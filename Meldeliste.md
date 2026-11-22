@@ -13,6 +13,33 @@ Die **Meldeliste** ist die führende Arbeitsliste des Turniers. Sie enthält Tea
 
 Der Toolbar-Knopf **Meldeliste aktualisieren** erneuert Nummerierung, Formeln und Formatierung, bereinigt ungültige Status- und SP-Eingaben und übernimmt die gewählte Sortierung. Der Aufklapppfeil bietet Sortierung nach Nummer, Name oder Team. Der Knopf erzeugt **keine** Spielrunde.
 
+## Teamname
+
+Jede Meldeliste führt Teamnamen in einem von drei Modi. Sie gelten in allen Turniersystemen gleich und entsprechen den Einstellungen in PTM Online.
+
+| Modus | Meldeliste | PTM Online |
+|---|---|---|
+| **Kein Teamname** | nur Spieler | „Teamname abfragen“ aus |
+| **Teamname zusätzlich** | Spalte **Teamname** vor den Spielern (`Meldeliste Teamname` = J) | „Teamname abfragen“ an, Angabe freiwillig |
+| **Nur Teamname** | Formation „Nur Teamname“: nur die Spalte **Teamname**, keine Spieler | Formation „Andere“, Teamname Pflicht |
+
+Der Start-Dialog belegt in allen Systemen „kein Teamname“ vor. Supermêlée meldet Einzelspieler und hat keine Teamnamen, die Liga führt immer Teams.
+
+### Teamnamen mit PTM Online
+
+- **Das Turnierdokument ist führend.** Beim Verbinden und bei jeder Änderung überträgt PTM Formation und Teamname-Einstellung nach PTM Online. Liegen online schon Anmeldungen vor, lässt sich die Formation nicht mehr ändern.
+- **Leeres Dokument verbinden:** PTM legt die Meldeliste mit dem Modus des Online-Turniers an.
+- **Teamnamen einzelner Meldungen** werden in beide Richtungen abgeglichen:
+
+  | Lokal seit letztem Abgleich | Online seit letztem Abgleich | Ergebnis |
+  |---|---|---|
+  | unverändert | geändert | Online-Name kommt in die Meldeliste |
+  | geändert | unverändert | lokaler Name geht nach PTM Online |
+  | geändert | anders geändert | Eintrag **Teamnamenskonflikt** in der Konfliktliste: „Online übernehmen“ oder „Lokal behalten“ |
+
+- Beim **Import** kommt der Teamname einer Online-Anmeldung in die Teamname-Spalte; ein lokal schon eingetragener Name bleibt stehen. Vor Ort erfasste Meldungen gehen mit ihrem Teamnamen online.
+- **Nur Teamname:** Der Teamname ist die Meldung selbst und wird wie Spielernamen abgeglichen. Die Kontaktperson einer Online-Anmeldung steht nicht in der Meldeliste und bleibt online unverändert. Vor Ort erfasste Teams werden online ohne Kontaktperson angelegt. Die Konfliktliste zeigt den Teamnamen. Die Übernahme aus der Spieler-Datenbank ist bei dieser Formation nicht möglich.
+
 ## Teilnahme-Status: leer, `1` und `2`
 
 | Eingabe | Bedeutung | Wirkung bei der nächsten Runde |

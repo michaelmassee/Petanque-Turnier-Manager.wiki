@@ -67,8 +67,8 @@ werden – siehe [Mêlée-Anmeldung](Melee-Anmeldung).
 
 | Option | Typ | Standard | Beschreibung |
 |---|---|---|---|
-| Meldeliste Formation | Auswahl | TETE | TETE / DOUBLETTE / TRIPLETTE |
-| Meldeliste Teamname | Auswahl | N | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Formation | Auswahl | TETE | TETE / DOUBLETTE / TRIPLETTE / NUR_TEAMNAME |
+| Meldeliste Teamname | Auswahl | N | Zusatzspalte Teamname, siehe [Meldeliste](Meldeliste#teamname) |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname im Spielplan |
 | Gruppengroesse | Integer | 0 | 0 = eine Gruppe; größer 0 teilt Teams in Gruppen dieser Größe |

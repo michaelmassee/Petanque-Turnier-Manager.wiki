@@ -107,8 +107,8 @@ Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
 
 | Option | Typ | Standard | Beschreibung |
 |---|---|---|---|
-| Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE |
-| Meldeliste Teamname | Auswahl | J | J=Ja, N=Nein |
+| Meldeliste Formation | Auswahl | TRIPLETTE | TETE / DOUBLETTE / TRIPLETTE / NUR_TEAMNAME |
+| Meldeliste Teamname | Auswahl | N | Zusatzspalte Teamname, siehe [Meldeliste](Meldeliste#teamname) |
 | Meldeliste Vereinsname | Auswahl | N | J=Ja, N=Nein |
 | Spielplan Team Anzeige | Auswahl | NR | NR=Nummer, NAME=Name |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |

@@ -109,8 +109,8 @@ Diese Optionen werden von den meisten implementierten Turniersystemen geerbt. Ei
 
 | Option | Typ | Beschreibung |
 |---|---|---|
-| Meldeliste Formation | Auswahl | Teamgröße: TETE, DOUBLETTE oder TRIPLETTE |
-| Meldeliste Teamname | J/N | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Formation | Auswahl | Teamgröße: TETE, DOUBLETTE, TRIPLETTE oder NUR_TEAMNAME (nur Teamnamen, keine Spieler) |
+| Meldeliste Teamname | J/N | Zusatzspalte Teamname, siehe [Meldeliste](Meldeliste#teamname) |
 | Meldeliste Vereinsname | J/N | Vereins-/Clubspalten in der Meldeliste anzeigen |
 | Check-in-Liste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |
 | Teilnehmerliste Sortierung | Auswahl | Sortierung nach Nummer, Name oder Teamname |

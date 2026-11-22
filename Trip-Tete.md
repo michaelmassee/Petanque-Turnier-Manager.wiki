@@ -120,7 +120,7 @@ Die Rangliste wird nach folgenden Kriterien sortiert:
 | Option | Typ | Standard | Beschreibung |
 |---|---|---|---|
 | Punktegrenze Partie | Integer | 13 | Zielpunktzahl je Triplette-, Doublette- und Tête-Partie |
-| Meldeliste Teamname | Auswahl | N | Teamnamen in der Meldeliste anzeigen |
+| Meldeliste Teamname | Auswahl | N | Zusatzspalte Teamname, siehe [Meldeliste](Meldeliste#teamname) |
 | Meldeliste Vereinsname | Auswahl | N | Vereinsnamen in der Meldeliste anzeigen |
 | Spielplan Hintergrund Gerade/Ungerade | Farbe | Standardfarben | Zeilenfarben im Spielplan |
 | Spielplan Header | Farbe | Standardfarbe | Kopfzeilenfarbe im Spielplan |

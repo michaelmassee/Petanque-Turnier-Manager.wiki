@@ -78,7 +78,7 @@ Beim Start eines neuen Turniers erscheint ein Konfigurationsdialog:
 - Triplette (3 Spieler)
 
 **Meldeliste**
-- Teamname anzeigen *(Standard: Ja)*
+- Teamname anzeigen *(Standard: Nein)*
 - Vereinsname anzeigen *(Standard: Nein)*
 
 **Spielbaum-Anzeige**
@@ -108,7 +108,7 @@ Alle Einstellungen werden im Tabellenblatt **„KO Konfiguration"** gespeichert 
 | `Kopfzeile Mitte` | Text | *(leer)* | Inhalt der mittleren Kopfzeile |
 | `Kopfzeile Rechts` | Text | *(leer)* | Inhalt der rechten Kopfzeile |
 | `Meldeliste Formation` | Auswahl | DOUBLETTE | TETE / DOUBLETTE / TRIPLETTE |
-| `Meldeliste Teamname` | J/N | J | Teamname in der Meldeliste anzeigen |
+| `Meldeliste Teamname` | J/N | N | Zusatzspalte Teamname, siehe [Meldeliste](Meldeliste#teamname) |
 | `Meldeliste Vereinsname` | J/N | N | Vereinsname in der Meldeliste anzeigen |
 | `Mêlée Anmeldung` | J/N | N | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
 | `Mêlée-Anmeldung Teams` | Auswahl | Einfach | Teambildung beim Übernehmen: Einfach, Doublette ohne Freilos oder Triplette ohne Freilos, siehe [Mêlée-Anmeldung](Melee-Anmeldung#modi-ohne-freilos-gemischte-teams-mit-gerader-teamzahl) |
