@@ -31,6 +31,8 @@ Die Bedienung von PTM-Online selbst (Turnier ausschreiben, Anmeldungen verwalten
 
 ## Verbinden – Schritt für Schritt
 
+![PTM – Verbinden mit PTM Online, Schritt für Schritt](images/ptm-online-verbinden.png)
+
 ### Überblick
 
 | Schritt | Wo | Was | Wie oft |
