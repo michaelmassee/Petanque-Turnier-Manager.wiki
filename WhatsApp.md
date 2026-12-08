@@ -250,11 +250,16 @@ WhatsApp-Chats konfiguriert sind. Details und alle Zustände: [Sidebar › Whats
 | „Portable Node.js konnte nicht installiert werden" / „Verbindung zu https://nodejs.org/... fehlgeschlagen" trotz erreichbarem nodejs.org im Browser | JVM-spezifisches Netzwerkproblem (TLS-Truststore, IPv6, HTTP/2-Interop) statt echtem Verbindungsausfall | Siehe [Manuelle Installation der Bridge](#manuelle-installation-der-bridge) — Node.js manuell bereitstellen (System-Node.js oder portables Archiv); PTM wiederholt einen fehlgeschlagenen Download seit Version 5.37.25 zusätzlich automatisch bis zu dreimal |
 | „WhatsApp-Bridge-Abhängigkeiten konnten nicht installiert werden (Exit-Code 127)" mit `/usr/bin/env: »node«: Datei oder Verzeichnis nicht gefunden` — obwohl Node.js und die Bridge-Dateien laut Log erfolgreich heruntergeladen wurden | **Bekannter, seit Version 5.37.25 behobener Bug:** `npm` ruft intern `node` über das Shebang `#!/usr/bin/env node` auf; `env` sucht dabei über `PATH`, nicht relativ zum npm-Skript. Das portable Node-Verzeichnis fehlte im `PATH` des `npm install`-Prozesses | Auf Version 5.37.25 oder neuer aktualisieren (siehe [Installation](Installation)) und **Login / QR-Code** erneut klicken — kein manueller Eingriff mehr nötig |
 | „WhatsApp hat die Verbindung abgelehnt (405)“ bzw. ältere Meldung „WhatsApp nicht verbunden: disconnected:405“ | WhatsApp lehnt die Version der Bridge ab. Bis PTM 5.40.50 meldete sich die Bridge mit einer fest eingebauten WhatsApp-Version, die WhatsApp inzwischen nicht mehr akzeptiert ([#45](https://github.com/michaelmassee/Petanque-Turnier-Manager/issues/45)) | Auf PTM 5.40.51 oder neuer aktualisieren und **Login / QR-Code** klicken — die Bridge wird automatisch aktualisiert, ab dann fragt sie die aktuelle WhatsApp-Version bei jedem Start selbst ab |
+| Empfänger sehen statt des Posts „Es wird auf diese Nachricht gewartet. Das kann einen Moment dauern.“ | Das Handy des Empfängers konnte die verschlüsselte Nachricht nicht sofort entschlüsseln und fordert sie bei der Bridge erneut an. Bis PTM 5.40.51 konnte die Bridge solche Nachfragen nur wenige Minuten und nur bis zur nächsten Neuverbindung beantworten | Auf PTM 5.40.52 oder neuer aktualisieren. Die Bridge merkt sich gesendete Nachrichten dann bis zu 7 Tage (auch über einen Neustart hinweg) und liefert sie bei Nachfrage nach. Gilt für neue Posts — bereits hängende Nachrichten lassen sich nicht nachliefern, dann den Post einfach wiederholen |
 | Setup-Dialog wurde abgebrochen | Der Einrichtungsdialog wurde mit „Nein" beantwortet | **Login / QR-Code** erneut klicken und den Dialog diesmal bestätigen |
 
 Alle Post-Vorgänge protokollieren Fehler zusätzlich im PTM-Logfile (siehe
 [Konfiguration → Log-Level](Konfiguration#globale-plugin-einstellungen)) — bei unklaren Fehlern
 hilft ein Blick dorthin.
+
+Ab Version 5.40.52 schreibt auch die WhatsApp-Bridge selbst Warnungen ins PTM-Logfile (sichtbar bei
+Log-Level „debug“). Dort steht z. B. „Nachricht … für einen Empfänger erneut bereitgestellt“, wenn ein
+Handy eine Nachricht nachgefordert hat und die Bridge sie liefern konnte.
 
 ## Siehe auch
 
