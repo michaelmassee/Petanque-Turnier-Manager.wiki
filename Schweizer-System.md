@@ -112,6 +112,8 @@ Soll eine bereits gespielte oder ältere Runde nicht zählen, hilft
 | Meldeliste Vereinsname | Auswahl | N | J=Ja, N=Nein |
 | Spielplan Team Anzeige | Auswahl | NR | NR=Nummer, NAME=Name |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Anzahl Bahnen | Zahl | 0 | Bahnen des Geländes, siehe [Bahnvergabe](Bahnvergabe) |
+| Gesperrte Bahnen | Text | (leer) | Bahnen, die nie belegt werden, z. B. `4, 11, 20-22`, siehe [Bahnvergabe](Bahnvergabe) |
 | Schweizer Ranking Modus | Auswahl | — | Mit Buchholz / Ohne Buchholz |
 | Freispiel Punkte + | Integer | 13 | Pluspunkte für ein Freilos |
 | Freispiel Punkte - | Integer | 7 | Minuspunkte für ein Freilos |
@@ -150,7 +152,7 @@ bis zu den Schweizer Runden siehe das [Schritt-für-Schritt-Beispiel mit Doublet
 
 Optional kann eine zu große Runde automatisch in mehrere zeitlich versetzte Durchgänge aufgeteilt
 werden, wenn mehr Paarungen als Bahnen vorhanden sind – inklusive berechneter Start-/Endzeiten und
-Bahn-Neu-Nummerierung pro Durchgang. Details siehe [Zeitplan-Feature](Zeitplan-Feature).
+Bahnbelegung pro Durchgang. Details siehe [Zeitplan-Feature](Zeitplan-Feature).
 
 **Hinweis zum Algorithmus:** Die Vermeidung von Wiederholungspaarungen erfolgt per Greedy-Paarung
 innerhalb der Score-Gruppen plus zwei Tausch-Heuristiken bei Konflikten – kein vollständiges

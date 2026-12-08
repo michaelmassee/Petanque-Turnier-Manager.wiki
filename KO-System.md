@@ -91,6 +91,8 @@ Beim Start eines neuen Turniers erscheint ein Konfigurationsdialog:
 - Durchnummerieren 1–n
 - Zufällig vergeben
 
+Bei „Durchnummerieren“ und „Zufällig“ berücksichtigt PTM die Anzahl der Bahnen und gesperrte Bahnen, siehe [Bahnvergabe](Bahnvergabe).
+
 **Weitere Optionen**
 - Spiel um Platz 3/4 anzeigen *(Standard: Nein)*
 - Gruppen-Größe (Standard: 16; Auswahl: 4, 8, 16, 32, 64, 128, 256)
@@ -119,6 +121,8 @@ Alle Einstellungen werden im Tabellenblatt **„KO Konfiguration"** gespeichert 
 |---|---|---|---|
 | `Spielbaum Team Anzeige` | Auswahl | NR | `NR` = Teamnummer, `NAME` = Teamname |
 | `Spielbaum Spielbahn` | Auswahl | X | `X` = keine, `L` = leer, `N` = 1–n, `R` = zufällig |
+| `Anzahl Bahnen` | Zahl | 0 | Bahnen des Geländes, siehe [Bahnvergabe](Bahnvergabe) |
+| `Gesperrte Bahnen` | Text | (leer) | Bahnen, die nie belegt werden, z. B. `4, 11, 20-22`, siehe [Bahnvergabe](Bahnvergabe) |
 | `Spielbaum Spiel um Platz 3` | J/N | N | Kleines Finale (Platz 3/4) anzeigen |
 | `Turnierbaum Gruppen Größe` | Auswahl | 16 | Maximale Teamanzahl pro Gruppe (4, 8, 16, 32, 64, 128, 256) |
 | `Turnierbaum Min. letzte Gruppe` | Auswahl | 4 | Mindestanzahl für ein eigenständiges Restfeld (2, 3, 4, 5, 6, 8, 10, 12) |

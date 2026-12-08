@@ -44,7 +44,7 @@ vorbelegt).
 
 Zusätzlich zum spielinternen Zeitlimit (siehe unten) kann optional das Zeitplan-Feature aktiviert
 werden: Es teilt eine zu große Runde automatisch in mehrere zeitlich versetzte Durchgänge auf,
-berechnet deren Start-/Endzeiten und nummeriert die Bahnen pro Durchgang neu. Details siehe
+berechnet deren Start-/Endzeiten und belegt die Bahnen pro Durchgang neu. Details siehe
 [Zeitplan-Feature](Zeitplan-Feature).
 
 ## Zeitlimit
@@ -153,6 +153,8 @@ Die Bedeutung von **SP**, **Aktiv**, Check-in und Neu-Auslosen steht unter [Meld
 | Mêlée Anmeldung | Ja/Nein | Nein | Vorstufe zur Meldeliste für lose Einzelspieler aktivieren, siehe [Mêlée-Anmeldung](Melee-Anmeldung) |
 | Mêlée-Anmeldung Teams | Auswahl | Einfach | Teambildung beim Übernehmen: Einfach, Doublette ohne Freilos oder Triplette ohne Freilos (gemischte Teams, benötigt Triplette-Meldeliste), siehe [Mêlée-Anmeldung](Melee-Anmeldung#modi-ohne-freilos-gemischte-teams-mit-gerader-teamzahl) |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Anzahl Bahnen | Zahl | 0 | Bahnen des Geländes, siehe [Bahnvergabe](Bahnvergabe) |
+| Gesperrte Bahnen | Text | (leer) | Bahnen, die nie belegt werden, z. B. `4, 11, 20-22`, siehe [Bahnvergabe](Bahnvergabe) |
 | Freispiel Punkte + | Integer | 13 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Freispiel Punkte - | Integer | 0 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielrunden-Ausdrucke |

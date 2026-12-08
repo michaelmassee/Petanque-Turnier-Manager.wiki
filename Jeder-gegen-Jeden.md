@@ -78,6 +78,8 @@ werden – siehe [Mêlée-Anmeldung](Melee-Anmeldung).
 | Freispiel Punkte - | Integer | 7 | Vorbelegung der Ergebnis-Spalte bei einem Freilos (nur Anzeige/Startwert im Spielplan) |
 | Kopfzeile Links/Mitte/Rechts | Text | (leer) | Kopfzeilen für Spielplan-Ausdrucke |
 | Spielplan Hintergrund/Header | Farbe | Standardfarben | Farben des Spielplans |
+| Anzahl Bahnen | Zahl | 0 | Bahnen des Geländes für den K.-o.-Baum der Finalrunde, siehe [Bahnvergabe](Bahnvergabe) |
+| Gesperrte Bahnen | Text | (leer) | Bahnen, die im K.-o.-Baum der Finalrunde nie belegt werden, siehe [Bahnvergabe](Bahnvergabe) |
 
 ## Hinweise
 

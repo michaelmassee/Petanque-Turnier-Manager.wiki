@@ -83,6 +83,8 @@ genommen werden.
 | Mêlée-Anmeldung Teams | Auswahl | Einfach | Teambildung beim Übernehmen: Einfach, Doublette ohne Freilos oder Triplette ohne Freilos (gemischte Teams, benötigt Triplette-Meldeliste), siehe [Mêlée-Anmeldung](Melee-Anmeldung#modi-ohne-freilos-gemischte-teams-mit-gerader-teamzahl) |
 | Spielplan Team Anzeige | Auswahl | NR | Teamnummer oder Teamname in der Vorrunde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Anzahl Bahnen | Zahl | 0 | Bahnen des Geländes, siehe [Bahnvergabe](Bahnvergabe) |
+| Gesperrte Bahnen | Text | (leer) | Bahnen, die nie belegt werden, z. B. `4, 11, 20-22`, siehe [Bahnvergabe](Bahnvergabe) |
 | Schweizer Ranking Modus | Auswahl | Mit Buchholz | Mit Buchholz / Ohne Buchholz |
 | Schweizer Freilos Buchholz | Auswahl | Null | Buchholz-Wertung eines Freiloses in den Vorrunden: Null / Neutral, siehe [Schweizer System](Schweizer-System#freilos-und-buchholz) |
 | Turnierbaum Gruppen Größe | Auswahl | 16 | Maximale Teamanzahl pro Finalfeld |

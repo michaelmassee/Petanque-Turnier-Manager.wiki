@@ -77,6 +77,8 @@ Die Konfiguration erfolgt über **PétTurnMngr → Konfiguration → Turnier**.
 | Nicht gespielte Runde, - Punkte | Integer | 13 | Verlust-Punkte für nicht gespielte Runde |
 | Nicht gespielte Runde, + Punkte | Integer | 0 | Gewinn-Punkte für nicht gespielte Runde |
 | Spielrunde Spielbahn | Auswahl | X | X=keine, L=leer, N=nummeriert, R=zufällig |
+| Anzahl Bahnen | Zahl | 0 | Bahnen des Geländes, siehe [Bahnvergabe](Bahnvergabe) |
+| Gesperrte Bahnen | Text | (leer) | Bahnen, die nie belegt werden, z. B. `4, 11, 20-22`, siehe [Bahnvergabe](Bahnvergabe) |
 | Setzpositionen beachten | Boolean | true | Setzpositionen aus Meldeliste berücksichtigen |
 | Spielrunde Plan | Boolean | false | Rundenplan mit jeder Runde erstellen |
 | Anzahl gespielte Spieltage | Integer | 99 | Anz. vergangener Spieltage für Paarungsberechnung |
