@@ -231,6 +231,12 @@ Postet nur den aktuell markierten Zellbereich des aktiven Blatts. Voraussetzunge
   Spielrunde und Rangliste wird das zugehörige Blatt automatisch gesucht; existiert es noch
   nicht, erscheint ein Hinweis, es zunächst über das PétTurnMngr-Menü anzulegen.
 
+## Status in der Sidebar
+
+Ab Version 5.40.52 zeigt das Panel **PTM Info** der [Sidebar](Sidebar) den Zustand der
+WhatsApp-Verbindung (verbunden, Anmeldung nötig, abgelehnt, nicht gestartet …), sobald
+WhatsApp-Chats konfiguriert sind. Details und alle Zustände: [Sidebar › WhatsApp-Zeile](Sidebar#panel-1--ptm-info).
+
 ## Fehlerbehandlung
 
 | Meldung | Ursache | Lösung |
