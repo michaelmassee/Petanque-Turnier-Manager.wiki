@@ -123,21 +123,31 @@ vorhandener Node-Pfad direkt vorgeben:
 
 ### Falls zusätzlich die Bridge-Abhängigkeiten fehlschlagen
 
-Node.js allein reicht nicht — anschließend installiert PTM per `npm install` noch die
+Node.js allein reicht nicht — anschließend installiert PTM per `npm ci` noch die
 JavaScript-Abhängigkeiten der Bridge (Zugriff auf `registry.npmjs.org`, unabhängig vom
-Node-Download). Schlägt auch das fehl:
+Node-Download). PTM installiert dabei zuerst in den Nebenordner `bridge-neu` und übernimmt ihn erst
+nach Erfolg als `bridge`. Schlägt auch das fehl:
 
-1. Sicherstellen, dass der Bridge-Ordner existiert (wird beim ersten Setup-Versuch automatisch
-   angelegt, sobald Node gefunden wurde): `~/.petanqueturniermanager/whatsapp/bridge/`
-   (Windows: `%APPDATA%\PetanqueTurnierManager\whatsapp\bridge\`).
+1. Sicherstellen, dass der Nebenordner existiert (wird beim fehlgeschlagenen Versuch automatisch
+   angelegt und bleibt dann liegen): `~/.petanqueturniermanager/whatsapp/bridge-neu/`
+   (Windows: `%APPDATA%\PetanqueTurnierManager\whatsapp\bridge-neu\`).
 2. Manuell im Terminal in diesen Ordner wechseln und ausführen:
    ```
-   npm install --omit=dev
+   npm ci --omit=dev
    ```
    (mit dem `npm`, das neben dem in Weg A/B/C verwendeten `node` liegt, bzw. dem System-`npm`,
    falls im `PATH`).
-3. **Login / QR-Code** erneut klicken — PTM erkennt die vorhandenen `node_modules` und überspringt
-   die eigene Installation.
+3. **Login / QR-Code** erneut klicken — PTM erkennt die fertig installierten `node_modules`,
+   übernimmt den Ordner und überspringt die eigene Installation.
+
+### Aktualisierung der Bridge
+
+Bringt eine neue PTM-Version geänderte Bridge-Abhängigkeiten mit (z. B. eine neue Version der
+WhatsApp-Bibliothek), installiert PTM die Bridge beim nächsten Login oder Post automatisch neu
+(Statuszeile bzw. Meldungsfenster: „WhatsApp-Bridge wird aktualisiert…“). Eine noch laufende ältere
+Bridge wird dafür beendet, die WhatsApp-Anmeldung bleibt erhalten. Klappt die Neuinstallation nicht
+(z. B. ohne Internet), arbeitet PTM mit der bisherigen Bridge weiter und versucht es beim nächsten
+Mal erneut.
 
 ## Konfiguration
 
@@ -233,6 +243,7 @@ Postet nur den aktuell markierten Zellbereich des aktiven Blatts. Voraussetzunge
 | WhatsApp-Bridge-Prozess startet nicht / bricht ab | Häufig ein blockierter Port, eine unterbrochene Erstinstallation oder fehlende Internetverbindung | LibreOffice neu starten und erneut versuchen; bei dauerhaftem Fehler das Verzeichnis `~/.petanqueturniermanager/whatsapp/` löschen, damit die Einrichtung beim nächsten Login-Versuch neu durchläuft |
 | „Portable Node.js konnte nicht installiert werden" / „Verbindung zu https://nodejs.org/... fehlgeschlagen" trotz erreichbarem nodejs.org im Browser | JVM-spezifisches Netzwerkproblem (TLS-Truststore, IPv6, HTTP/2-Interop) statt echtem Verbindungsausfall | Siehe [Manuelle Installation der Bridge](#manuelle-installation-der-bridge) — Node.js manuell bereitstellen (System-Node.js oder portables Archiv); PTM wiederholt einen fehlgeschlagenen Download seit Version 5.37.25 zusätzlich automatisch bis zu dreimal |
 | „WhatsApp-Bridge-Abhängigkeiten konnten nicht installiert werden (Exit-Code 127)" mit `/usr/bin/env: »node«: Datei oder Verzeichnis nicht gefunden` — obwohl Node.js und die Bridge-Dateien laut Log erfolgreich heruntergeladen wurden | **Bekannter, seit Version 5.37.25 behobener Bug:** `npm` ruft intern `node` über das Shebang `#!/usr/bin/env node` auf; `env` sucht dabei über `PATH`, nicht relativ zum npm-Skript. Das portable Node-Verzeichnis fehlte im `PATH` des `npm install`-Prozesses | Auf Version 5.37.25 oder neuer aktualisieren (siehe [Installation](Installation)) und **Login / QR-Code** erneut klicken — kein manueller Eingriff mehr nötig |
+| „WhatsApp hat die Verbindung abgelehnt (405)“ bzw. ältere Meldung „WhatsApp nicht verbunden: disconnected:405“ | WhatsApp lehnt die Version der Bridge ab. Bis PTM 5.40.50 meldete sich die Bridge mit einer fest eingebauten WhatsApp-Version, die WhatsApp inzwischen nicht mehr akzeptiert ([#45](https://github.com/michaelmassee/Petanque-Turnier-Manager/issues/45)) | Auf PTM 5.40.51 oder neuer aktualisieren und **Login / QR-Code** klicken — die Bridge wird automatisch aktualisiert, ab dann fragt sie die aktuelle WhatsApp-Version bei jedem Start selbst ab |
 | Setup-Dialog wurde abgebrochen | Der Einrichtungsdialog wurde mit „Nein" beantwortet | **Login / QR-Code** erneut klicken und den Dialog diesmal bestätigen |
 
 Alle Post-Vorgänge protokollieren Fehler zusätzlich im PTM-Logfile (siehe
