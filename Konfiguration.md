@@ -186,8 +186,7 @@ Weitere Menüpunkte direkt unter **PétTurnMngr**:
 |---|---|
 | Export → Export in Verzeichnis | Aktives Turniersystem als HTML/PDF in ein Verzeichnis exportieren |
 | Export → FTP/SFTP hochladen | Export zusätzlich per FTP/SFTP hochladen – Zielserver siehe [FTP-Server](FTP-Server) |
-| KI → Neues Turnier mit KI erstellen | Turnier per KI-Assistent anlegen – siehe [KI-Assistent](KI-Assistent) |
-| KI → Für Gemini Notebook exportieren | Turnierdaten für NotebookLM/Gemini exportieren – siehe [KI-Assistent](KI-Assistent#notebooklm-export) |
+| KI-Hilfe | Fragen zu PTM und zum geöffneten Turnier an eine KI stellen – siehe [KI-Assistent](KI-Assistent) |
 | Siegergeld berechnen | Siegergeld-Verteilung berechnen – ausführlich siehe [Siegergeld](Siegergeld) |
 
 ## Optionsseiten (Extras → Optionen → PétTurnMngr)

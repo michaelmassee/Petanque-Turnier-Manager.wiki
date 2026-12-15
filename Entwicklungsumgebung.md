@@ -107,7 +107,7 @@ src/main/java/de/petanqueturniermanager/
   konfigdialog/    – Konfigurationsdialoge
   addin/           – Generiertes Java-Interface (XGlobal) aus IDL
   addins/          – Calc-Add-in Implementierungen (GlobalImpl, PTM.ALG.*/PTM.PLANUNG.*/...)
-  ki/              – KI-Assistent (Turniererstellung, NotebookLM-Export)
+  ki/              – KI-Hilfe (Fragen zu PTM)
   planungsrechner/ – Eigenständiger Planungsrechner (PTM.PLANUNG.*-Live-Formeln)
   webserver/       – Webserver, Composite Views, Webserver-Regie
   sidebar/         – Sidebar-Panels (Info, Sheet-Liste, Webserver-Regie)

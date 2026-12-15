@@ -1,8 +1,7 @@
 # KI-Assistent
 
-PTM bietet zwei KI-gestützte Funktionen im Menü **PétTurnMngr → KI**: die **KI-Hilfe**, die Fragen
-zu PTM und zum geöffneten Turnier beantwortet, sowie den Export der Turnierdaten für
-NotebookLM/Gemini. Die KI-Hilfe setzt eine einmalig konfigurierte API-Anbindung voraus.
+Die **KI-Hilfe** im Menü **PétTurnMngr → KI-Hilfe** beantwortet Fragen zu PTM und zum geöffneten
+Turnier. Sie setzt eine einmalig konfigurierte API-Anbindung voraus.
 
 ## API-Anbindung konfigurieren
 
@@ -29,7 +28,7 @@ Handbuch werden an die API des gewählten Anbieters gesendet.
 
 ## KI-Hilfe: Fragen zu PTM
 
-**PétTurnMngr → KI → KI-Hilfe: Frage zu PTM** öffnet einen Dialog, in dem du Fragen zur Bedienung
+**PétTurnMngr → KI-Hilfe** öffnet einen Dialog, in dem du Fragen zur Bedienung
 von PTM oder zum geöffneten Turnier stellst, z. B. „Wie lege ich eine Supermêlée an?" oder
 „Warum kann ich keine neue Spielrunde auslosen?".
 
@@ -56,22 +55,3 @@ die KI ohne PTM-Dokumentation und der Dialog weist darauf hin.
 Pro Frage werden nur die passenden Seiten mitgeschickt (Stichwortsuche über Titel und Text, dazu
 immer die Startseite und der Systemvergleich). Das Wiki beschreibt den neuesten Stand – nutzt du eine
 ältere PTM-Version, weist die KI bei Bedarf auf ein mögliches Update hin.
-
-## NotebookLM-Export
-
-**PétTurnMngr → KI → Für Gemini Notebook exportieren** bündelt die aktuellen Turnierdaten und
-Projektdokumentation in einem Ordner, der sich direkt als Quellen-Sammlung in
-[NotebookLM](https://notebooklm.google.com) hochladen lässt – z. B. um im Anschluss Fragen zum
-Turnierverlauf zu stellen oder eine Zusammenfassung generieren zu lassen.
-
-Der Export erzeugt einen zeitgestempelten Ordner mit:
-
-- den **Turnierdaten** des aktiven Systems als einzelnes Markdown-Dokument (dieselbe Export-Logik
-  wie beim normalen Export in Verzeichnis, siehe [Konfiguration → Export-Optionen](Konfiguration#export-optionen))
-- der mitgelieferten **Projektdokumentation** (Turniersystem-Regeln etc.) als eigener Unterordner
-- einer **Quellen.md** mit Links zum PTM-Projekt, zum GitHub-Wiki sowie zu allgemeinen
-  Wikipedia-Artikeln zu den jeweiligen Turnierformaten (z. B. Round-Robin, Single-Elimination,
-  Swiss-System) als zusätzlicher Kontext
-
-Nach dem Export wird NotebookLM automatisch im Browser geöffnet, sodass der erzeugte Ordner nur
-noch als Quelle hochgeladen werden muss.
