@@ -1,8 +1,8 @@
 # KI-Assistent
 
-PTM bietet zwei KI-gestützte Funktionen im Menü **PétTurnMngr → KI**: die Turniererstellung per
-Freitext-Beschreibung sowie den Export der Turnierdaten für NotebookLM/Gemini. Beide setzen eine
-einmalig konfigurierte API-Anbindung voraus.
+PTM bietet zwei KI-gestützte Funktionen im Menü **PétTurnMngr → KI**: die **KI-Hilfe**, die Fragen
+zu PTM und zum geöffneten Turnier beantwortet, sowie den Export der Turnierdaten für
+NotebookLM/Gemini. Die KI-Hilfe setzt eine einmalig konfigurierte API-Anbindung voraus.
 
 ## API-Anbindung konfigurieren
 
@@ -15,32 +15,47 @@ eingerichtet:
 | API-Key erstellen | Öffnet die Seite des gewählten Anbieters im Browser, auf der ein API-Key erzeugt werden kann |
 | Standardwerte | Setzt Modell, API-URL und Timeout auf die Standardwerte des gewählten Anbieters zurück |
 | Prüfen | Testet die aktuelle Konfiguration und ruft die verfügbaren Modelle vom Anbieter ab |
-| API-Key | Zugangsschlüssel; wird lokal in den LibreOffice-Optionen gespeichert, nicht im Turnierdokument |
-| Modell | Zu verwendendes Modell des Anbieters |
+| API-Key | Zugangsschlüssel; wird lokal in den LibreOffice-Optionen gespeichert, nicht im Turnierdokument. Leerzeichen und Zeilenumbrüche, die beim Einfügen mitrutschen, entfernt PTM automatisch |
+| Modell | Zu verwendendes Modell des Anbieters (Standard: `gemini-flash-latest`, `claude-haiku-5-5` bzw. `gpt-5.5`) |
 | API-URL | Basis-URL der API (bei Standard-Anbietern i. d. R. nicht anzupassen) |
-| Timeout | Timeout für API-Anfragen in Sekunden |
-| Vollständigen Turnierkontext senden | Sendet den kompletten Turnierkontext (nicht nur den Wunschtext) an die API mit – erhöht die Qualität der Antworten, aber auch den übertragenen Datenumfang |
+| Timeout | Wartezeit für API-Anfragen in Sekunden (Standard: 30) |
+| Turnierdaten mitsenden (ohne Namen und Ergebnisse) | Die KI erfährt Turniersystem, aktuelle Runde und Spieltag, die Blattnamen und die Einstellungen des Dokuments. So kann sie Fragen zum geöffneten Turnier beantworten. Spielernamen und Ergebnisse werden **nie** gesendet, Zugangsdaten (Passwörter, Token) ebenfalls nicht |
 
 Der Einrichtungs-Hinweis auf der Optionsseite fasst den Ablauf zusammen: **1.** Anbieter wählen,
 **2.** API-Key erstellen, **3.** Key einfügen, **4.** Konfiguration mit „Prüfen" testen.
 
-**Datenschutz-Hinweis:** Turnierwunsch, Kontext und ggf. Online-Wissen werden an die konfigurierte
-API des gewählten Anbieters gesendet.
+**Datenschutz-Hinweis:** Die Frage, die Turnierdaten (falls aktiviert) und Auszüge aus diesem
+Handbuch werden an die API des gewählten Anbieters gesendet.
 
-## Neues Turnier mit KI erstellen
+## KI-Hilfe: Fragen zu PTM
 
-**PétTurnMngr → KI → Neues Turnier mit KI erstellen** öffnet einen Dialog, in dem das gewünschte
-Turnier in Freitext beschrieben (oder eine Frage zum Turnier gestellt) werden kann, z. B.
-„Erstelle ein Schweizer System für 16 Teams mit 5 Runden".
+**PétTurnMngr → KI → KI-Hilfe: Frage zu PTM** öffnet einen Dialog, in dem du Fragen zur Bedienung
+von PTM oder zum geöffneten Turnier stellst, z. B. „Wie lege ich eine Supermêlée an?" oder
+„Warum kann ich keine neue Spielrunde auslosen?".
 
-Ablauf:
+- Frage eingeben und **Fragen** klicken. Während die KI arbeitet, steht „Denke nach …" im Dialog;
+  mit **Abbrechen** lässt sich die Anfrage beenden.
+- Die Antwort erscheint im Verlauf. **Folgefragen** sind möglich, solange der Dialog offen ist – die
+  KI kennt die bisherigen Fragen und Antworten (die letzten zehn Wortwechsel).
+- Die KI antwortet in der Sprache der LibreOffice-Oberfläche, bei einer Frage in einer anderen
+  Sprache in dieser Sprache. Am Ende nennt sie die passende Seite dieses Handbuchs.
+- Die KI **verändert nichts am Dokument**. Sie beschreibt die Schritte, die du selbst ausführst.
+- Steht etwas nicht im Handbuch, sagt die KI das, statt zu raten.
 
-1. Wunsch/Frage eingeben und **Planen** klicken.
-2. Die KI antwortet entweder mit einer reinen Text-Antwort, oder sie schlägt einen
-   **Aktionsplan** vor (z. B. „Neues PTM-Turnier: Schweizer System" bzw. ein Zusatz-Sheet), inkl.
-   einer Vorschau der geplanten Änderungen und ergänzenden Hinweisen.
-3. Der Aktionsplan muss explizit bestätigt werden, bevor er ausgeführt wird – es wird nichts ohne
-   Rückfrage im Dokument verändert.
+Ist noch kein API-Key eingetragen, bietet PTM beim Aufruf an, direkt die Optionsseite zu öffnen.
+Fehler (ungültiger Key, Zeitüberschreitung, keine Verbindung …) erscheinen als verständliche
+Meldung im Dialog, die Frage steht dann wieder im Eingabefeld. Details stehen im PTM-Log.
+
+### Woher die KI ihr Wissen hat
+
+Grundlage ist dieses Wiki. PTM lädt die Seiten aus der Seitenleiste (ohne die Entwicklerseiten) und
+hält sie 24 Stunden lang lokal unter `~/.petanqueturniermanager/ki-wissen/` vor. Ist das Internet
+nicht erreichbar, wird der zuletzt geladene Stand verwendet. Gibt es noch gar keinen Stand, antwortet
+die KI ohne PTM-Dokumentation und der Dialog weist darauf hin.
+
+Pro Frage werden nur die passenden Seiten mitgeschickt (Stichwortsuche über Titel und Text, dazu
+immer die Startseite und der Systemvergleich). Das Wiki beschreibt den neuesten Stand – nutzt du eine
+ältere PTM-Version, weist die KI bei Bedarf auf ein mögliches Update hin.
 
 ## NotebookLM-Export
 
