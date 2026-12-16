@@ -14,7 +14,8 @@ neben dem Menü **PétTurnMngr**. Ein zusätzliches Plugin ist nicht nötig.
 
 ## Ablauf am Trainingstag
 
-1. Einmalig: **Stammspieler anlegen** und alle Vereinsspieler mit ihrer Mannschaft eintragen.
+1. Einmalig: **Stammspieler anlegen**, die Mannschaften im Blatt „Mannschaften“ und alle Vereinsspieler im
+   Blatt „Stammspieler“ eintragen.
 2. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
 3. Jeder Spielführer trägt in seiner Datei ein, wer da ist, und gibt sie zurück.
 4. **Spielführer-Dateien einlesen**.
@@ -23,13 +24,36 @@ neben dem Menü **PétTurnMngr**. Ein zusätzliches Plugin ist nicht nötig.
 Schritt 2 bis 4 sind freiwillig: Der Admin kann die Anwesenden auch direkt im Blatt „Stammspieler“
 abhaken.
 
+## Das Blatt „Mannschaften“
+
+Hier stehen alle Mannschaften des Vereins, eine pro Zeile:
+
+| Nr | Mannschaft |
+|---|---|
+| | Gast |
+| 1 | 1. Mannschaft |
+| 2 | 2. Mannschaft |
+
+- Die erste Zeile ist immer **„Gast“** (grau, ohne Nummer). Der PTM stellt sie wieder her, falls sie gelöscht
+  oder überschrieben wurde; eine dort eingetragene Mannschaft rückt ans Ende der Liste.
+- Eine neue Mannschaft trägt man einfach in die nächste freie Zeile der Spalte „Mannschaft“ ein. Sie ist sofort
+  im Blatt „Stammspieler“ wählbar. Die **Nummer** vergibt der PTM beim nächsten Befehl aus dem Menü
+  PTM-Training, wie in der Meldeliste.
+- In der Nr-Zelle steckt unsichtbar eine feste Kennung der Mannschaft. Daran erkennt der PTM die Mannschaft
+  auch nach einer Umbenennung wieder und ordnet Spielführer-Dateien richtig zu. Die Zeilen dürfen sortiert
+  werden, die Kennung wandert mit.
+- **Umbenennen** ist erlaubt: Beim nächsten Befehl aus dem Menü PTM-Training wird der neue Name automatisch in
+  alle Spielerzeilen dieser Mannschaft übernommen.
+- Jeder Mannschaftsname darf nur einmal vorkommen.
+
 ## Das Blatt „Stammspieler“
 
 Das Blatt enthält alle Spieler des Vereins. Es wird einmal angelegt, bleibt die ganze Saison bestehen
 und wird an jedem Trainingstag nur aktualisiert.
 
-**PTM-Training → Stammspieler anlegen** legt das Blatt in einem leeren Dokument an und kennzeichnet das
-Dokument als Trainingsdokument. Gibt es das Blatt schon, wird es nur angezeigt; es wird nie überschrieben.
+**PTM-Training → Stammspieler anlegen** legt in einem leeren Dokument die Blätter „Mannschaften“ und
+„Stammspieler“ an und kennzeichnet das Dokument als Trainingsdokument. Gibt es die Blätter schon, werden sie
+nicht überschrieben; fehlende Teile werden ergänzt.
 In einem Dokument mit einem Turnier (Supermêlée, Schweizer System, …) funktioniert der Befehl nicht.
 Für das Training ist also ein eigenes Dokument nötig.
 
@@ -43,12 +67,13 @@ Für das Training ist also ein eigenes Dokument nötig.
 
 | Spalte | Bedeutung |
 |---|---|
-| Mannschaft | Freier Text, z. B. „1. Mannschaft“. Groß- und Kleinschreibung und Leerzeichen am Rand spielen keine Rolle. Steht hier **„Gast“ oder nichts**, gilt die Person als Gastbouler. |
+| Mannschaft | **Auswahlliste** aus dem Blatt „Mannschaften“. Andere Werte lehnt Calc ab. Steht hier **„Gast“ oder nichts**, gilt die Person als Gastbouler. |
 | Name | Jeder Name darf nur **einmal** vorkommen. Ein doppelter Name bricht Auslosen und Einlesen mit einer Meldung ab, weil die Spieler sonst nicht zu unterscheiden wären. |
-| Anwesend | Irgendein Eintrag, üblich ist „x“, heißt: spielt heute mit. Leer heißt: nicht da. |
+| Anwesend | **Auswahl „x“**: spielt heute mit. Leer heißt: nicht da. Andere Werte lehnt Calc ab. |
 | Formation | Optional. Spieler **derselben Mannschaft** mit gleichem Eintrag (z. B. „1“) spielen zusammen, siehe [Feste Formationen](#feste-formationen). Leer heißt: wird automatisch eingeteilt. |
 
-Neue Spieler und Gäste trägt man jederzeit einfach unten an.
+Neue Spieler und Gäste trägt man jederzeit einfach unten an. Eine neue Mannschaft gehört zuerst ins Blatt
+„Mannschaften“.
 
 ## Feste Formationen
 
@@ -71,8 +96,9 @@ Damit nicht alle Spielführer am selben Laptop stehen müssen, bekommt jeder ein
 ### Erstellen
 
 **PTM-Training → Spielführer-Dateien erstellen** fragt nach einem Ordner, zum Beispiel einem USB-Stick.
-Dort entsteht pro Mannschaft eine Datei „Training – &lt;Mannschaft&gt;.ods“ mit allen Spielern der
-Mannschaft. Für Gäste gibt es keine Datei, die pflegt der Admin selbst.
+Dort entsteht für jede Mannschaft des Blatts „Mannschaften“ eine Datei „Training – &lt;Mannschaft&gt;.ods“ mit
+allen Spielern der Mannschaft – auch für eine Mannschaft ohne Spieler, deren Spielführer sie dann selbst
+einträgt. Für Gäste gibt es keine Datei, die pflegt der Admin selbst.
 
 Die Datei ist ein ganz normales Tabellendokument ohne Makros. Der Spielführer braucht dafür nur
 LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht so aus:
@@ -86,7 +112,8 @@ LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht 
 | Hans Müller | | |
 | Petra Klein | | |
 
-„Anwesend“ und „Formation“ sind beim Erstellen leer. Liegen im Ordner schon Dateien mit gleichem Namen,
+„Anwesend“ und „Formation“ sind beim Erstellen leer; „Anwesend“ ist auch hier eine Auswahl mit „x“. Die Datei
+trägt unsichtbar die Kennung der Mannschaft. Liegen im Ordner schon Dateien mit gleichem Namen,
 kommt eine Rückfrage. Bei „Nein“ wird keine einzige Datei geschrieben.
 
 Die Datei kann der Spielführer behalten und an jedem Trainingstag wiederverwenden. Neu erstellen muss man
@@ -95,13 +122,14 @@ sie nur, wenn sich die Stammspieler geändert haben.
 ### Ausfüllen
 
 Der Spielführer trägt bei jedem anwesenden Spieler ein „x“ ein, vergibt bei Bedarf Formationsnummern,
-fügt neue Spieler unten an und speichert. Die Zeile „Mannschaft:“ darf er nicht ändern, den Dateinamen
-schon.
+fügt neue Spieler unten an und speichert. Dateiname und die Zeile „Mannschaft:“ spielen fürs Einlesen keine
+Rolle.
 
 ### Einlesen
 
 **PTM-Training → Spielführer-Dateien einlesen** öffnet eine Dateiauswahl; mehrere Dateien auf einmal
-sind möglich (ODS und XLSX). Für jede Datei gilt:
+sind möglich (ODS und XLSX). Die Mannschaft wird an der Kennung in der Datei erkannt – auch wenn sie
+inzwischen umbenannt wurde. Fehlt die Kennung, zählt der Mannschaftsname. Für jede Datei gilt:
 
 - Die Datei bestimmt **Anwesend und Formation ihrer Mannschaft**. Die bisherigen Einträge dieser
   Mannschaft werden ersetzt.
@@ -117,7 +145,7 @@ viele neu dazugekommen sind. Übersprungen und in der Meldung genannt werden Dat
 
 - die sich nicht öffnen lassen,
 - in denen keine Mannschaft zu erkennen ist,
-- deren Mannschaft es im Blatt „Stammspieler“ nicht gibt,
+- deren Mannschaft es im Blatt „Mannschaften“ nicht gibt,
 - in denen ein Name doppelt vorkommt.
 
 ## Auslosen
