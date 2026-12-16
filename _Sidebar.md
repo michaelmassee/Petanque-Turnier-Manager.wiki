@@ -23,6 +23,9 @@
 [Arena-Pétanque](Arena-Petanque)
 [Systemvergleich](Systemvergleich)
 
+**Vereinstraining**
+[PTM-Training](Training)
+
 **Referenz**
 [Turnieransicht](Turnieransicht)
 [Sidebar](Sidebar)

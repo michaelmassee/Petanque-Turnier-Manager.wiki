@@ -49,6 +49,9 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 - [Arena-Pétanque](Arena-Petanque)
 - [Systemvergleich](Systemvergleich)
 
+**Vereinstraining**
+- [PTM-Training](Training) – Spiele für den Trainingsabend zusammenstellen, ohne Ergebnisse und Rangliste
+
 **Referenz**
 - [Turnieransicht](Turnieransicht)
 - [Sidebar](Sidebar)
