@@ -37,14 +37,20 @@ Hier stehen alle Mannschaften des Vereins, eine pro Zeile:
 - Die erste Zeile ist immer **„Gast“** (grau, ohne Nummer). Der PTM stellt sie wieder her, falls sie gelöscht
   oder überschrieben wurde; eine dort eingetragene Mannschaft rückt ans Ende der Liste.
 - Eine neue Mannschaft trägt man einfach in die nächste freie Zeile der Spalte „Mannschaft“ ein. Sie ist sofort
-  im Blatt „Stammspieler“ wählbar. Die **Nummer** vergibt der PTM beim nächsten Befehl aus dem Menü
-  PTM-Training, wie in der Meldeliste.
+  im Blatt „Stammspieler“ wählbar. Die **Nummer** vergibt der PTM wie in der Meldeliste, sobald man auf ein
+  anderes Blatt wechselt, spätestens beim nächsten Befehl aus dem Menü PTM-Training.
+- Die Nummer ist reine Anzeige und kann nicht von Hand geändert werden. Steht dieselbe Nummer zweimal da,
+  bekommt die untere Mannschaft automatisch die nächste freie.
 - In der Nr-Zelle steckt unsichtbar eine feste Kennung der Mannschaft. Daran erkennt der PTM die Mannschaft
   auch nach einer Umbenennung wieder und ordnet Spielführer-Dateien richtig zu. Die Zeilen dürfen sortiert
   werden, die Kennung wandert mit.
-- **Umbenennen** ist erlaubt: Beim nächsten Befehl aus dem Menü PTM-Training wird der neue Name automatisch in
-  alle Spielerzeilen dieser Mannschaft übernommen.
-- Jeder Mannschaftsname darf nur einmal vorkommen.
+- **Umbenennen** ist erlaubt: Sobald man das Blatt verlässt, wird der neue Name automatisch in alle
+  Spielerzeilen dieser Mannschaft übernommen.
+- Jeder Mannschaftsname darf nur einmal vorkommen. Ein doppelter Name wird sofort **rot** markiert; solange er
+  da ist, vergibt der PTM keine Nummern, und die Befehle aus dem Menü PTM-Training brechen mit einer Meldung ab,
+  die die Zeile nennt.
+- Wie in der Meldeliste sind die Felder, in die man etwas eintragen soll, **farbig hinterlegt** (hier die
+  Mannschaftsnamen). Nr-Spalte und Gast-Zeile sind nicht hinterlegt.
 
 ## Das Blatt „Stammspieler“
 
@@ -68,11 +74,12 @@ Für das Training ist also ein eigenes Dokument nötig.
 | Spalte | Bedeutung |
 |---|---|
 | Mannschaft | **Auswahlliste** aus dem Blatt „Mannschaften“. Andere Werte lehnt Calc ab. Steht hier **„Gast“ oder nichts**, gilt die Person als Gastbouler. |
-| Name | Jeder Name darf nur **einmal** vorkommen. Ein doppelter Name bricht Auslosen und Einlesen mit einer Meldung ab, weil die Spieler sonst nicht zu unterscheiden wären. |
+| Name | Jeder Name darf nur **einmal** vorkommen. Ein doppelter Name wird sofort **rot** markiert und bricht Auslosen und Einlesen mit einer Meldung ab, die die Zeile nennt – die Spieler wären sonst nicht zu unterscheiden. |
 | Anwesend | **Auswahl „x“**: spielt heute mit. Leer heißt: nicht da. Andere Werte lehnt Calc ab. |
 | Formation | Optional. Spieler **derselben Mannschaft** mit gleichem Eintrag (z. B. „1“) spielen zusammen, siehe [Feste Formationen](#feste-formationen). Leer heißt: wird automatisch eingeteilt. |
 
-Neue Spieler und Gäste trägt man jederzeit einfach unten an. Eine neue Mannschaft gehört zuerst ins Blatt
+Alle vier Spalten sind wie in der Meldeliste als Eingabefelder farbig hinterlegt. Neue Spieler und Gäste trägt
+man jederzeit einfach unten an. Eine neue Mannschaft gehört zuerst ins Blatt
 „Mannschaften“.
 
 ## Feste Formationen
@@ -112,7 +119,8 @@ LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht 
 | Hans Müller | | |
 | Petra Klein | | |
 
-„Anwesend“ und „Formation“ sind beim Erstellen leer; „Anwesend“ ist auch hier eine Auswahl mit „x“. Die Datei
+„Anwesend“ und „Formation“ sind beim Erstellen leer und farbig hinterlegt; „Anwesend“ ist auch hier eine Auswahl
+mit „x“. Unter den Spielern sind einige leere Zeilen für neue Spieler vorbereitet. Die Datei
 trägt unsichtbar die Kennung der Mannschaft. Liegen im Ordner schon Dateien mit gleichem Namen,
 kommt eine Rückfrage. Bei „Nein“ wird keine einzige Datei geschrieben.
 
