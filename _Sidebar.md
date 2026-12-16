@@ -1,6 +1,7 @@
 **Einstieg**
 [Home](Home)
 [Installation](Installation)
+[Update und Version zurücksetzen](Update-und-Version-zuruecksetzen)
 [Download](https://github.com/michaelmassee/Petanque-Turnier-Manager/releases)
 
 **Turniersysteme**

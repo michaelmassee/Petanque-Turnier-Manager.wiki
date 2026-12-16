@@ -38,6 +38,7 @@ Eine kostenfreie [LibreOffice Calc](https://de.libreoffice.org/discover/calc/) E
 
 **Einstieg**
 - [Installation](Installation)
+- [Update und Version zurücksetzen](Update-und-Version-zuruecksetzen)
 
 **Weitere Turniersysteme** (siehe Tabelle oben für die vollständig dokumentierten Systeme)
 - [Kölner Sextet](Koelner-Sextet)

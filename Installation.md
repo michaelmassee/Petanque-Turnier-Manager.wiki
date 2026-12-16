@@ -118,6 +118,8 @@ Damit LibreOffice die Erweiterung ausführen kann, muss die Java-Laufzeitumgebun
 3. Bestätige die Installation und akzeptiere (falls nötig) die Lizenzbedingungen.
 4. Schließe den Extension Manager. Die Installation ist nun abgeschlossen!
 
+> **Update auf eine neue Version oder zurück zu einer alten:** siehe [Update und Version zurücksetzen](Update-und-Version-zuruecksetzen). Nicht kurz vor Turnierbeginn updaten!
+
 Alternativ: [Offizielle Anleitung zum Installieren einer Extension](https://help.libreoffice.org/Common/Extension_Manager/de#So_installieren_Sie_eine_Extension)
 
 ---
