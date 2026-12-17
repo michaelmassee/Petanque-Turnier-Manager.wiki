@@ -15,7 +15,7 @@ neben dem Menü **PétTurnMngr**. Ein zusätzliches Plugin ist nicht nötig.
 ## Ablauf am Trainingstag
 
 1. Einmalig: **Stammspieler anlegen**, die Mannschaften im Blatt „Mannschaften“ und alle Vereinsspieler im
-   Blatt „Stammspieler“ eintragen.
+   Blatt „Stammspieler“ eintragen – von Hand oder [aus der Spieler-Datenbank](#spieler-aus-der-spieler-datenbank-übernehmen).
 2. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
 3. Jeder Spielführer trägt in seiner Datei ein, wer da ist, und gibt sie zurück.
 4. **Spielführer-Dateien einlesen**.
@@ -81,6 +81,48 @@ Für das Training ist also ein eigenes Dokument nötig.
 Alle vier Spalten sind wie in der Meldeliste als Eingabefelder farbig hinterlegt. Neue Spieler und Gäste trägt
 man jederzeit einfach unten an. Eine neue Mannschaft gehört zuerst ins Blatt
 „Mannschaften“.
+
+## Spieler aus der Spieler-Datenbank übernehmen
+
+Wer seine Vereinsspieler schon in der Spieler-Datenbank des PTM pflegt, muss sie nicht noch einmal abtippen.
+
+### Vereinsmannschaften in der Spieler-Datenbank
+
+**PétTurnMngr → Spieler-DB → Vereinsmannschaften** verwaltet die Mannschaften eines Vereins: oben den Verein
+wählen, dann Mannschaften anlegen, umbenennen oder löschen.
+
+- Jede Mannschaft gehört zu genau einem Verein. Der Name darf in einem Verein nur einmal vorkommen; zwei
+  Vereine dürfen gleich benannte Mannschaften haben.
+- Ein Spieler gehört zu **höchstens einer** Mannschaft, und zwar nur zu einer seines eigenen Vereins. Die
+  Mannschaft wählt man beim Erfassen oder Bearbeiten eines Spielers aus; die Auswahl zeigt nur die
+  Mannschaften des eingetragenen Vereins.
+- Wechselt ein Spieler den Verein, verliert er seine Mannschaft. Der Dialog weist darauf hin.
+- Wird eine Mannschaft gelöscht, bleiben ihre Spieler erhalten, nur ohne Mannschaft. Vorher kommt eine
+  Rückfrage. Ein Verein mit Mannschaften lässt sich erst löschen, wenn seine Mannschaften gelöscht sind.
+- Die Spielersuche hat einen Filter **Mannschaft**; ist eine Mannschaft gewählt und das Suchfeld leer, zeigt
+  die Liste alle ihre Spieler.
+- Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit. CSV und Calc-Export
+  enthalten sie nicht. Die Web-Ansicht zeigt die Mannschaft als Spalte und als Filter.
+
+### Übernehmen
+
+Im Trainingsdokument öffnet der Toolbar-Button **Spieler-DB: Meldungen übernehmen** die bekannte
+Spielersuche, hier mit dem Ziel „Stammspieler (Training)“.
+
+- **Ganze Mannschaft übernehmen**: Im Filter „Mannschaft“ die Mannschaft wählen und den Button klicken. Gibt
+  es die Mannschaft im Blatt „Mannschaften“ noch nicht, wird sie angelegt; alle ihre Spieler kommen in diese
+  Mannschaft.
+- **Einzelne Spieler** (Doppelklick oder Button): Steht die Mannschaft des Spielers im Blatt „Mannschaften“,
+  kommt er in diese Mannschaft, sonst ist er **Gast**. So lassen sich beliebige Gäste übernehmen, auch Spieler
+  anderer Vereine oder Vereinsmitglieder, die in keiner Mannschaft spielen.
+- Die Spieler werden im Dialog nur **vorgemerkt**. Eingetragen werden sie beim Schließen in einem Rutsch;
+  danach zeigt eine Meldung, wie viele Mannschaften und Spieler neu sind.
+- Steht ein Name schon im Blatt „Stammspieler“, legt der PTM ihn nicht doppelt an. Er übernimmt nur die
+  Mannschaft aus der Datenbank, falls es diese im Blatt gibt; Anwesend bleibt, die Formation wird bei einem
+  Mannschaftswechsel geleert. Zum Gast wird ein vorhandener Spieler dabei nie.
+- Spieler, die nicht übernommen werden – Gäste, von Hand eingetragene oder über Spielführer-Dateien
+  angehängte –, bleiben unverändert. Erneutes Übernehmen ändert nichts.
+- In die Datenbank zurückgeschrieben wird nichts.
 
 ## Feste Formationen
 
