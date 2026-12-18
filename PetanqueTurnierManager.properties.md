@@ -26,6 +26,7 @@ Sie kann direkt als Textdatei bearbeitet werden, was aber im Regelfall nicht nö
 | `performance.logging` | `true` / `false` | Zusätzliche Laufzeitmessungen protokollieren. |
 | `startup.turnier.modus` | Turniersystem-ID | Optionaler Startmodus für interne/automatisierte Abläufe. |
 | `mein.verein` | Vereinsname | „Mein Verein“ aus der Spieler-Datenbank (bereinigter Name, Schreibweise der DB). Leer = kein Verein. Bearbeitbar unter **Extras → Optionen → PétTurnMngr → Mein Verein**. |
+| `mein.verein.spielfuehrer.ordner` | Ordnerpfad | Startordner der Auswahl beim Erstellen und Einlesen der Spielführer-Dateien (Training). Leer = Standard der Dateiauswahl. |
 
 ## Webserver und Anzeige
 

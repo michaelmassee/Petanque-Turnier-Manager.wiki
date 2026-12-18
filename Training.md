@@ -53,7 +53,9 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
   erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`.
 - Die Spielersuche hat einen Filter **Mannschaft**; ist eine Mannschaft gewählt und das Suchfeld leer, zeigt
   die Liste alle ihre Spieler.
-- Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit. CSV und Calc-Export
+- Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit, ebenso die Angaben
+  von der Seite [Mein Verein](Konfiguration#mein-verein) (Vereinsdaten, Logo, Bahnen, Vorauswahl der
+  Mannschaften). CSV und Calc-Export
   enthalten sie nicht. Die Web-Ansicht zeigt die Mannschaft als Spalte und als Filter.
 
 ## Start (neuer Trainingstag)
@@ -61,7 +63,8 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 **PétTurnMngr → Training → Start (neuer Trainingstag)** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
 Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl. Ist unter
 **Extras → Optionen → PétTurnMngr → Mein Verein** ein Verein eingetragen, ist er beim ersten
-Mal vorausgewählt (siehe [Konfiguration](Konfiguration#mein-verein)).
+Mal vorausgewählt, mit den dort vorgegebenen Mannschaften (siehe [Konfiguration](Konfiguration#mein-verein)).
+Ein neues Trainingsdokument übernimmt außerdem die Bahnen des Platzes.
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
 
@@ -71,7 +74,8 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
 | 1. Mannschaft | Petra | Klein | | |
 | 2. Mannschaft | Anna | Weber | | |
 
-- Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken.
+- Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken, links das Logo von „Mein Verein“,
+  falls eines hinterlegt ist (auch auf dem Blatt „Training Auslosung“).
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
 - Das Blatt ist **geschützt** (ohne Passwort). Ausfüllen lassen sich nur **Mannschaft** (Auswahl, siehe
@@ -127,6 +131,7 @@ Damit nicht alle Spielführer am selben Laptop stehen müssen, bekommt jeder ein
 ### Erstellen
 
 **PétTurnMngr → Training → Spielführer-Dateien erstellen** fragt nach einem Ordner, zum Beispiel einem USB-Stick.
+Die Auswahl beginnt in dem Ordner, der unter „Mein Verein“ eingetragen ist, sofern er gerade vorhanden ist.
 Dort entsteht für jede Mannschaft des Blatts „Teilnehmer“ eine Datei „Training – &lt;Mannschaft&gt;.ods“ mit
 allen Spielern der Mannschaft. Für Gäste gibt es keine Datei.
 

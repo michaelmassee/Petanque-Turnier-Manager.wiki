@@ -207,8 +207,26 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 
 ### Mein Verein
 
-**Extras → Optionen → PétTurnMngr → Mein Verein** (erste Seite). Der eigene Verein aus der Spieler-Datenbank. Belegt den Verein beim [Training](Training)-Start (solange das Dokument sich keinen gemerkt hat), beim Erfassen eines neuen Spielers und unter „Vereinsmannschaften“ vor. Die Liste zeigt die Vereine der Spieler-DB, ein neuer Name kann eingetippt werden. Beim OK wird der Name bereinigt (überzählige Leerzeichen und Sonderzeichen entfernt; erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`); gibt es den Verein schon, gilt seine Schreibweise, sonst wird er nach einem Hinweis in der Spieler-DB angelegt. Umbenennen oder Löschen des Vereins in der Spieler-DB zieht den Eintrag mit bzw. leert ihn.
-Weitere vereinsbezogene Einstellungen kommen später auf diese Seite.
+**Extras → Optionen → PétTurnMngr → Mein Verein** steht an erster Stelle und sammelt alles, was den eigenen
+Verein betrifft:
+
+| Feld | Beschreibung |
+|---|---|
+| Mein Verein | Der eigene Verein aus der Spieler-Datenbank. Die Liste zeigt die Vereine der Datenbank, ein neuer Name kann eingetippt werden. Beim OK wird der Name bereinigt (überzählige Leerzeichen und Sonderzeichen entfernt; erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`). Gibt es den Verein schon, gilt seine Schreibweise, sonst wird er nach einem Hinweis angelegt. Wählt man einen anderen Verein aus der Liste, zeigt die Seite sofort dessen Angaben. |
+| Mannschaften beim Training-Start | Welche Vereinsmannschaften beim [Training](Training)-Start angehakt sind. Alle (oder keine) angehakt heißt: alle, auch später angelegte. Hat sich ein Trainingsdokument schon eine Auswahl gemerkt, gilt diese. |
+| Vereinsmannschaften verwalten | Öffnet die Verwaltung der Mannschaften direkt mit diesem Verein. |
+| Ordner Spielführer-Dateien | Dort beginnt die Ordner- bzw. Dateiauswahl beim Erstellen und Einlesen der Spielführer-Dateien, z. B. der USB-Stick. Die Auswahl selbst bleibt; fehlt der Ordner gerade, öffnet sie wie gewohnt. |
+| Bahnen auf dem Platz | Anzahl Bahnen und gesperrte Bahnen (z. B. `4, 11, 20-22`). Belegt den Bahnvorrat **neuer** Turnier- und Trainingsdokumente vor; vorhandene Dokumente bleiben unverändert. |
+| Vereinsdaten… | Eigener Dialog mit Kürzel (bis 10 Zeichen), Vereinsfarbe, Logo (PNG oder JPEG bis 1 MB) und Kontakt (Ansprechpartner, E-Mail, Telefon, Webseite, Anschrift des Platzes). Speichert sofort beim OK des Dialogs. Bei E-Mail und Webseite gibt es nur einen Hinweis, wenn das Format nicht passt. |
+
+Belegt wird der Verein außerdem beim Erfassen eines neuen Spielers und in „Vereinsmannschaften verwalten“. Fehlt
+er in der Datenbank (etwa nach deren Austausch), legt der PTM ihn dabei wieder an. Das **Logo** erscheint links in
+der Druckkopfzeile der Training-Blätter „Teilnehmer“ und „Training Auslosung“ (1,5 cm hoch). Kürzel, Farbe und
+Kontakt werden vorerst nur gespeichert.
+
+Vereinsname, Ordner und Startoptionen gelten für diesen Rechner; alle übrigen Angaben stehen in der
+Spieler-Datenbank und kommen mit JSON-Export, Import und Datensicherung auf einen anderen Rechner. Umbenennen
+oder Löschen des Vereins in der Spieler-Datenbank zieht den Eintrag mit bzw. leert ihn.
 
 ## Verarbeitung abbrechen
 
