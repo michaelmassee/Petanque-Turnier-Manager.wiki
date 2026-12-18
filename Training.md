@@ -1,16 +1,17 @@
-# PTM-Training
+# Training
 
-## Was ist PTM-Training?
+## Was ist Training?
 
-**PTM-Training** stellt für den Trainingsabend im Verein Spiele zusammen. Es ist ausdrücklich **kein
+**Training** stellt für den Trainingsabend im Verein Spiele zusammen. Es ist ausdrücklich **kein
 Turnier**: Es gibt keine Ergebnisse, keine Tabelle und keine Rangliste. Ziel ist, dass alle Anwesenden
 mitspielen und die Spielführer ausprobieren können, wer mit wem gut harmoniert.
 
 Gedacht ist es für Vereine mit mehreren Mannschaften im Ligabetrieb, zu deren Training auch Gastbouler
 kommen. Die Idee stammt aus [Issue #47](https://github.com/michaelmassee/Petanque-Turnier-Manager/issues/47).
 
-Alle Befehle stehen im eigenen Menü **PTM-Training** in der Menüleiste von LibreOffice Calc, direkt
-neben dem Menü **PétTurnMngr**. Ein zusätzliches Plugin ist nicht nötig.
+Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen. Ein zusätzliches Plugin
+ist nicht nötig. In der Toolbar startet **Weiter** bzw. **Neu auslosen** die Auslosung; über den Start-Button
+in einem leeren Dokument lässt sich Training wie ein Turnier auswählen.
 
 ## Ablauf
 
@@ -19,7 +20,7 @@ Trainingstag.
 
 1. Einmalig in der Spieler-Datenbank: Vereinsmannschaften anlegen und die Spieler zuordnen
    (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)).
-2. **Trainingstag vorbereiten**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
+2. **Start (neuer Trainingstag)**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
 3. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
 4. Jeder Spielführer trägt in seiner Datei ein, wer da ist und wer zusammen spielen soll, und gibt sie zurück.
 5. **Spielführer-Dateien einlesen**.
@@ -49,9 +50,9 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 - Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit. CSV und Calc-Export
   enthalten sie nicht. Die Web-Ansicht zeigt die Mannschaft als Spalte und als Filter.
 
-## Trainingstag vorbereiten
+## Start (neuer Trainingstag)
 
-**PTM-Training → Trainingstag vorbereiten** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
+**PétTurnMngr → Training → Start (neuer Trainingstag)** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
 Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl.
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
@@ -95,7 +96,7 @@ Damit nicht alle Spielführer am selben Laptop stehen müssen, bekommt jeder ein
 
 ### Erstellen
 
-**PTM-Training → Spielführer-Dateien erstellen** fragt nach einem Ordner, zum Beispiel einem USB-Stick.
+**PétTurnMngr → Training → Spielführer-Dateien erstellen** fragt nach einem Ordner, zum Beispiel einem USB-Stick.
 Dort entsteht für jede Mannschaft des Blatts „Teilnehmer“ eine Datei „Training – &lt;Mannschaft&gt;.ods“ mit
 allen Spielern der Mannschaft. Für Gäste gibt es keine Datei.
 
@@ -119,7 +120,7 @@ sich die Spieler der Mannschaft in der Datenbank geändert haben.
 
 ### Einlesen
 
-**PTM-Training → Spielführer-Dateien einlesen** öffnet eine Dateiauswahl; mehrere Dateien auf einmal
+**PétTurnMngr → Training → Spielführer-Dateien einlesen** öffnet eine Dateiauswahl; mehrere Dateien auf einmal
 sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für jede Datei gilt:
 
 - Die Datei bestimmt **Anwesend und Formation ihrer Mannschaft**. Wer in der Datei fehlt, gilt als nicht
@@ -151,7 +152,7 @@ Gäste kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der To
 
 ## Auslosen
 
-**PTM-Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**. Es sieht
+**PétTurnMngr → Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**. Es sieht
 aus wie eine Spielrunde im Supermêlée:
 
 - eine Zeile pro Spiel: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
