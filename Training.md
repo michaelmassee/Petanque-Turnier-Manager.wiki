@@ -57,17 +57,18 @@ Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument 
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
 
-| Mannschaft | Name | Anwesend | Formation |
-|---|---|---|---|
-| 1. Mannschaft | Hans Müller | | |
-| 1. Mannschaft | Petra Klein | | |
-| 2. Mannschaft | Anna Weber | | |
+| Mannschaft | Vorname | Nachname | Anwesend | Formation |
+|---|---|---|---|---|
+| 1. Mannschaft | Hans | Müller | | |
+| 1. Mannschaft | Petra | Klein | | |
+| 2. Mannschaft | Anna | Weber | | |
 
-- Oben stehen Verein und Datum der Vorbereitung.
+- Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken.
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
 - Das Blatt ist **geschützt** (ohne Passwort). Ausfüllen lassen sich nur **Anwesend** (Auswahl „x“) und
-  **Formation**; beide sind farbig hinterlegt. Mannschaft und Name kommen aus der Spieler-Datenbank.
+  **Formation**; beide sind farbig hinterlegt. Mannschaft, Vor- und Nachname kommen aus der Spieler-Datenbank.
+  Steht derselbe Name zweimal im Blatt, wird er rot markiert.
 - Eine ausgeblendete Spalte enthält die Nummer des Spielers in der Spieler-Datenbank.
 
 Ruft man den Befehl in einem schon vorbereiteten Dokument erneut auf, beginnt nach einer Rückfrage ein
