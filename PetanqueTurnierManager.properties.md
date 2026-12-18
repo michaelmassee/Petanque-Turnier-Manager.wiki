@@ -25,7 +25,7 @@ Sie kann direkt als Textdatei bearbeitet werden, was aber im Regelfall nicht nö
 | `prozessbox.automatisch.schliessen` | `true` / `false` | Prozessfenster nach erfolgreicher Aktion automatisch schließen. Standard: aktiv. |
 | `performance.logging` | `true` / `false` | Zusätzliche Laufzeitmessungen protokollieren. |
 | `startup.turnier.modus` | Turniersystem-ID | Optionaler Startmodus für interne/automatisierte Abläufe. |
-| `mein.verein` | Vereinsname | „Mein Verein“ aus der Spieler-Datenbank (bereinigter Name, Schreibweise der DB). Leer = kein Verein. Bearbeitbar unter **Extras → Optionen → PétTurnMngr → Plugin Konfiguration**. |
+| `mein.verein` | Vereinsname | „Mein Verein“ aus der Spieler-Datenbank (bereinigter Name, Schreibweise der DB). Leer = kein Verein. Bearbeitbar unter **Extras → Optionen → PétTurnMngr → Mein Verein**. |
 
 ## Webserver und Anzeige
 

@@ -21,7 +21,6 @@ Die Optionsseite bietet folgende Einstellungen (in der Reihenfolge, in der sie i
 | ProzessBox nach Erfolg automatisch schließen | Boolean | An | Schließt die ProcessBox nach erfolgreichem Abschluss einer Aktion automatisch wieder. Wirkt nur, solange „ProzessBox automatisch anzeigen" ebenfalls aktiv ist |
 | Performance-/Zeitmessungen loggen | Boolean | Aus | Protokolliert Zeitmessungen einzelner interner Abläufe (z. B. Generierungsschritte) im Logfile – nützlich zur Performance-Diagnose, erzeugt aber deutlich mehr Log-Ausgabe |
 | Log-Level | Auswahl | leer (= `info`) | Protokollierungstiefe der Anwendung: leer, `error`, `warn`, `info`, `debug` oder `trace`. Eine leere Auswahl entspricht `info` |
-| Mein Verein | Auswahl/Text | leer | Der eigene Verein aus der Spieler-Datenbank. Belegt den Verein beim [Training](Training)-Start (solange das Dokument sich keinen gemerkt hat), beim Erfassen eines neuen Spielers und unter „Vereinsmannschaften“ vor. Die Liste zeigt die Vereine der Spieler-DB, ein neuer Name kann eingetippt werden. Beim OK wird der Name bereinigt (überzählige Leerzeichen und Sonderzeichen entfernt; erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`); gibt es den Verein schon, gilt seine Schreibweise, sonst wird er nach einem Hinweis in der Spieler-DB angelegt. Umbenennen oder Löschen des Vereins in der Spieler-DB zieht den Eintrag mit bzw. leert ihn |
 
 ### Entfernte Dev-Option „Neue Version immer aktiv"
 
@@ -196,7 +195,8 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 
 | Optionsseite | Beschreibung |
 |---|---|
-| Plugin Konfiguration | Globale Plugin-Einstellungen (Autosave, Backup, Update-Prüfung, ProcessBox, Performance-Logging, Log-Level, Mein Verein) – siehe [Globale Plugin-Einstellungen](#globale-plugin-einstellungen) oben |
+| Mein Verein | Steht an erster Stelle. Auswahl des eigenen Vereins – siehe [Mein Verein](#mein-verein) unten |
+| Plugin Konfiguration | Globale Plugin-Einstellungen (Autosave, Backup, Update-Prüfung, ProcessBox, Performance-Logging, Log-Level) – siehe [Globale Plugin-Einstellungen](#globale-plugin-einstellungen) oben |
 | Webserver-Regie | Aktiviert die Webserver-Regie und legt deren festen Port fest – ausführlich siehe [Webserver-Regie](Webserver-Regie) |
 | Composite Views | Zusammengesetzte Web-Ansichten (mehrere Panels pro Seite) konfigurieren – ausführlich siehe [Composite-Views](Composite-Views) |
 | FTP-Server | FTP/SFTP-Zielserver für den Export konfigurieren – ausführlich siehe [FTP-Server](FTP-Server) |
@@ -204,6 +204,11 @@ Zusätzlich zu den Plugin-Menüs gibt es LibreOffice-Optionsseiten unter **Extra
 | KI-Assistent | Anbieter, API-Key und Modell für den KI-Assistenten konfigurieren – ausführlich siehe [KI-Assistent](KI-Assistent) |
 
 ---
+
+### Mein Verein
+
+**Extras → Optionen → PétTurnMngr → Mein Verein** (erste Seite). Der eigene Verein aus der Spieler-Datenbank. Belegt den Verein beim [Training](Training)-Start (solange das Dokument sich keinen gemerkt hat), beim Erfassen eines neuen Spielers und unter „Vereinsmannschaften“ vor. Die Liste zeigt die Vereine der Spieler-DB, ein neuer Name kann eingetippt werden. Beim OK wird der Name bereinigt (überzählige Leerzeichen und Sonderzeichen entfernt; erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`); gibt es den Verein schon, gilt seine Schreibweise, sonst wird er nach einem Hinweis in der Spieler-DB angelegt. Umbenennen oder Löschen des Vereins in der Spieler-DB zieht den Eintrag mit bzw. leert ihn.
+Weitere vereinsbezogene Einstellungen kommen später auf diese Seite.
 
 ## Verarbeitung abbrechen
 
