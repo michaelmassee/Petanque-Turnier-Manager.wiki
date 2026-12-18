@@ -21,6 +21,7 @@ Trainingstag.
 1. Einmalig in der Spieler-Datenbank: Vereinsmannschaften anlegen und die Spieler zuordnen
    (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)).
 2. **Start (neuer Trainingstag)**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
+   Bei Bedarf Spieler für diesen Tag in eine andere Mannschaft [umsetzen](#spieler-umsetzen).
 3. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
 4. Jeder Spielführer trägt in seiner Datei ein, wer da ist und wer zusammen spielen soll, und gibt sie zurück.
 5. **Spielführer-Dateien einlesen**.
@@ -106,8 +107,8 @@ Zahl in der Spalte „Formation“.
 - Eine feste Formation hat **2 oder 3** anwesende Spieler. Sie wird bei der Auslosung nicht verändert.
 - Die Nummern gelten **nur innerhalb einer Mannschaft**: Formation „1“ der 1. Mannschaft und Formation „1“
   der 2. Mannschaft sind zwei verschiedene Formationen. Jeder Spielführer kann also bei 1 anfangen.
-- Haben mehr als 3 Anwesende dieselbe Nummer, wird die Formation sofort **rot**, und die Spalte **Hinweis**
-  nennt den Grund, z. B. „Formation 1: 4 Anwesende, höchstens 3“. Das Auslosen bricht in diesem Fall mit
+- Haben mehr als 3 Anwesende dieselbe Nummer, wird die Formation sofort **rot**, und rechts neben der Tabelle
+  steht in roter Schrift der Grund, z. B. „Formation 1: 4 Anwesende, höchstens 3“. Das Auslosen bricht in diesem Fall mit
   einer Meldung ab, die Mannschaft und Formation nennt.
 - Ist von einer Formation nur ein Spieler da, wird er automatisch eingeteilt. Die Kurzbilanz weist
   darauf hin.
