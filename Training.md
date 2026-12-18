@@ -46,6 +46,11 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 - Wechselt ein Spieler den Verein, verliert er seine Mannschaft. Der Dialog weist darauf hin.
 - Wird eine Mannschaft gelöscht, bleiben ihre Spieler erhalten, nur ohne Mannschaft. Vorher kommt eine
   Rückfrage. Ein Verein mit Mannschaften lässt sich erst löschen, wenn seine Mannschaften gelöscht sind.
+- Ist ein **Mein Verein** eingetragen (siehe [Konfiguration](Konfiguration#globale-plugin-einstellungen)), ist er
+  hier und beim Erfassen eines neuen Spielers vorausgewählt. Fehlt er in der Datenbank (etwa nach dem Austausch
+  der Datenbank), legt der PTM ihn dabei wieder an.
+- Neue und umbenannte Vereinsnamen werden bereinigt: überzählige Leerzeichen und Sonderzeichen fallen weg,
+  erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`.
 - Die Spielersuche hat einen Filter **Mannschaft**; ist eine Mannschaft gewählt und das Suchfeld leer, zeigt
   die Liste alle ihre Spieler.
 - Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit. CSV und Calc-Export
@@ -54,7 +59,9 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 ## Start (neuer Trainingstag)
 
 **PétTurnMngr → Training → Start (neuer Trainingstag)** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
-Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl.
+Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl. Ist unter
+**Extras → Optionen → PétTurnMngr → Plugin Konfiguration** ein **Mein Verein** eingetragen, ist er beim ersten
+Mal vorausgewählt (siehe [Konfiguration](Konfiguration#globale-plugin-einstellungen)).
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
 
