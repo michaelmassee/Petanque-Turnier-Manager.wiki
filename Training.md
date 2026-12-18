@@ -9,9 +9,11 @@ mitspielen und die Spielführer ausprobieren können, wer mit wem gut harmoniert
 Gedacht ist es für Vereine mit mehreren Mannschaften im Ligabetrieb, zu deren Training auch Gastbouler
 kommen. Die Idee stammt aus [Issue #47](https://github.com/michaelmassee/Petanque-Turnier-Manager/issues/47).
 
-Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen. Ein zusätzliches Plugin
-ist nicht nötig. In der Toolbar startet **Weiter** bzw. **Neu auslosen** die Auslosung; über den Start-Button
-in einem leeren Dokument lässt sich Training wie ein Turnier auswählen.
+Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen: **Start (neuer
+Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einlesen**, **Auslosen** und die
+**Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. In der Toolbar startet **Weiter** bzw.
+**Neu auslosen** die Auslosung; über den Start-Button in einem leeren Dokument lässt sich Training wie ein Turnier
+auswählen.
 
 ## Ablauf
 
@@ -19,19 +21,22 @@ Alle Stammdaten stehen in der **Spieler-Datenbank** des PTM. Das Trainingsdokume
 Trainingstag.
 
 1. Einmalig in der Spieler-Datenbank: Vereinsmannschaften anlegen und die Spieler zuordnen
-   (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)).
+   (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)). Empfehlenswert: unter
+   **Extras → Optionen → PétTurnMngr → Mein Verein** den eigenen Verein und die Bahnen des Platzes eintragen
+   (siehe [Konfiguration](Konfiguration#mein-verein)).
 2. **Start (neuer Trainingstag)**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
    Bei Bedarf Spieler für diesen Tag in eine andere Mannschaft [umsetzen](#spieler-umsetzen).
 3. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
 4. Jeder Spielführer trägt in seiner Datei ein, wer da ist und wer zusammen spielen soll, und gibt sie zurück.
 5. **Spielführer-Dateien einlesen**.
-6. Gäste über den Toolbar-Button **Spieler-DB: Meldungen übernehmen** dazunehmen.
+6. Gäste und Nachzügler über den Toolbar-Button **Spieler-DB: Meldungen übernehmen** dazunehmen
+   (siehe [Gäste](#gäste)).
 7. **Auslosen** und das Blatt „Training Auslosung“ drucken.
 
 Schritt 3 bis 5 sind freiwillig: Der Admin kann die Anwesenden auch direkt im Blatt „Teilnehmer“ abhaken.
 
 Wer mitspielen soll, muss in der Spieler-Datenbank stehen. Fehlt jemand, wird er zuerst dort erfasst
-(bei Vereinsspielern mit Mannschaft) und dann neu vorbereitet oder als Gast übernommen.
+(bei Vereinsspielern mit Mannschaft) und dann über **Spieler-DB: Meldungen übernehmen** dazugenommen.
 
 ## Vereinsmannschaften in der Spieler-Datenbank
 
@@ -62,8 +67,8 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 **PétTurnMngr → Training → Start (neuer Trainingstag)** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
 Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl. Ist unter
 **Extras → Optionen → PétTurnMngr → Mein Verein** ein Verein eingetragen, ist er beim ersten
-Mal vorausgewählt (siehe [Konfiguration](Konfiguration#mein-verein)).
-Ein neues Trainingsdokument übernimmt außerdem die Bahnen des Platzes.
+Mal vorausgewählt (siehe [Konfiguration](Konfiguration#mein-verein)). Ein neues Trainingsdokument übernimmt
+außerdem die dort eingetragenen Bahnen des Platzes.
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
 
@@ -101,8 +106,9 @@ Andere Einträge werden abgewiesen.
   Trainingstag beginnt wieder mit den Mannschaften aus der Datenbank.
 - Die Formation bleibt stehen. Passt sie in der neuen Mannschaft nicht, bitte anpassen – zu große Formationen
   werden wie immer rot.
-- Der umgesetzte Spieler bleibt zunächst in seiner Zeile. Beim nächsten Neuaufbau des Blatts (Spielführer-Dateien
-  einlesen, Gäste übernehmen) ordnet der PTM ihn in den Block seiner neuen Mannschaft ein.
+- Der umgesetzte Spieler bleibt zunächst in seiner Zeile. Sobald der PTM das Blatt wieder schreibt
+  (Spielführer-Dateien einlesen, Spieler aus der Datenbank übernehmen), ordnet er ihn in den Block seiner neuen
+  Mannschaft ein.
 - Auf diese Weise lässt sich auch eine beim Start nicht gewählte Mannschaft dazunehmen: Spieler dorthin
   umsetzen oder über die [Gäste-Übernahme](#gäste) holen.
 - Am besten setzt man Spieler um, **bevor** man die Spielführer-Dateien erstellt; dann steht jeder in der
@@ -118,8 +124,8 @@ Zahl in der Spalte „Formation“.
 - Die Nummern gelten **nur innerhalb einer Mannschaft**: Formation „1“ der 1. Mannschaft und Formation „1“
   der 2. Mannschaft sind zwei verschiedene Formationen. Jeder Spielführer kann also bei 1 anfangen.
 - Haben mehr als 3 Anwesende dieselbe Nummer, wird die Formation sofort **rot**, und rechts neben der Tabelle
-  steht in roter Schrift der Grund, z. B. „Formation 1: 4 Anwesende, höchstens 3“. Das Auslosen bricht in diesem Fall mit
-  einer Meldung ab, die Mannschaft und Formation nennt.
+  steht in roter Schrift der Grund, z. B. „Formation 1: 4 Anwesende, höchstens 3“. Das Auslosen bricht in diesem
+  Fall mit einer Meldung ab, die Mannschaft und Formation nennt.
 - Ist von einer Formation nur ein Spieler da, wird er automatisch eingeteilt. Die Kurzbilanz weist
   darauf hin.
 
@@ -175,11 +181,13 @@ sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für j
 
 ## Gäste
 
-Gäste kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der Toolbar-Button
-**Spieler-DB: Meldungen übernehmen** die Spielersuche mit dem Ziel „Teilnehmer (Training)“.
+Gäste und Nachzügler kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der Toolbar-Button
+**Spieler-DB: Meldungen übernehmen** die Spielersuche „Spieler zum Training übernehmen“ mit dem Ziel
+„Teilnehmer (Training)“.
 
-- Doppelklick oder Button trägt den Spieler sofort ins Blatt „Teilnehmer“ ein, wie bei einer Meldeliste, und
-  zwar gleich als **anwesend**.
+- Doppelklick oder der Button **Als anwesend übernehmen** trägt den Spieler sofort ins Blatt „Teilnehmer“ ein,
+  wie bei einer Meldeliste, und zwar gleich als **anwesend**. Der Dialog bleibt offen, so lassen sich mehrere
+  Spieler nacheinander übernehmen; die Statuszeile zeigt, wie viele anwesend sind.
 - Gehört seine Mannschaft zum Verein des Trainingstags, kommt er in diese Mannschaft (z. B. ein Spieler, der
   nach dem Vorbereiten in der Datenbank ergänzt wurde, oder aus einer beim Start nicht angehakten Mannschaft),
   sonst ist er **Gast**. So lassen sich beliebige Spieler übernehmen, auch aus anderen Vereinen oder
@@ -196,8 +204,9 @@ aus wie eine Spielrunde im Supermêlée:
 - eine Zeile pro Spiel: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
 - darunter eine **Kurzbilanz**, z. B. „37 Spieler · 14 Doubletten · 3 Tripletten“.
 
-Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PTM → Konfiguration** ein
-(Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest).
+Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
+(Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
+eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind.
 
 Ein anwesender Spieler, der nicht aus der Spieler-Datenbank stammt, bricht das Auslosen mit einer Meldung ab,
 die die Zeile nennt.
@@ -215,8 +224,8 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 4. **Niemand bleibt übrig:** Bleibt ein Einzelner, macht er eine Doublette zur Triplette, bevorzugt in
    seiner Mannschaft. Gibt es keine Doublette, gibt eine Triplette einen Spieler an ihn ab. Gibt es nur feste
    Formationen, kommt er zu einer festen Doublette dazu; ist die einzige Formation eine feste Triplette, werden
-   daraus mit ihm zwei Doubletten. Die Kurzbilanz nennt das. Geht die Zahl der Formationen nicht auf, werden aus einer Doublette zwei Tripletten,
-   die dann gegeneinander spielen.
+   daraus mit ihm zwei Doubletten. Die Kurzbilanz nennt das. Geht die Zahl der Formationen nicht auf, werden aus
+   einer Doublette zwei Tripletten, die dann gegeneinander spielen.
 5. **Gegner:** Tripletten spielen bevorzugt gegen Tripletten. Danach wird möglichst gegen eine Formation
    aus einer **anderen Mannschaft** gelost.
 6. **Doublette gegen Triplette** gibt es nur als Notlösung. Die Kurzbilanz nennt solche Spiele, ebenso
