@@ -81,8 +81,7 @@ Für das Training ist also ein eigenes Dokument nötig.
 Möchte ein Spielführer eine bestimmte Doublette oder Triplette testen, gibt er den Spielern dieselbe
 Zahl in der Spalte „Formation“.
 
-- Eine feste Formation hat **2 oder 3** anwesende Spieler. Sie wird bei der Auslosung nicht verändert und
-  im Auslosungsblatt mit **★** markiert.
+- Eine feste Formation hat **2 oder 3** anwesende Spieler. Sie wird bei der Auslosung nicht verändert.
 - Die Nummern gelten **nur innerhalb einer Mannschaft**: Formation „1“ der 1. Mannschaft und Formation „1“
   der 2. Mannschaft sind zwei verschiedene Formationen. Jeder Spielführer kann also bei 1 anfangen.
 - Haben mehr als 3 Anwesende dieselbe Nummer, bricht das Auslosen mit einer Meldung ab, die Mannschaft
@@ -152,16 +151,19 @@ Gäste kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der To
 
 ## Auslosen
 
-**PTM-Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**:
+**PTM-Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**. Es sieht
+aus wie eine Spielrunde im Supermêlée:
 
-- oben Datum und eine **Kurzbilanz**, z. B. „37 Spieler · 14 Doubletten · 3 Tripletten“,
-- darunter eine Zeile pro Spiel: Spiel-Nr., Mannschaft und Spieler der einen Formation, „gegen“,
-  Mannschaft und Spieler der anderen Formation.
+- eine Zeile pro Spiel: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
+- darunter eine **Kurzbilanz**, z. B. „37 Spieler · 14 Doubletten · 3 Tripletten“.
+
+Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PTM → Konfiguration** ein
+(Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest).
 
 Ein anwesender Spieler, der nicht aus der Spieler-Datenbank stammt, bricht das Auslosen mit einer Meldung ab,
 die die Zeile nennt.
 
-Das Blatt ist für **A4 quer** eingerichtet und kann direkt gedruckt werden. Erneutes Auslosen
+Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 überschreibt die alte Auslosung nach einer Rückfrage, etwa wenn noch jemand dazukommt.
 
 ### Nach welchen Regeln wird ausgelost?
