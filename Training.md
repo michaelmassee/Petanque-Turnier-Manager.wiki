@@ -104,14 +104,14 @@ allen Spielern der Mannschaft. Für Gäste gibt es keine Datei.
 Die Datei ist ein ganz normales Tabellendokument ohne Makros. Der Spielführer braucht dafür nur
 LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht so aus:
 
-| | | |
-|---|---|---|
-| **Mannschaft:** | **1. Mannschaft** | |
-| Anwesend: x eintragen · Formation: gleiche Zahl = spielen zusammen (2 oder 3 Spieler) · fehlende Spieler bitte in der Spieler-DB erfassen lassen | | |
-| | | |
-| **Name** | **Anwesend** | **Formation** |
-| Hans Müller | | |
-| Petra Klein | | |
+| | | | |
+|---|---|---|---|
+| **Mannschaft:** | **1. Mannschaft** | | |
+| Anwesend: x eintragen · Formation: gleiche Zahl = spielen zusammen (2 oder 3 Spieler) · fehlende Spieler bitte in der Spieler-DB erfassen lassen | | | |
+| | | | |
+| **Vorname** | **Nachname** | **Anwesend** | **Formation** |
+| Hans | Müller | | |
+| Petra | Klein | | |
 
 Die Namen sind gesperrt; ausfüllen lassen sich nur „Anwesend“ (Auswahl „x“) und „Formation“. Liegen im Ordner
 schon Dateien mit gleichem Namen, kommt eine Rückfrage. Bei „Nein“ wird keine einzige Datei geschrieben.
