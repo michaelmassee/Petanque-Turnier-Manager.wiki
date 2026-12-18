@@ -66,9 +66,10 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
 - Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken.
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
-- Das Blatt ist **geschützt** (ohne Passwort). Ausfüllen lassen sich nur **Anwesend** (Auswahl „x“) und
-  **Formation**; beide sind farbig hinterlegt. Mannschaft, Vor- und Nachname kommen aus der Spieler-Datenbank.
-  Steht derselbe Name zweimal im Blatt, wird er rot markiert.
+- Das Blatt ist **geschützt** (ohne Passwort). Ausfüllen lassen sich nur **Mannschaft** (Auswahl, siehe
+  [Spieler umsetzen](#spieler-umsetzen)), **Anwesend** (Auswahl „x“) und **Formation**; sie sind farbig
+  hinterlegt. Vor- und Nachname kommen aus der Spieler-Datenbank. Steht derselbe Name zweimal im Blatt, wird
+  er rot markiert.
 - Eine ausgeblendete Spalte enthält die Nummer des Spielers in der Spieler-Datenbank.
 
 Ruft man den Befehl in einem schon vorbereiteten Dokument erneut auf, beginnt nach einer Rückfrage ein
@@ -77,6 +78,25 @@ geleert und die alte Auslosung gelöscht. Ein Dokument kann so die ganze Saison 
 
 In einem Dokument mit einem Turnier (Supermêlée, Schweizer System, …) funktioniert der Befehl nicht.
 Für das Training ist also ein eigenes Dokument nötig.
+
+## Spieler umsetzen
+
+Fehlen einer Mannschaft Spieler oder soll jemand probeweise in einer anderen Mannschaft spielen, wählt man
+im Blatt „Teilnehmer“ in der Spalte **Mannschaft** eine andere aus. Die Auswahl enthält alle Mannschaften des
+Vereins – auch die beim Start nicht angehakten – und **Gast**; eine leere Zelle gilt ebenfalls als Gast.
+Andere Einträge werden abgewiesen.
+
+- Das Umsetzen gilt **nur für diesen Trainingstag**. Die Spieler-Datenbank bleibt unverändert; ein neuer
+  Trainingstag beginnt wieder mit den Mannschaften aus der Datenbank.
+- Die Formation bleibt stehen. Passt sie in der neuen Mannschaft nicht, bitte anpassen – zu große Formationen
+  werden wie immer rot.
+- Der umgesetzte Spieler bleibt zunächst in seiner Zeile. Beim nächsten Neuaufbau des Blatts (Spielführer-Dateien
+  einlesen, Gäste übernehmen) ordnet der PTM ihn in den Block seiner neuen Mannschaft ein.
+- Auf diese Weise lässt sich auch eine beim Start nicht gewählte Mannschaft dazunehmen: Spieler dorthin
+  umsetzen oder über die [Gäste-Übernahme](#gäste) holen.
+- Am besten setzt man Spieler um, **bevor** man die Spielführer-Dateien erstellt; dann steht jeder in der
+  Datei seiner neuen Mannschaft. Wer erst danach umgesetzt wird, bleibt beim Einlesen unverändert (siehe
+  [Einlesen](#einlesen)).
 
 ## Feste Formationen
 
@@ -125,10 +145,13 @@ sich die Spieler der Mannschaft in der Datenbank geändert haben.
 **PétTurnMngr → Training → Spielführer-Dateien einlesen** öffnet eine Dateiauswahl; mehrere Dateien auf einmal
 sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für jede Datei gilt:
 
-- Die Datei bestimmt **Anwesend und Formation ihrer Mannschaft**. Wer in der Datei fehlt, gilt als nicht
-  anwesend.
-- **Namen, die es in der Mannschaft nicht gibt, werden nicht übernommen.** Die Meldung nennt sie; diese
-  Spieler müssen zuerst in der Spieler-Datenbank erfasst und der Mannschaft zugeordnet werden.
+- Die Datei bestimmt **Anwesend und Formation ihrer Mannschaft**, so wie sie im Blatt „Teilnehmer“ steht.
+- Wer erst nach dem Erstellen der Datei in die Mannschaft gekommen ist (umgesetzt oder als Gast übernommen),
+  steht nicht in der Datei und **bleibt unverändert**.
+- **Das Blatt hat Vorrang:** Ein Spieler, der inzwischen in eine andere Mannschaft umgesetzt wurde, wird aus der
+  Datei seiner alten Mannschaft nicht übernommen. Die Meldung nennt ihn mit seiner neuen Mannschaft.
+- **Namen, die es im Blatt nicht gibt, werden nicht übernommen.** Die Meldung nennt sie; diese Spieler müssen
+  zuerst in der Spieler-Datenbank erfasst und der Mannschaft zugeordnet werden.
 - Andere Mannschaften und die Gäste bleiben unverändert. Dieselbe Datei noch einmal einzulesen ändert nichts.
 - Namen werden ohne Rücksicht auf Groß- und Kleinschreibung und Leerzeichen am Rand verglichen.
 
@@ -146,10 +169,12 @@ Gäste kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der To
 
 - Doppelklick oder Button merkt einen Spieler vor; eingetragen wird beim Schließen in einem Rutsch, und zwar
   gleich als **anwesend**.
-- Steht seine Mannschaft im Blatt „Teilnehmer“, kommt er dorthin (z. B. ein Spieler, der nach dem Vorbereiten
-  in der Datenbank ergänzt wurde), sonst ist er **Gast**. So lassen sich beliebige Spieler übernehmen, auch aus
-  anderen Vereinen oder Vereinsmitglieder ohne Mannschaft.
-- Steht der Spieler schon im Blatt, wird er nur auf anwesend gesetzt.
+- Gehört seine Mannschaft zum Verein des Trainingstags, kommt er in diese Mannschaft (z. B. ein Spieler, der
+  nach dem Vorbereiten in der Datenbank ergänzt wurde, oder aus einer beim Start nicht angehakten Mannschaft),
+  sonst ist er **Gast**. So lassen sich beliebige Spieler übernehmen, auch aus anderen Vereinen oder
+  Vereinsmitglieder ohne Mannschaft.
+- Steht der Spieler schon im Blatt, wird er nur auf anwesend gesetzt; ein umgesetzter Spieler bleibt in seiner
+  neuen Mannschaft.
 - In die Datenbank zurückgeschrieben wird nichts.
 
 ## Auslosen
