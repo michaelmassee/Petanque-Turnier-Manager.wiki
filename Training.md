@@ -86,8 +86,9 @@ Zahl in der Spalte „Formation“.
 - Eine feste Formation hat **2 oder 3** anwesende Spieler. Sie wird bei der Auslosung nicht verändert.
 - Die Nummern gelten **nur innerhalb einer Mannschaft**: Formation „1“ der 1. Mannschaft und Formation „1“
   der 2. Mannschaft sind zwei verschiedene Formationen. Jeder Spielführer kann also bei 1 anfangen.
-- Haben mehr als 3 Anwesende dieselbe Nummer, bricht das Auslosen mit einer Meldung ab, die Mannschaft
-  und Formation nennt.
+- Haben mehr als 3 Anwesende dieselbe Nummer, wird die Formation sofort **rot**, und die Spalte **Hinweis**
+  nennt den Grund, z. B. „Formation 1: 4 Anwesende, höchstens 3“. Das Auslosen bricht in diesem Fall mit
+  einer Meldung ab, die Mannschaft und Formation nennt.
 - Ist von einer Formation nur ein Spieler da, wird er automatisch eingeteilt. Die Kurzbilanz weist
   darauf hin.
 
