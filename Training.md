@@ -177,7 +177,9 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 3. **Gäste füllen auf:** Hat eine Mannschaft eine ungerade Zahl Spieler, bekommt sie zuerst einen Gast.
    Die übrigen Gäste bilden eigene Formationen.
 4. **Niemand bleibt übrig:** Bleibt ein Einzelner, macht er eine Doublette zur Triplette, bevorzugt in
-   seiner Mannschaft. Geht die Zahl der Formationen nicht auf, werden aus einer Doublette zwei Tripletten,
+   seiner Mannschaft. Gibt es keine Doublette, gibt eine Triplette einen Spieler an ihn ab. Gibt es nur feste
+   Formationen, kommt er zu einer festen Doublette dazu; ist die einzige Formation eine feste Triplette, werden
+   daraus mit ihm zwei Doubletten. Die Kurzbilanz nennt das. Geht die Zahl der Formationen nicht auf, werden aus einer Doublette zwei Tripletten,
    die dann gegeneinander spielen.
 5. **Gegner:** Tripletten spielen bevorzugt gegen Tripletten. Danach wird möglichst gegen eine Formation
    aus einer **anderen Mannschaft** gelost.
@@ -191,7 +193,8 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 - Bei genau **7 Anwesenden** geht es rechnerisch nicht auf: Zwei Formationen fassen höchstens 6 Spieler,
   vier Formationen brauchen mindestens 8. Dann gibt es ein Spiel Doublette gegen Triplette, und eine
   Doublette hat spielfrei.
-- Gibt es nur feste Formationen und ist ihre Zahl ungerade, hat eine Formation spielfrei.
+- Gibt es nur feste Formationen und ist ihre Zahl ungerade, hat eine Formation spielfrei. Ausnahme: Eine
+  einzige feste Triplette und ein weiterer Spieler spielen als zwei Doubletten.
 
 ## Geplant für später
 
