@@ -178,8 +178,8 @@ sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für j
 Gäste kommen nur aus der Spieler-Datenbank: Im Trainingsdokument öffnet der Toolbar-Button
 **Spieler-DB: Meldungen übernehmen** die Spielersuche mit dem Ziel „Teilnehmer (Training)“.
 
-- Doppelklick oder Button merkt einen Spieler vor; eingetragen wird beim Schließen in einem Rutsch, und zwar
-  gleich als **anwesend**.
+- Doppelklick oder Button trägt den Spieler sofort ins Blatt „Teilnehmer“ ein, wie bei einer Meldeliste, und
+  zwar gleich als **anwesend**.
 - Gehört seine Mannschaft zum Verein des Trainingstags, kommt er in diese Mannschaft (z. B. ein Spieler, der
   nach dem Vorbereiten in der Datenbank ergänzt wurde, oder aus einer beim Start nicht angehakten Mannschaft),
   sonst ist er **Gast**. So lassen sich beliebige Spieler übernehmen, auch aus anderen Vereinen oder
