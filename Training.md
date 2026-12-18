@@ -218,6 +218,14 @@ wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfigur
 - Bahnen und Anwurf werden für jedes Spiel neu vergeben.
 - **Neu auslosen** lost immer den ganzen Tag neu aus, also Formationen und alle Spiele.
 
+### Auslosung auf dem Monitor
+
+Über den [Webserver](Webserver) lässt sich die Auslosung im Vereinsheim auf einem Monitor zeigen. Wähle als
+Tabelle **„Training Auslosung“**. Eine Monitor-Einstellung aus dem Turnierbetrieb mit **„Aktuelle Spielrunde“**
+zeigt im Training ebenfalls die Auslosung, ohne dass du etwas umstellen musst. Angezeigt wird das ganze Blatt mit
+allen Spielen untereinander; passt es nicht auf den Bildschirm, hilft ein kleinerer **Zoom** in der
+Webserver-Konfiguration. Das Blatt „Teilnehmer“ wird nicht angezeigt.
+
 Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
 (Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
 eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind.
@@ -259,7 +267,6 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 ## Geplant für später
 
 - Anmeldung der Spielführer am Handy über [PTM-Online](PTM-Online)
-- Anzeige der Auslosung auf einem Monitor über den [Webserver](Webserver)
 - Lieblingsbahnen der Mannschaften
 - Spieler nach der Auslosung verschieben, „wer gegen wen“ selbst festlegen
 - Besonders wichtige Spiele hervorheben

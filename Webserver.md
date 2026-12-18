@@ -63,7 +63,7 @@ Webserver-Port muss also nicht pro Turniersystem neu konfiguriert werden.
 | Schlüssel | Beschreibung |
 |---|---|
 | `RANGLISTE` | Rangliste des aktiven Turniersystems – **Standard** |
-| `AKTUELLE_SPIELRUNDE` | Aktuelle Spielrunde/Spielplan des aktiven Turniersystems |
+| `AKTUELLE_SPIELRUNDE` | Aktuelle Spielrunde/Spielplan des aktiven Turniersystems; im [Training](Training) die Auslosung |
 | `MELDELISTE` | Meldeliste des aktiven Turniersystems |
 | `CHECKIN` | Check-in-Liste des aktiven Turniersystems |
 | `TEILNEHMER` | Teilnehmerliste des aktiven Turniersystems |
@@ -73,6 +73,7 @@ Webserver-Port muss also nicht pro Turniersystem neu konfiguriert werden.
 | `POULE_KO_A` / `POULE_KO_B` | Poule-A/B-spezifisch: K.-O.-Feld A bzw. B |
 | `KASKADE_FELD_A` … `_D` | Kaskaden-K.O.-spezifisch: einzelnes Feld |
 | `JGJ_FINALRUNDE_D` | Jeder-gegen-Jeden-spezifisch: Finalrunde Gruppe D |
+| `TRAINING_AUSLOSUNG` | [Training](Training): das Blatt „Training Auslosung“ mit allen Spielen des Tages |
 
 Ältere Konfigurationen mit den früheren system-spezifischen Schlüsseln (z. B.
 `SPIELTAG_RANGLISTE`, `SCHWEIZER_RANGLISTE`, `JGJ_RANGLISTE`, `LIGA_RANGLISTE`,
