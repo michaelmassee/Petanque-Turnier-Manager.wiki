@@ -201,8 +201,22 @@ Gäste und Nachzügler kommen nur aus der Spieler-Datenbank: Im Trainingsdokumen
 **PétTurnMngr → Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**. Es sieht
 aus wie eine Spielrunde im Supermêlée:
 
-- eine Zeile pro Spiel: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
+- eine Zeile pro Begegnung: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
 - darunter eine **Kurzbilanz**, z. B. „37 Spieler · 14 Doubletten · 3 Tripletten“.
+
+### Mehrere Spiele mit denselben Formationen
+
+Es wird **einmal ausgelost**, gespielt werden danach mehrere Spiele: Die Formationen bleiben, nur die Gegner
+wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfiguration** bei **Anzahl Spiele** ein
+(1 bis 3, Standard 2).
+
+- Jedes Spiel steht als eigener Block untereinander („Training – Datum · Spiel 1“, „… · Spiel 2“) und beginnt beim
+  Drucken auf einer neuen Seite.
+- Ab Spiel 2 spielt möglichst niemand noch einmal gegen denselben Gegner. Lässt sich das nicht vermeiden (etwa bei
+  nur zwei Formationen), nennt die Kurzbilanz es, z. B. „Spiel 2: 1 Begegnungen wie in einem früheren Spiel“.
+- Geht die Zahl der Formationen nicht auf, hat in jedem Spiel möglichst eine andere Formation spielfrei.
+- Bahnen und Anwurf werden für jedes Spiel neu vergeben.
+- **Neu auslosen** lost immer den ganzen Tag neu aus, also Formationen und alle Spiele.
 
 Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
 (Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
@@ -230,6 +244,7 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
    aus einer **anderen Mannschaft** gelost.
 6. **Doublette gegen Triplette** gibt es nur als Notlösung. Die Kurzbilanz nennt solche Spiele, ebenso
    Spiele zweier Formationen derselben Mannschaft, wenn sich das nicht vermeiden lässt.
+7. **Ab dem zweiten Spiel** gilt zuerst: kein Gegner aus einem früheren Spiel. Danach gelten die Regeln 5 und 6.
 
 ### Sonderfälle
 
