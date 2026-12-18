@@ -218,6 +218,19 @@ wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfigur
 - Bahnen und Anwurf werden für jedes Spiel neu vergeben.
 - **Neu auslosen** lost immer den ganzen Tag neu aus, also Formationen und alle Spiele.
 
+### Spieler nach der Auslosung tauschen
+
+Die Formationen stehen in **Spiel 1**. Nur dort kannst du Spieler ändern; alle anderen Zellen des Blatts sind
+gegen versehentliches Überschreiben geschützt.
+
+- Klicke in eine Spielerzelle von Spiel 1 und wähle einen Namen aus der Liste. Die Liste enthält alle Spieler des
+  Blatts „Teilnehmer“. Einen Namen, der nicht darin steht, nimmt der PTM nach einer Warnung trotzdem an.
+- Spiel 2 und Spiel 3 übernehmen die Änderung automatisch, denn dort stehen dieselben Formationen.
+- Steht ein Spieler doppelt in Spiel 1, werden beide Zellen **rot**.
+- Unter der Kurzbilanz steht **„Nicht eingeteilt: …“**, solange ein anwesender Spieler in keiner Formation steht.
+- **Kommt jemand später**, setze ihn im Blatt „Teilnehmer“ auf anwesend und trage ihn in Spiel 1 in die freie dritte
+  Zelle einer Doublette ein. Daraus wird dann eine Triplette.
+
 ### Auslosung auf dem Monitor
 
 Über den [Webserver](Webserver) lässt sich die Auslosung im Vereinsheim auf einem Monitor zeigen. Wähle als
@@ -268,5 +281,5 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 
 - Anmeldung der Spielführer am Handy über [PTM-Online](PTM-Online)
 - Lieblingsbahnen der Mannschaften
-- Spieler nach der Auslosung verschieben, „wer gegen wen“ selbst festlegen
+- „Wer gegen wen“ selbst festlegen
 - Besonders wichtige Spiele hervorheben
