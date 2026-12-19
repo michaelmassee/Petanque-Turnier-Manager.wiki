@@ -11,9 +11,28 @@ kommen. Die Idee stammt aus [Issue #47](https://github.com/michaelmassee/Petanqu
 
 Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen: **Start (neuer
 Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einlesen**, **Auslosen** und die
-**Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. In der Toolbar startet **Weiter** bzw.
-**Neu auslosen** die Auslosung; über den Start-Button in einem leeren Dokument lässt sich Training wie ein Turnier
-auswählen.
+**Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. Über den Start-Button in einem leeren
+Dokument lässt sich Training wie ein Turnier auswählen.
+
+### Toolbar und Turniermodus
+
+Die Toolbar-Buttons bedeuten im Training dasselbe wie bei den Turnieren:
+
+| Button | Im Training |
+|---|---|
+| **Weiter**, **Neu auslosen** | Auslosen |
+| **Checkin** | Blatt „Teilnehmer“ (die Anwesenheitsliste) neu aufbauen und anzeigen |
+| **Spieler-DB: Meldungen übernehmen** | Gäste und Nachzügler eintragen |
+| **Nächster Spieltag** (Spieltag-Leiste) | Start (neuer Trainingstag) |
+| Konfiguration, Bahnen, Drucken, Webserver | wie bei den Turnieren |
+
+Meldeliste aktualisieren, Teilnehmer, Abschluss, Vorrunden-Rangliste und Gesamtrangliste gibt es im Training nicht.
+Spielführer-Dateien erstellen und einlesen, die Spieler-Datenbank und „Mein Verein“ erreichst du über das Menü.
+
+Der **Turniermodus** funktioniert wie bei den Turnieren: Er blendet Menü und Leisten aus und schützt die Blätter
+„Teilnehmer“ und „Training Auslosung“ gegen versehentliches Überschreiben. Ausfüllen lassen sich dann nur die farbig
+hinterlegten Zellen. Für Menübefehle schaltest du ihn kurz über den Toolbar-Button aus. Ohne Turniermodus sind die
+Blätter nicht geschützt.
 
 ## Ablauf
 
@@ -64,7 +83,7 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
 
 ## Start (neuer Trainingstag)
 
-**PétTurnMngr → Training → Start (neuer Trainingstag)** fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
+**PétTurnMngr → Training → Start (neuer Trainingstag)** (in der Toolbar: **Nächster Spieltag**) fragt nach dem Verein und seinen Mannschaften (Häkchenliste).
 Beim ersten Mal sind alle Mannschaften angehakt; danach merkt sich das Dokument Verein und Auswahl. Ist unter
 **Extras → Optionen → PétTurnMngr → Mein Verein** ein Verein eingetragen, ist er beim ersten
 Mal vorausgewählt (siehe [Konfiguration](Konfiguration#mein-verein)). Ein neues Trainingsdokument übernimmt
@@ -82,7 +101,7 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
   falls eines hinterlegt ist (auch auf dem Blatt „Training Auslosung“).
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
-- Das Blatt ist **geschützt** (ohne Passwort). Ausfüllen lassen sich nur **Mannschaft** (Auswahl, siehe
+- Ausfüllen sollst du nur **Mannschaft** (Auswahl, siehe
   [Spieler umsetzen](#spieler-umsetzen)), **Anwesend** (Auswahl „x“) und **Formation**; sie sind farbig
   hinterlegt. Vor- und Nachname kommen aus der Spieler-Datenbank. Steht derselbe Name zweimal im Blatt, wird
   er rot markiert.
@@ -151,7 +170,8 @@ LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht 
 | Hans | Müller | | |
 | Petra | Klein | | |
 
-Die Namen sind gesperrt; ausfüllen lassen sich nur „Anwesend“ (Auswahl „x“) und „Formation“. Liegen im Ordner
+Ausfüllen sollen die Spielführer nur „Anwesend“ (Auswahl „x“) und „Formation“. Ein geänderter Name wird beim
+Einlesen nicht übernommen, sondern als unbekannt gemeldet. Liegen im Ordner
 schon Dateien mit gleichem Namen, kommt eine Rückfrage. Bei „Nein“ wird keine einzige Datei geschrieben.
 
 Die Datei kann der Spielführer an jedem Trainingstag wiederverwenden. Neu erstellen muss man sie nur, wenn
@@ -220,8 +240,8 @@ wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfigur
 
 ### Spieler nach der Auslosung tauschen
 
-Die Formationen stehen in **Spiel 1**. Nur dort kannst du Spieler ändern; alle anderen Zellen des Blatts sind
-gegen versehentliches Überschreiben geschützt.
+Die Formationen stehen in **Spiel 1**. Nur dort kannst du Spieler ändern; im Turniermodus sind alle anderen Zellen
+des Blatts gegen versehentliches Überschreiben geschützt.
 
 - Klicke in eine Spielerzelle von Spiel 1 und wähle einen Namen aus der Liste. Die Liste enthält alle Spieler des
   Blatts „Teilnehmer“. Einen Namen, der nicht darin steht, nimmt der PTM nach einer Warnung trotzdem an.
