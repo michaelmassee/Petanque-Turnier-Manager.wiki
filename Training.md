@@ -77,7 +77,10 @@ wählen, dann Mannschaften anlegen, umbenennen oder löschen.
   erlaubt sind Buchstaben, Ziffern und `. - & ' / ( ) ,`.
 - Die Spielersuche hat einen Filter **Mannschaft**; ist eine Mannschaft gewählt und das Suchfeld leer, zeigt
   die Liste alle ihre Spieler.
-- Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit, ebenso die Angaben
+- **Lieblingsbahnen**: Mannschaft wählen und auf **Lieblingsbahnen** klicken, z. B. `1-3` oder `4, 5, 6` (wie
+  die gesperrten Bahnen). Ein leeres Feld löscht sie. Die Liste zeigt sie hinter dem Namen. Beim Auslosen bekommt
+  eine Begegnung bevorzugt eine Bahn ihrer Mannschaften (siehe [Auslosen](#lieblingsbahnen)).
+- Export und Import im JSON-Format sowie die Datensicherung nehmen die Mannschaften mit Lieblingsbahnen mit, ebenso die Angaben
   von der Seite [Mein Verein](Konfiguration#mein-verein) (Vereinsdaten, Logo, Bahnen). CSV und Calc-Export
   enthalten sie nicht. Die Web-Ansicht zeigt die Mannschaft als Spalte und als Filter.
 
@@ -269,6 +272,18 @@ die die Zeile nennt.
 Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 überschreibt die alte Auslosung nach einer Rückfrage, etwa wenn noch jemand dazukommt.
 
+### Lieblingsbahnen
+
+Haben die Vereinsmannschaften [Lieblingsbahnen](#vereinsmannschaften-in-der-spieler-datenbank), vergibt der PTM
+die Bahnen so:
+
+- In **Spiel 1** (und Spiel 3) bekommt eine Begegnung bevorzugt eine freie Bahn aus dem Bereich der Mannschaft A,
+  in **Spiel 2** aus dem der Mannschaft B. Ist dort keine frei, eine aus dem Bereich der anderen Mannschaft.
+- Die übrigen Begegnungen bekommen die restlichen Bahnen, aufsteigend oder zufällig wie eingestellt.
+- Gesperrte Bahnen bleiben gesperrt. Gäste haben keine Lieblingsbahnen.
+- Das gilt nur, wenn der PTM die Bahnen vergibt (Bahnspalte „durchnummerieren“ oder „zufällig“). Die
+  Lieblingsbahnen liest der PTM beim Auslosen aus der Spieler-Datenbank; Änderungen gelten also sofort.
+
 ### Nach welchen Regeln wird ausgelost?
 
 1. **Doubletten haben Vorrang.** Tripletten gibt es nur, wenn es sonst nicht aufgeht.
@@ -300,6 +315,5 @@ Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
 ## Geplant für später
 
 - Anmeldung der Spielführer am Handy über [PTM-Online](PTM-Online)
-- Lieblingsbahnen der Mannschaften
 - „Wer gegen wen“ selbst festlegen
 - Besonders wichtige Spiele hervorheben
