@@ -32,15 +32,16 @@ Spielführer-Dateien erstellen und einlesen, die Spieler-Datenbank und „Mein V
 Der **Turniermodus** funktioniert wie bei den Turnieren: Er blendet Menü und Leisten aus und schützt die Blätter
 „Teilnehmer“ und „Training Auslosung“ gegen versehentliches Überschreiben. Ausfüllen lassen sich dann nur die farbig
 hinterlegten Zellen. Für Menübefehle schaltest du ihn kurz über den Toolbar-Button aus. Ohne Turniermodus sind die
-Blätter nicht geschützt.
+Blätter nicht geschützt. Ist die Option **„Turniermodus nach jeder Aktion automatisch aktivieren“** eingeschaltet,
+schaltet er sich auch im Training nach einer Aktion wie dem Auslosen von selbst ein.
 
 ## Ablauf
 
 Alle Stammdaten stehen in der **Spieler-Datenbank** des PTM. Das Trainingsdokument enthält nur den
 Trainingstag.
 
-1. Einmalig in der Spieler-Datenbank: Vereinsmannschaften anlegen und die Spieler zuordnen
-   (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)). Empfehlenswert: unter
+1. Einmalig in der Spieler-Datenbank: Vereinsmannschaften anlegen, die Spieler zuordnen und bei Bedarf
+   Lieblingsbahnen eintragen (siehe [unten](#vereinsmannschaften-in-der-spieler-datenbank)). Empfehlenswert: unter
    **Extras → Optionen → PétTurnMngr → Mein Verein** den eigenen Verein und die Bahnen des Platzes eintragen
    (siehe [Konfiguration](Konfiguration#mein-verein)).
 2. **Start (neuer Trainingstag)**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
@@ -50,7 +51,8 @@ Trainingstag.
 5. **Spielführer-Dateien einlesen**.
 6. Gäste und Nachzügler über den Toolbar-Button **Spieler-DB: Meldungen übernehmen** dazunehmen
    (siehe [Gäste](#gäste)).
-7. **Auslosen** und das Blatt „Training Auslosung“ drucken.
+7. **Auslosen** und das Blatt „Training Auslosung“ drucken oder über den [Webserver](#auslosung-auf-dem-monitor)
+   auf einem Monitor zeigen.
 
 Schritt 3 bis 5 sind freiwillig: Der Admin kann die Anwesenden auch direkt im Blatt „Teilnehmer“ abhaken.
 
@@ -60,7 +62,8 @@ Wer mitspielen soll, muss in der Spieler-Datenbank stehen. Fehlt jemand, wird er
 ## Vereinsmannschaften in der Spieler-Datenbank
 
 **PétTurnMngr → Spieler-DB → Vereinsmannschaften** verwaltet die Mannschaften eines Vereins: oben den Verein
-wählen, dann Mannschaften anlegen, umbenennen oder löschen.
+wählen, dann Mannschaften anlegen, umbenennen oder löschen. Derselbe Dialog öffnet sich auch über den Knopf
+**Vereinsmannschaften verwalten** auf der Seite [Mein Verein](Konfiguration#mein-verein).
 
 - Jede Mannschaft gehört zu genau einem Verein. Der Name darf in einem Verein nur einmal vorkommen; zwei
   Vereine dürfen gleich benannte Mannschaften haben.
@@ -104,9 +107,10 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
   falls eines hinterlegt ist (auch auf dem Blatt „Training Auslosung“).
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
-- Ausfüllen sollst du nur **Mannschaft** (Auswahl, siehe
+- Ausfüllen musst du nur **Mannschaft** (Auswahl, siehe
   [Spieler umsetzen](#spieler-umsetzen)), **Anwesend** (Auswahl „x“) und **Formation**; sie sind farbig
-  hinterlegt. Vor- und Nachname kommen aus der Spieler-Datenbank. Steht derselbe Name zweimal im Blatt, wird
+  hinterlegt; im [Turniermodus](#toolbar-und-turniermodus) lassen sich nur diese Zellen ändern. Vor- und
+  Nachname kommen aus der Spieler-Datenbank. Steht derselbe Name zweimal im Blatt, wird
   er rot markiert.
 - Eine ausgeblendete Spalte enthält die Nummer des Spielers in der Spieler-Datenbank.
 
@@ -227,6 +231,17 @@ aus wie eine Spielrunde im Supermêlée:
 - eine Zeile pro Begegnung: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
 - darunter eine **Kurzbilanz**, z. B. „37 Spieler · 14 Doubletten · 3 Tripletten“.
 
+Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
+(Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
+eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind.
+
+Ein anwesender Spieler, der nicht aus der Spieler-Datenbank stammt, bricht das Auslosen mit einer Meldung ab,
+die die Zeile nennt.
+
+Das Blatt kann direkt gedruckt werden. Erneutes Auslosen (auch über **Neu auslosen** in der Toolbar)
+überschreibt die alte Auslosung nach einer Rückfrage, etwa wenn noch jemand dazukommt. Wer nach der Auslosung
+kommt, lässt sich aber auch ohne neue Auslosung [nachtragen](#spieler-nach-der-auslosung-tauschen).
+
 ### Mehrere Spiele mit denselben Formationen
 
 Es wird **einmal ausgelost**, gespielt werden danach mehrere Spiele: Die Formationen bleiben, nur die Gegner
@@ -236,7 +251,7 @@ wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfigur
 - Jedes Spiel steht als eigener Block untereinander („Training – Datum · Spiel 1“, „… · Spiel 2“) und beginnt beim
   Drucken auf einer neuen Seite.
 - Ab Spiel 2 spielt möglichst niemand noch einmal gegen denselben Gegner. Lässt sich das nicht vermeiden (etwa bei
-  nur zwei Formationen), nennt die Kurzbilanz es, z. B. „Spiel 2: 1 Begegnungen wie in einem früheren Spiel“.
+  nur zwei Formationen), nennt die Kurzbilanz die Zahl der Begegnungen, die es in einem früheren Spiel schon gab.
 - Geht die Zahl der Formationen nicht auf, hat in jedem Spiel möglichst eine andere Formation spielfrei.
 - Bahnen und Anwurf werden für jedes Spiel neu vergeben.
 - **Neu auslosen** lost immer den ganzen Tag neu aus, also Formationen und alle Spiele.
@@ -261,16 +276,6 @@ Tabelle **„Training Auslosung“**. Eine Monitor-Einstellung aus dem Turnierbe
 zeigt im Training ebenfalls die Auslosung, ohne dass du etwas umstellen musst. Angezeigt wird das ganze Blatt mit
 allen Spielen untereinander; passt es nicht auf den Bildschirm, hilft ein kleinerer **Zoom** in der
 Webserver-Konfiguration. Das Blatt „Teilnehmer“ wird nicht angezeigt.
-
-Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
-(Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
-eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind.
-
-Ein anwesender Spieler, der nicht aus der Spieler-Datenbank stammt, bricht das Auslosen mit einer Meldung ab,
-die die Zeile nennt.
-
-Das Blatt kann direkt gedruckt werden. Erneutes Auslosen
-überschreibt die alte Auslosung nach einer Rückfrage, etwa wenn noch jemand dazukommt.
 
 ### Lieblingsbahnen
 
