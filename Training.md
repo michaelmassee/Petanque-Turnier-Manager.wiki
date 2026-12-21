@@ -455,7 +455,9 @@ Spielrunden im Supermêlée.
 
 Ein Rundenblatt sieht aus wie eine Spielrunde im Supermêlée:
 
-- eine Zeile pro Begegnung: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
+- eine Zeile pro Begegnung: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B;
+  sortiert wie im Supermêlée: erst die Doubletten-Spiele, dann Doublette gegen Triplette (die Doublette steht links),
+  dann die Tripletten-Spiele, eine spielfreie Formation ganz unten,
 - darunter die **Kurzbilanz** der Runde, z. B. „16 Spieler · 8 Doubletten · 0 Tripletten“.
 
 Die Seiten A und B bezeichnen die beiden Formationen einer Begegnung. Sie sind keine festen Bezeichnungen
