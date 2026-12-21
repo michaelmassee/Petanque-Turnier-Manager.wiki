@@ -219,7 +219,7 @@ Verein betrifft:
 
 Belegt wird der Verein außerdem beim Erfassen eines neuen Spielers und in „Vereinsmannschaften verwalten“. Fehlt
 er in der Datenbank (etwa nach deren Austausch), legt der PTM ihn dabei wieder an. Das **Logo** erscheint links in
-der Druckkopfzeile der Training-Blätter „Teilnehmer“ und „Training Auslosung“ (1,5 cm hoch). Kürzel, Farbe und
+der Druckkopfzeile der Training-Blätter „Teilnehmer“ und der Runden (1,5 cm hoch). Kürzel, Farbe und
 Kontakt werden vorerst nur gespeichert.
 
 Der Vereinsname gilt für diesen Rechner; alle übrigen Angaben stehen in der

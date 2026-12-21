@@ -73,7 +73,7 @@ Webserver-Port muss also nicht pro Turniersystem neu konfiguriert werden.
 | `POULE_KO_A` / `POULE_KO_B` | Poule-A/B-spezifisch: K.-O.-Feld A bzw. B |
 | `KASKADE_FELD_A` … `_D` | Kaskaden-K.O.-spezifisch: einzelnes Feld |
 | `JGJ_FINALRUNDE_D` | Jeder-gegen-Jeden-spezifisch: Finalrunde Gruppe D |
-| `TRAINING_AUSLOSUNG` | [Training](Training): das Blatt „Training Auslosung“ mit allen Spielen des Tages |
+| `TRAINING_RUNDE` | [Training](Training): die neueste Runde („Aktuelle Trainingsrunde“) |
 
 Ältere Konfigurationen mit den früheren system-spezifischen Schlüsseln (z. B.
 `SPIELTAG_RANGLISTE`, `SCHWEIZER_RANGLISTE`, `JGJ_RANGLISTE`, `LIGA_RANGLISTE`,

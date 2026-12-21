@@ -19,12 +19,13 @@ ist, wird als **Gast** geführt und kann ebenfalls mitspielen.
 
 Die Trainingsleitung sammelt die Anwesenheit, übernimmt die Wünsche der Spielführer und erstellt einen
 gemeinsamen Spielplan. Die Spielführer können ihre Angaben entweder an die Trainingsleitung weitergeben oder
-in einer eigenen Tabellendatei ausfüllen. Standardmäßig entstehen **zwei Spiele mit denselben Formationen**;
-die Gegner wechseln nach Möglichkeit. Einstellbar sind ein bis drei Spiele.
+in einer eigenen Tabellendatei ausfüllen. Gespielt wird in **Runden**, so viele, wie der Abend hergibt; jede
+Runde steht auf einem eigenen Blatt. Feste Formationen bleiben zusammen, alle anderen Spieler werden in jeder
+Runde neu gemischt, und die Gegner wechseln nach Möglichkeit.
 
 Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen: **Start (neuer
-Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einlesen**, **Auslosen** und die
-**Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. Über den Start-Button in einem leeren
+Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einlesen**, **Nächste Runde auslosen**,
+**Aktuelle Runde neu auslosen** und die **Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. Über den Start-Button in einem leeren
 Dokument lässt sich Training wie ein Turnier auswählen.
 
 ### Inhalt dieser Anleitung
@@ -36,7 +37,7 @@ Dokument lässt sich Training wie ein Turnier auswählen.
 - [Spieler für einen Tag umsetzen](#spieler-umsetzen)
 - [Mit Spielführer-Dateien arbeiten](#spielführer-dateien)
 - [Gäste und Nachzügler übernehmen](#gäste)
-- [Auslosen und den Spielplan anpassen](#auslosen)
+- [Runden auslosen und den Spielplan anpassen](#runden-auslosen)
 - [Häufige Fragen und Probleme](#häufige-fragen-und-probleme)
 
 ### Toolbar und Turniermodus
@@ -45,7 +46,8 @@ Die Toolbar-Buttons bedeuten im Training dasselbe wie bei den Turnieren:
 
 | Button | Im Training |
 |---|---|
-| **Weiter**, **Neu auslosen** | Auslosen |
+| **Weiter** | Nächste Runde auslosen |
+| **Neu auslosen** | Aktuelle Runde neu auslosen |
 | **Checkin** | Blatt „Teilnehmer“ (die Anwesenheitsliste) neu aufbauen und anzeigen |
 | **Spieler-DB: Meldungen übernehmen** | Gäste und Nachzügler eintragen |
 | **Nächster Spieltag** (Spieltag-Leiste) | Start (neuer Trainingstag) |
@@ -55,15 +57,14 @@ Meldeliste aktualisieren, Teilnehmer, Abschluss, Vorrunden-Rangliste und Gesamtr
 Spielführer-Dateien erstellen und einlesen, die Spieler-Datenbank und „Mein Verein“ erreichst du über das Menü.
 
 Der **Turniermodus** funktioniert wie bei den Turnieren: Er blendet Menü und Leisten aus und schützt die Blätter
-„Teilnehmer“ und „Training Auslosung“ gegen versehentliches Überschreiben. Ausfüllen lassen sich dann nur die farbig
-hinterlegten Zellen. Für Menübefehle schaltest du ihn kurz über den Toolbar-Button aus. Ohne Turniermodus sind die
+„Teilnehmer“ und alle Runden gegen versehentliches Überschreiben. Ausfüllen lassen sich dann nur die farbig
+hinterlegten Zellen im Blatt „Teilnehmer“. Für Menübefehle schaltest du ihn kurz über den Toolbar-Button aus. Ohne Turniermodus sind die
 Blätter nicht geschützt. Ist die Option **„Turniermodus nach jeder Aktion automatisch aktivieren“** eingeschaltet,
 schaltet er sich auch im Training nach einer Aktion wie dem Auslosen von selbst ein.
 
 **Checkin** zeigt die Anwesenheitsliste an. Der Button hakt die Spieler nicht automatisch ab.
-Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit und Formation; im Spielplan
-lassen sich die Spielernamen von Spiel 1 ändern. Bei manueller Bahnvergabe ist zusätzlich die Bahnspalte
-editierbar. Die Namen in Spiel 2 und 3 werden aus Spiel 1 übernommen.
+Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit und Formation. Die Blätter der
+Runden sind nicht zum Bearbeiten gedacht und im Turniermodus vollständig geschützt.
 
 ## Ablauf
 
@@ -81,8 +82,8 @@ Trainingstag.
 5. **Spielführer-Dateien einlesen**.
 6. Gäste und Nachzügler über den Toolbar-Button **Spieler-DB: Meldungen übernehmen** dazunehmen
    (siehe [Gäste](#gäste)).
-7. **Auslosen** und das Blatt „Training Auslosung“ drucken oder über den [Webserver](#auslosung-auf-dem-monitor)
-   auf einem Monitor zeigen.
+7. **Nächste Runde auslosen** und das Blatt der Runde drucken oder über den [Webserver](#runde-auf-dem-monitor)
+   auf einem Monitor zeigen. Für jede weitere Runde wieder **Nächste Runde auslosen**.
 
 Schritt 3 bis 5 sind freiwillig: Der Admin kann die Anwesenden auch direkt im Blatt „Teilnehmer“ abhaken.
 
@@ -95,15 +96,16 @@ Die 1. und 2. Mannschaft haben jeweils vier Anwesende. In jeder Mannschaft solle
 getestet werden. Die Spielführer geben den ersten beiden Spielern die Formation `1`, den beiden anderen
 die Formation `2`. Nach dem Einlesen gibt es vier Formationen.
 
-Ein möglicher Plan für zwei Spiele sieht so aus:
+Ein möglicher Plan für zwei Runden sieht so aus:
 
-| Spiel | Begegnung 1 | Begegnung 2 |
+| Runde | Begegnung 1 | Begegnung 2 |
 |---|---|---|
 | 1 | 1. Mannschaft / Formation 1 gegen 2. Mannschaft / Formation 1 | 1. Mannschaft / Formation 2 gegen 2. Mannschaft / Formation 2 |
 | 2 | 1. Mannschaft / Formation 1 gegen 2. Mannschaft / Formation 2 | 1. Mannschaft / Formation 2 gegen 2. Mannschaft / Formation 1 |
 
-Die Partner bleiben zusammen und lernen zwei verschiedene Gegner kennen. Die konkrete Reihenfolge und
-Bahnvergabe können anders ausfallen. Ohne feste Formationsnummern stellt der PTM die Doubletten selbst zusammen.
+Die festen Partner bleiben zusammen und lernen zwei verschiedene Gegner kennen. Die konkrete Reihenfolge und
+Bahnvergabe können anders ausfallen. Ohne feste Formationsnummern stellt der PTM die Doubletten in jeder Runde
+neu zusammen, möglichst mit Partnern, mit denen man an diesem Abend noch nicht gespielt hat.
 
 ### Wer macht was?
 
@@ -113,7 +115,7 @@ Bahnvergabe können anders ausfallen. Ohne feste Formationsnummern stellt der PT
 | Trainingstag und Teilnehmerliste vorbereiten | Verein und Mannschaften wählen | Mannschaftsaufstellung prüfen |
 | Anwesenheit und gewünschte Formationen erfassen | Direkt eintragen oder Dateien einlesen | Eigene Datei ausfüllen und speichern |
 | Gäste und Nachzügler aufnehmen | Aus der Spieler-Datenbank übernehmen | Trainingsleitung informieren |
-| Auslosen und aushängen | Bilanz kontrollieren, drucken oder Monitor einschalten | Aufstellung mit den Spielern prüfen |
+| Runden auslosen und aushängen | Bilanz kontrollieren, drucken oder Monitor einschalten | Aufstellung mit den Spielern prüfen |
 
 ## Vereinsmannschaften in der Spieler-Datenbank
 
@@ -182,7 +184,7 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
 | 2. Mannschaft | Anna | Weber | | |
 
 - Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken, links das Logo von „Mein Verein“,
-  falls eines hinterlegt ist (auch auf dem Blatt „Training Auslosung“).
+  falls eines hinterlegt ist (auch auf den Blättern der Runden).
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
 - Ausfüllen musst du nur **Mannschaft** (Auswahl, siehe
@@ -194,14 +196,14 @@ Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument
 
 Ruft man den Befehl in einem schon vorbereiteten Dokument erneut auf, beginnt nach einer Rückfrage ein
 **neuer Trainingstag**: Der Stand wird frisch aus der Datenbank geholt, Anwesend, Formation und Gäste werden
-geleert und die alte Auslosung gelöscht. Ein Dokument kann so die ganze Saison verwendet werden.
+geleert und alle Runden gelöscht. Ein Dokument kann so die ganze Saison verwendet werden.
 
 In einem Dokument mit einem Turnier (Supermêlée, Schweizer System, …) funktioniert der Befehl nicht.
 Für das Training ist also ein eigenes Dokument nötig.
 
 **Empfehlung für die Ablage:** Speichere das Trainingsdokument als ODS-Datei mit Datum, zum Beispiel
 `Training 2026-12-19.ods`. Wenn du die Aufstellungen früherer Abende behalten möchtest, lege vor dem nächsten
-Training eine Kopie an. „Start (neuer Trainingstag)“ führt kein Archiv der alten Auslosungen.
+Training eine Kopie an. „Start (neuer Trainingstag)“ führt kein Archiv der alten Runden.
 
 ### Anwesenheit eintragen
 
@@ -394,32 +396,35 @@ Fehlt der Gast noch in der Datenbank, erfasse ihn zuerst dort und öffne danach 
 Für ein gelegentliches Mitspielen braucht er keine Vereinsmannschaft. Ein Spieler eines fremden Vereins
 bleibt Gast, auch wenn seine dortige Mannschaft zufällig denselben Namen wie eine deiner Mannschaften hat.
 
-**Vor der Auslosung** genügt die Übernahme: Der neue Teilnehmer wird als anwesend eingetragen und beim
-Auslosen berücksichtigt. **Nach der Auslosung** aktualisiert die Übernahme zunächst nur die Teilnehmerliste.
-Dann musst du den Spieler noch [im Spielplan nachtragen](#spieler-nach-der-auslosung-tauschen) oder den ganzen
-Tag neu auslosen.
+Der neue Teilnehmer wird als anwesend eingetragen und ab der **nächsten Runde** berücksichtigt. Soll er schon in
+der laufenden Runde mitspielen, lose sie mit **Aktuelle Runde neu auslosen** neu aus (siehe
+[Zuspätkommer](#ändern-zuspätkommer-und-abmeldungen)).
 
-## Auslosen
+## Runden auslosen
 
-**PétTurnMngr → Training → Auslosen** lost alle Anwesenden aus und erzeugt das Blatt **„Training Auslosung“**. Es sieht
-aus wie eine Spielrunde im Supermêlée:
+Jede Runde bekommt ein **eigenes Blatt** „Training 1. Runde“, „Training 2. Runde“ und so weiter, wie die
+Spielrunden im Supermêlée.
+
+- **PétTurnMngr → Training → Nächste Runde auslosen** (Toolbar: **Weiter**) lost die Anwesenden aus und legt das
+  Blatt der nächsten Runde an.
+- **PétTurnMngr → Training → Aktuelle Runde neu auslosen** (Toolbar: **Neu auslosen**) lost nur die letzte Runde
+  nach einer Rückfrage neu aus. Frühere Runden bleiben unverändert.
+
+Ein Rundenblatt sieht aus wie eine Spielrunde im Supermêlée:
 
 - eine Zeile pro Begegnung: **Bahn**, **Anwurf** (●, A oder B), die Spieler von Mannschaft A und von Mannschaft B,
-- unter dem letzten Spielblock eine gemeinsame **Kurzbilanz**, z. B. „16 Spieler · 8 Doubletten · 0 Tripletten“.
+- darunter die **Kurzbilanz** der Runde, z. B. „16 Spieler · 8 Doubletten · 0 Tripletten“.
 
 Die Seiten A und B bezeichnen die beiden Formationen einer Begegnung. Sie sind keine festen Bezeichnungen
 für die 1. und 2. Vereinsmannschaft. Ergebnisspalten gibt es im Training nicht.
 
 Bahnspalte, Anwurf und Farben stellst du wie bei den Turnieren unter **PétTurnMngr → Konfiguration** ein
 (Bahnen: Standard „durchnummerieren“; „Anwurf auslosen“ ist ausgeschaltet, bis du es einschaltest). Den Bahnvorrat
-eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind.
+eines neuen Trainingsdokuments übernimmt der PTM aus „Mein Verein“, sofern dort Bahnen eingetragen sind. Bahnen und
+Anwurf werden in jeder Runde neu vergeben.
 
 Ein anwesender Spieler, der nicht aus der Spieler-Datenbank stammt, bricht das Auslosen mit einer Meldung ab,
 die die Zeile nennt.
-
-Das Blatt kann direkt gedruckt werden. Erneutes Auslosen (auch über **Neu auslosen** in der Toolbar)
-überschreibt die alte Auslosung nach einer Rückfrage, etwa wenn noch jemand dazukommt. Wer nach der Auslosung
-kommt, lässt sich aber auch ohne neue Auslosung [nachtragen](#spieler-nach-der-auslosung-tauschen).
 
 ### Vor dem Auslosen kontrollieren
 
@@ -427,90 +432,63 @@ kommt, lässt sich aber auch ohne neue Auslosung [nachtragen](#spieler-nach-der-
 - Stimmen die Tagesmannschaften und gewünschten Formationen?
 - Sind mindestens **vier** Personen anwesend?
 - Gibt es rote Formationszellen oder Hinweise auf mehr als drei Anwesende in einer Formation?
-- Stimmen Anzahl Spiele, Bahnen und gesperrte Bahnen?
+- Stimmen Bahnen und gesperrte Bahnen?
 
-Die Auslosung liest den aktuellen Stand des Blatts „Teilnehmer“. Änderungen dort schreiben einen schon
-vorhandenen Spielplan nicht von selbst um. Beim erneuten Auslosen werden nach der Rückfrage auch alle
-manuellen Änderungen im bisherigen Plan ersetzt.
+Jede Runde liest den aktuellen Stand des Blatts „Teilnehmer“. Änderungen dort schreiben eine schon vorhandene
+Runde nicht von selbst um; sie gelten ab der nächsten (oder der neu ausgelosten) Runde.
 
-### Mehrere Spiele mit denselben Formationen
+### Wechselnde Mitspieler und Gegner
 
-Es wird **einmal ausgelost**, gespielt werden danach mehrere Spiele: Die Formationen bleiben, nur die Gegner
-wechseln. Wie viele Spiele es sind, stellst du unter **PétTurnMngr → Konfiguration** bei **Anzahl Spiele** ein
-(1 bis 3, Standard 2).
+Jede Runde wird aus den Spielern gelost, die im Blatt „Teilnehmer“ **gerade anwesend** sind:
 
-- Jedes Spiel steht als eigener Block untereinander („Training – Datum · Spiel 1“, „… · Spiel 2“) und beginnt beim
-  Drucken auf einer neuen Seite.
-- Ab Spiel 2 spielt möglichst niemand noch einmal gegen denselben Gegner. Lässt sich das nicht vermeiden (etwa bei
-  nur zwei Formationen), nennt die Kurzbilanz die Zahl der Begegnungen, die es in einem früheren Spiel schon gab.
-- Geht die Zahl der Formationen nicht auf, hat in jedem Spiel möglichst eine andere Formation spielfrei.
-- Bahnen und Anwurf werden für jedes Spiel neu vergeben.
-- **Neu auslosen** lost immer den ganzen Tag neu aus, also Formationen und alle Spiele.
+- **Feste Formationen** (Spalte „Formation“) bleiben in jeder Runde zusammen.
+- Alle anderen werden in jeder Runde **neu gemischt**. Der PTM merkt sich, wer schon mit wem und gegen wen gespielt
+  hat, und vermeidet zuerst gleiche Mitspieler, dann gleiche Gegner. Lässt sich das nicht vermeiden, nennt die
+  Kurzbilanz die Zahl der Spielerpaare, die schon zusammen bzw. gegeneinander gespielt haben.
+- Damit sich Gegner möglichst nicht wiederholen, spielen ab der zweiten Runde auch Formationen derselben Mannschaft
+  gegeneinander; die Kurzbilanz nennt solche Spiele.
+- Geht die Zahl der Formationen nicht auf, hat möglichst jemand spielfrei, der bisher noch nicht spielfrei war.
 
-Auch die automatisch gebildeten Formationen bleiben über die Spiele des Tages zusammen. Wer in Spiel 1
-mit Anna eine Doublette bildet, spielt in Spiel 2 und 3 ebenfalls mit Anna. Es wird also kein neues
-Supermêlée mit wechselnden Partnern pro Spiel erstellt.
+### Ändern, Zuspätkommer und Abmeldungen
 
-### Spieler nach der Auslosung tauschen
+Die Rundenblätter sind **nicht zum Bearbeiten** gedacht: Es gibt dort keine Eingabezellen, und im Turniermodus sind
+sie vollständig geschützt. Änderungen machst du im Blatt „Teilnehmer“:
 
-Die Formationen stehen in **Spiel 1**. Änderungen der Spielernamen nimmst du dort vor; die Spielerzellen
-von Spiel 2 und 3 sind im Turniermodus geschützt. Bei manueller Bahnvergabe bleibt außerdem die Bahnspalte editierbar.
-
-- Klicke in eine Spielerzelle von Spiel 1 und wähle einen Namen aus der Liste. Die Liste enthält alle Spieler des
-  Blatts „Teilnehmer“. Einen Namen, der nicht darin steht, nimmt der PTM nach einer Warnung trotzdem an.
-- Spiel 2 und Spiel 3 übernehmen die Änderung automatisch, denn dort stehen dieselben Formationen.
-- Steht ein Spieler doppelt in Spiel 1, werden beide Zellen **rot**.
-- Unter der Kurzbilanz steht **„Nicht eingeteilt: …“**, solange ein anwesender Spieler in keiner Formation steht.
-- **Kommt jemand später**, setze ihn im Blatt „Teilnehmer“ auf anwesend und trage ihn in Spiel 1 in die freie dritte
-  Zelle einer Doublette ein. Daraus wird dann eine Triplette.
-
-Beim **Tauschen** musst du beide bisherigen Plätze ändern. Wenn du Anna durch Petra ersetzt, prüfe auch
-Petras bisherigen Platz, damit Petra nicht doppelt und Anna nicht gar nicht eingeteilt ist. Als Kontrolle
-dienen die roten Namen und die Anzeige „Nicht eingeteilt“. Die freien dritten Spielerzellen bleiben auch
-bei Doubletten sichtbar, damit du einen Nachzügler ergänzen kannst.
-
-**Was wird dabei automatisch geändert?** Die Spielernamen derselben Formation werden in Spiel 2 und 3
-übernommen. Gegner, Bahnvergabe und die beim Auslosen erstellte Kurzbilanz werden durch einen manuellen
-Tausch oder eine Ergänzung **nicht neu berechnet**. Auch Anwesenheit und Formationsnummern im Blatt
-„Teilnehmer“ werden dadurch nicht angepasst. Prüfe den Plan daher nach Handänderungen; für eine vollständige
-Neuberechnung passt du die Teilnehmerliste an und lost neu aus.
-
-Wenn du einen Spieler aus einem schon begonnenen Abend entfernst oder nachträglich ergänzt, wirken Änderungen
-in Spiel 1 auch auf die weiteren Spielblöcke. Speichere bei Bedarf vorher eine Kopie des ursprünglichen Plans.
+- **Kommt jemand später**, setze ihn dort auf anwesend (oder übernimm ihn als [Gast](#gäste)). Er spielt ab der
+  nächsten Runde mit. Soll er schon in der laufenden Runde mitspielen, lose sie mit **Aktuelle Runde neu auslosen**
+  neu aus.
+- **Geht jemand früher**, nimm das `x` bei Anwesend weg. Ab der nächsten Runde wird er nicht mehr eingeteilt.
+- Formationen und Tagesmannschaften änderst du ebenso dort; sie gelten ab der nächsten (oder der neu ausgelosten)
+  Runde.
 
 ### Kurzbilanz und Hinweise verstehen
 
 | Hinweis | Bedeutung und nächster Schritt |
 |---|---|
-| Spieler / Doubletten / Tripletten | Anzahl Anwesender und gebildeter Formationen beim Auslosen |
+| Spieler / Doubletten / Tripletten | Anzahl Anwesender und gebildeter Formationen der Runde |
 | Doublette gegen Triplette | In diesen Begegnungen spielen zwei gegen drei Personen; Aufstellungen prüfen und Spielweise vor Ort absprechen |
 | Spiele innerhalb einer Mannschaft | Zwei Formationen derselben Vereinsmannschaft treffen aufeinander; Aufstellungen und Wünsche für diesen Abend prüfen |
 | Formation unvollständig, automatisch eingeteilt | Von einer gewünschten Formation ist nur eine Person anwesend; sie wurde dem automatischen Verfahren zugeordnet |
 | Zu einer festen Formation dazugenommen | Ein Restspieler musste einer festen Formation zugeteilt werden; die betroffene Aufstellung kontrollieren |
-| Eine Formation hat spielfrei | In diesem Spiel hat die Formation keinen Gegner und belegt keine Bahn |
-| Begegnungen wie in einem früheren Spiel | Diese Begegnungen kamen im Tagesplan schon vor; bei wenigen Formationen sind Wiederholungen nicht immer vermeidbar |
-| Nicht eingeteilt | Mindestens ein aktuell als anwesend markierter Teilnehmer fehlt in Spiel 1; Namen und freie Plätze kontrollieren |
-
-Bei mehreren Spielen sind die Hinweise zu Begegnungen mit **„Spiel 1:“**, **„Spiel 2:“** oder **„Spiel 3:“**
-versehen. Die Anzeige „Nicht eingeteilt“ reagiert auf die Namenseinträge; die übrige Kurzbilanz beschreibt
-den Stand der automatischen Auslosung und wird bei Handänderungen nicht neu gezählt.
+| Eine Formation hat spielfrei | In dieser Runde hat die Formation keinen Gegner und belegt keine Bahn |
+| Mitspieler-Paare wie in einer früheren Runde | So viele Spielerpaare stehen erneut zusammen in einer Formation; bei wenigen Anwesenden nicht immer vermeidbar |
+| Gegner-Paare wie in einer früheren Runde | So viele Spielerpaare stehen sich erneut als Gegner gegenüber; bei wenigen Formationen nicht immer vermeidbar |
 
 ### Drucken und aufbewahren
 
-Das Blatt „Teilnehmer“ kann als Anwesenheitsliste ausgedruckt werden. Der Spielplan steht auf
-„Training Auslosung“. Wähle vor dem Drucken das gewünschte Blatt und prüfe die Druckvorschau von Calc.
-Bei mehreren Spielen beginnt jeder weitere Spielblock auf einer neuen Druckseite; die gemeinsame Bilanz
-steht unter dem letzten Block. Das Vereinslogo erscheint in der Druckkopfzeile, wenn es hinterlegt ist.
+Das Blatt „Teilnehmer“ kann als Anwesenheitsliste ausgedruckt werden. Jede Runde steht auf ihrem eigenen
+Blatt „Training n. Runde“ mit ihrer Kurzbilanz. Wähle vor dem Drucken das gewünschte Blatt und prüfe die
+Druckvorschau von Calc. Das Vereinslogo erscheint in der Druckkopfzeile, wenn es hinterlegt ist.
 
 Speichere den fertigen Tagesstand als ODS-Datei, bevor du den nächsten Trainingstag beginnst.
 Für einen Aushang oder eine spätere Ansicht kannst du zusätzlich die normale PDF-Ausgabe von Calc verwenden.
 
-### Auslosung auf dem Monitor
+### Runde auf dem Monitor
 
-Über den [Webserver](Webserver) lässt sich die Auslosung im Vereinsheim auf einem Monitor zeigen. Wähle als
-Tabelle **„Training Auslosung“**. Eine Monitor-Einstellung aus dem Turnierbetrieb mit **„Aktuelle Spielrunde“**
-zeigt im Training ebenfalls die Auslosung, ohne dass du etwas umstellen musst. Angezeigt wird das ganze Blatt mit
-allen Spielen untereinander; passt es nicht auf den Bildschirm, hilft ein kleinerer **Zoom** in der
+Über den [Webserver](Webserver) lässt sich die laufende Runde im Vereinsheim auf einem Monitor zeigen. Wähle als
+Tabelle **„Aktuelle Trainingsrunde“**; angezeigt wird immer die neueste Runde. Eine Monitor-Einstellung aus dem
+Turnierbetrieb mit **„Aktuelle Spielrunde“** zeigt im Training ebenfalls die neueste Runde, ohne dass du etwas
+umstellen musst. Passt die Runde nicht auf den Bildschirm, hilft ein kleinerer **Zoom** in der
 Webserver-Konfiguration. Das Blatt „Teilnehmer“ wird nicht angezeigt.
 
 ### Bahnen einstellen
@@ -520,7 +498,7 @@ Unter **PétTurnMngr → Konfiguration** legst du die Bahnvergabe für das Train
 | Einstellung der Spielbahn-Spalte | Wirkung |
 |---|---|
 | Nur laufende Nr | Nummeriert die Begegnungen; die Nummern sind keine Bahnzuweisung |
-| Leere Spalte | Du trägst die Bahnen von Hand ein; die Bahnzellen sind auch im Turniermodus editierbar |
+| Leere Spalte | Die Bahnspalte bleibt leer; die Bahnen sprichst du vor Ort ab |
 | Durchnummerieren (1-n) | Der PTM vergibt Bahnen aufsteigend; Standard im Training |
 | Zufällig vergeben | Der PTM verteilt die verfügbaren Bahnen zufällig |
 
@@ -531,15 +509,15 @@ zur Verfügung. `0` bedeutet, dass kein begrenzter Bahnvorrat eingerichtet ist; 
 **Reichen die Bahnen nicht aus, plant der PTM im Training keine zeitversetzten Durchgänge.** Die Auslosung
 wird trotzdem erstellt und kann Bahnnummern oberhalb des eingetragenen Vorrats enthalten. Prüfe deshalb, ob
 für alle gleichzeitig angesetzten Begegnungen tatsächlich Bahnen vorhanden sind. Andernfalls musst du die
-Belegung und Spielzeiten selbst organisieren, zum Beispiel mit manueller Bahnvergabe.
+Belegung und Spielzeiten selbst organisieren.
 
 ### Lieblingsbahnen
 
 Haben die Vereinsmannschaften [Lieblingsbahnen](#vereinsmannschaften-in-der-spieler-datenbank), vergibt der PTM
 die Bahnen so:
 
-- In **Spiel 1** (und Spiel 3) bekommt eine Begegnung bevorzugt eine freie Bahn aus dem Bereich der Mannschaft A,
-  in **Spiel 2** aus dem der Mannschaft B. Ist dort keine frei, eine aus dem Bereich der anderen Mannschaft.
+- In der **1., 3., 5. … Runde** bekommt eine Begegnung bevorzugt eine freie Bahn aus dem Bereich der Mannschaft A,
+  in der **2., 4. … Runde** aus dem der Mannschaft B. Ist dort keine frei, eine aus dem Bereich der anderen Mannschaft.
 - Die übrigen Begegnungen bekommen die restlichen Bahnen, aufsteigend oder zufällig wie eingestellt.
 - Gesperrte Bahnen bleiben gesperrt. Gäste haben keine Lieblingsbahnen.
 - Das gilt nur, wenn der PTM die Bahnen vergibt (Bahnspalte „durchnummerieren“ oder „zufällig“). Die
@@ -548,8 +526,7 @@ die Bahnen so:
 Die Angaben werden für den **Verein des Trainingstags** gelesen. Ist ein begrenzter Bahnvorrat eingerichtet,
 werden Lieblingsbahnen außerhalb dieses Bereichs nicht als Wunsch berücksichtigt. Ein Bahnwunsch ist keine
 Reservierung: Treffen die Wünsche mehrerer Mannschaften aufeinander oder ist der Bereich schon belegt,
-vergibt der PTM eine andere Bahn. Manuelle Änderungen der Spieler im fertigen Plan lösen keine neue
-Berechnung der Lieblingsbahnen aus.
+vergibt der PTM eine andere Bahn.
 
 ### Nach welchen Regeln wird ausgelost?
 
@@ -572,13 +549,12 @@ Berechnung der Lieblingsbahnen aus.
    aus einer **anderen Mannschaft** gelost.
 6. **Doublette gegen Triplette** gibt es nur als Notlösung. Die Kurzbilanz nennt solche Spiele, ebenso
    Spiele zweier Formationen derselben Mannschaft, wenn sie im Plan vorkommen.
-7. **Ab dem zweiten Spiel** haben möglichst wenige wiederholte Begegnungen Vorrang vor den Wünschen nach
-   gleicher Formationsgröße und Gegnern aus anderen Mannschaften. Wiederholungen können dennoch notwendig
-   sein, zum Beispiel bei nur zwei Formationen.
+7. **Ab der zweiten Runde** gilt in dieser Reihenfolge: möglichst keine Mitspieler aus früheren Runden, dann
+   möglichst keine Gegner aus früheren Runden, danach gleiche Formationsgröße und Gegner aus anderen
+   Mannschaften. Wiederholungen können dennoch notwendig sein, zum Beispiel bei wenigen Anwesenden.
 
-Die Wünsche können sich widersprechen: Eine Paarung ohne Wiederholung kann etwa Doublette gegen Triplette
-erfordern. Prüfe deshalb die Kurzbilanz und den ausgegebenen Plan. Ein Wechsel der Partner zwischen den
-Spielen ist nicht Teil dieses Verfahrens.
+Die Wünsche können sich widersprechen: Eine Paarung ohne Wiederholung kann etwa Doublette gegen Triplette oder
+ein Spiel innerhalb einer Mannschaft erfordern. Prüfe deshalb die Kurzbilanz und den ausgegebenen Plan.
 
 ### Sonderfälle
 
@@ -588,7 +564,8 @@ Spielen ist nicht Teil dieses Verfahrens.
   vier Formationen brauchen mindestens 8. Ohne feste Vorgaben gibt es ein Spiel Doublette gegen Triplette,
   und eine Doublette hat spielfrei. Feste Formationen können zu einer anderen Verteilung führen,
   beispielsweise zwei feste Tripletten gegeneinander und ein einzelner Spieler ohne Gegner.
-- Gibt es nur feste Formationen und ist ihre Zahl ungerade, hat eine Formation spielfrei.
+- Gibt es nur feste Formationen und ist ihre Zahl ungerade, hat eine Formation spielfrei, in jeder Runde möglichst
+  eine andere.
 - **Feste Formation und einzelner Restspieler:** Findet sich kein Platz in einer automatischen Formation,
   kann der PTM eine feste Doublette zur Triplette ergänzen. Sind insgesamt nur eine feste Triplette und
   ein einzelner Spieler vorhanden, entstehen zwei Doubletten, damit überhaupt gespielt werden kann.
@@ -596,10 +573,10 @@ Spielen ist nicht Teil dieses Verfahrens.
   normalen Ablauf, ist aber keine Zusage, dass niemals ein Restspieler dazukommt.
 - Ein einzelner Restspieler neben mehreren festen Tripletten lässt sich nicht immer unterbringen,
   ohne eine feste Formation aufzulösen. Prüfe deshalb bei festen Vorgaben besonders die spielfreien
-  Einträge; eine Anwesenheitsmarkierung garantiert nicht, dass jeder in jedem Spiel einen Gegner erhält.
-- **Spielfrei ist nicht abwesend:** Die betroffene Formation bleibt im Tagesplan und kann in einem
-  weiteren Spiel wieder eingesetzt werden. Der PTM bevorzugt für die Pause dann eine Formation, die bisher
-  seltener spielfrei war; bei Gleichstand entscheidet der Zufall.
+  Einträge; eine Anwesenheitsmarkierung garantiert nicht, dass jeder in jeder Runde einen Gegner erhält.
+- **Spielfrei ist nicht abwesend:** Wer spielfrei hatte, spielt in der nächsten Runde wieder mit. Der PTM
+  bevorzugt für die Pause eine Formation, deren Spieler bisher seltener spielfrei waren, bei Gleichstand die
+  kleinere; sonst entscheidet der Zufall.
 - **Nur eine Vereinsmannschaft:** Training ist auch mit einer einzigen Vereinsmannschaft möglich.
   Begegnungen innerhalb dieser Mannschaft sind dann selbstverständlich. Bei festen Formationen und
   ungünstiger Spielerzahl kann ebenfalls eine Pause nötig sein.
@@ -619,21 +596,21 @@ Spielen ist nicht Teil dieses Verfahrens.
 | Eine Formation ist rot | Mehr als drei Anwesende derselben Mannschaft haben diese Nummer. Anwesenheit und Formationsnummern korrigieren. |
 | Gleiche Namen sind rot | Auf doppelte Einträge beziehungsweise gleichnamige Personen prüfen. Im Teilnehmerblatt sind Datenbanknummern die Identität; Spielführer-Dateien werden dagegen nach Namen abgeglichen. Doppelte Namen in einer solchen Datei verhindern ihr Einlesen. |
 | Es wird niemand oder zu wenig ausgelost | Mindestens vier Spieler müssen mit `x` als anwesend markiert sein. Eine Formationsnummer ersetzt die Anwesenheit nicht. |
-| Ein Nachzügler steht in „Nicht eingeteilt“ | Er ist anwesend, aber in Spiel 1 noch nicht eingetragen. Freien dritten Platz einer Doublette nutzen oder neu auslosen. |
-| Ein Spieler ist im Spielplan doppelt rot | Beim manuellen Tausch wurden vermutlich nicht beide Plätze angepasst. Beide Einträge und „Nicht eingeteilt“ prüfen. |
-| Partner wechseln in Spiel 2 nicht | Das ist beabsichtigt: Die Formationen bleiben am Trainingstag zusammen, nur die Gegner wechseln. |
-| Die Kurzbilanz stimmt nach einem Handtausch nicht mehr | Die Bilanz beschreibt die automatische Auslosung. Handänderungen berechnen sie nicht neu; Plan selbst prüfen oder aus der angepassten Teilnehmerliste neu auslosen. |
+| Ein Nachzügler fehlt in der laufenden Runde | Er spielt ab der nächsten Runde. Soll er sofort mitspielen, **Aktuelle Runde neu auslosen**. |
+| Im Rundenblatt lässt sich nichts ändern | Das ist beabsichtigt. Anwesenheit oder Formation im Blatt „Teilnehmer“ ändern und die Runde neu auslosen. |
+| Partner bleiben von Runde zu Runde gleich | Das gilt nur für feste Formationen (Spalte „Formation“). Ohne Formationsnummer wird in jeder Runde neu gemischt. |
+| Zwei Formationen derselben Mannschaft spielen gegeneinander | Ab der zweiten Runde hat „neue Gegner“ Vorrang vor „andere Mannschaft“. Die Kurzbilanz nennt solche Spiele. |
 | Die Bahnnummer ist höher als die Zahl der Bahnen auf dem Platz | Der Bahnvorrat reicht für die gleichzeitig angesetzten Begegnungen nicht. Belegung und Spielzeiten vor Ort anpassen. |
 | Eine Mannschaft bekommt nicht ihre Lieblingsbahn | Wünsche gelten bei „Durchnummerieren“ und „Zufällig vergeben“; Sperrungen, Bahnvorrat und bereits belegte Bahnen haben Vorrang. Wünsche sind keine Reservierungen. |
-| Der Monitor zeigt nicht die Teilnehmerliste | Im Training ist die Auslosung für die Monitoranzeige vorgesehen. Die Teilnehmerliste wird im Calc-Dokument bearbeitet und kann dort gedruckt werden. |
+| Der Monitor zeigt nicht die Teilnehmerliste | Im Training ist die neueste Runde für die Monitoranzeige vorgesehen. Die Teilnehmerliste wird im Calc-Dokument bearbeitet und kann dort gedruckt werden. |
 
 ### Kontrolle zum Abschluss der Vorbereitung
 
 1. Rückgabemeldungen der Spielführer-Dateien gelesen und fehlende Personen aus der Datenbank übernommen?
 2. Anwesenheit, Tagesmannschaften und feste Formationen geprüft?
-3. Auslosung mit der gewünschten Anzahl Spiele erstellt?
-4. Kurzbilanz, spielfreie Formationen, rote Namen und „Nicht eingeteilt“ geprüft?
-5. Tatsächlich verfügbare Bahnen und gegebenenfalls manuelle Änderungen kontrolliert?
+3. Erste Runde ausgelost?
+4. Kurzbilanz und spielfreie Formationen geprüft?
+5. Tatsächlich verfügbare Bahnen kontrolliert?
 6. Tagesdatei gespeichert und den fertigen Plan gedruckt oder auf dem Monitor angezeigt?
 
 ## Geplant für später
