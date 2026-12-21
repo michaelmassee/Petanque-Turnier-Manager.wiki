@@ -28,8 +28,51 @@ Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einl
 **Aktuelle Runde neu auslosen** und die **Spielsystem-Beschreibung**. Ein zusätzliches Plugin ist nicht nötig. Über den Start-Button in einem leeren
 Dokument lässt sich Training wie ein Turnier auswählen.
 
+### Vorteile für euren Trainingsabend
+
+**Weniger Organisation am Platz und mehr Zeit zum Spielen:** Training verbindet die gemeinsame Planung
+des Vereinsabends mit der Möglichkeit, Mannschaftsaufstellungen gezielt auszuprobieren.
+
+- **Weniger Vorbereitung:** Mannschaften und Spieler werden aus der Spieler-Datenbank übernommen.
+  Einmal gepflegte Namen und Zuordnungen stehen für den nächsten Trainingstag wieder bereit; die
+  Trainingsleitung muss keine neue Teilnehmerliste von Hand schreiben.
+- **Formationen gezielt testen:** Spielführer können gewünschte Doubletten und Tripletten vorgeben und
+  ihr Zusammenspiel gegen wechselnde Gegner beobachten. Diese festen Formationen bleiben im normalen
+  Ablauf zusammen. So lassen sich mögliche Aufstellungen für den Ligabetrieb praktisch erproben.
+- **Mehr Abwechslung:** Ohne feste Vorgabe werden die Partner in jeder Runde möglichst neu zusammengestellt.
+  Der PTM berücksichtigt die bisherigen Runden des Tages und versucht, Wiederholungen bei Mitspielern und
+  Gegnern zu vermeiden. Dadurch treffen die Spieler auf unterschiedliche Spielweisen.
+- **Mehrere Vereinsmannschaften gemeinsam organisieren:** Ein Spielplan umfasst alle ausgewählten
+  Mannschaften. Die automatischen Formationen entstehen möglichst innerhalb der jeweiligen Mannschaft;
+  als Gegner werden möglichst andere Vereinsmannschaften berücksichtigt. Ab der zweiten Runde haben
+  wechselnde Partner und Gegner Vorrang vor Begegnungen zwischen verschiedenen Mannschaften.
+- **Gäste und Nachzügler leichter einbinden:** Gäste helfen beim Auffüllen der Formationen. Wer später
+  dazukommt, kann ab der nächsten Runde mitspielen. Alle Teilnehmer müssen zuvor in der Spieler-Datenbank
+  erfasst sein; Anwesenheitsänderungen werden für jede neue Auslosung berücksichtigt.
+- **Aufgaben auf mehrere Schultern verteilen:** Jeder Spielführer kann Anwesenheit und Formationswünsche
+  in einer eigenen Tabellendatei vorbereiten. Dafür braucht er keine PTM-Installation; ein Tabellenprogramm
+  genügt. Die Trainingsleitung liest die zurückgegebenen Dateien in den gemeinsamen Tagesstand ein.
+- **Flexibel auf den Abend reagieren:** Spieler können für einen Trainingstag einer anderen Mannschaft
+  zugeordnet werden, etwa um eine Aufstellung auszuprobieren oder eine Lücke zu füllen. Ihre dauerhafte
+  Mannschaftszuordnung in der Spieler-Datenbank bleibt dabei erhalten.
+- **Spielpläne schnell bereitstellen:** Jede Runde steht auf einem eigenen Blatt zum Drucken oder zur
+  Anzeige auf dem Vereinsmonitor. Automatische Bahnvergabe und hinterlegte Lieblingsbahnen unterstützen
+  die Platzorganisation; Bahnwünsche werden nach Möglichkeit berücksichtigt.
+
+**Beispiel aus dem Vereinsalltag:** Drei Ligamannschaften trainieren gemeinsam, dazu kommen einige Gäste.
+Die Spielführer geben die Formationen vor, die sie für den nächsten Spieltag testen möchten. Der PTM teilt
+die übrigen Anwesenden ein, berücksichtigt Gäste und erstellt die Begegnungen. In der nächsten Runde
+bleiben die vorgegebenen Partner möglichst zusammen, während die Gegner wechseln. Frei eingeteilte
+Spieler erhalten nach Möglichkeit neue Partner. Die Trainingsleitung kann so den Abend organisieren,
+während sich die Spielführer auf die Beobachtung ihrer Aufstellungen konzentrieren.
+
+Bei ungünstigen Teilnehmerzahlen können Pausen nötig sein; in Sonderfällen werden auch feste Formationen
+ergänzt oder aufgeteilt. Die Kurzbilanz der Runde nennt solche Abweichungen. Die genauen Regeln stehen unter
+[Auslosung](#nach-welchen-regeln-wird-ausgelost) und [Sonderfälle](#sonderfälle).
+
 ### Inhalt dieser Anleitung
 
+- [Vorteile für euren Trainingsabend](#vorteile-für-euren-trainingsabend)
 - [Ablauf eines Trainingsabends](#ablauf)
 - [Verein, Mannschaften und Spieler vorbereiten](#vereinsmannschaften-in-der-spieler-datenbank)
 - [Neuen Trainingstag starten](#start-neuer-trainingstag)
