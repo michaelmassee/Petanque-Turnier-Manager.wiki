@@ -2,6 +2,7 @@
 
 **Verfügbar ab Version 5.50.00.** Diese Anleitung beschreibt den Trainingsbetrieb mit dem
 Pétanque-Turnier-Manager (PTM) in LibreOffice Calc.
+**Wunschgegner und die dazugehörigen Hinweise im Blatt „Teilnehmer“: ab Version 5.50.20.**
 
 ## Was ist Training?
 
@@ -21,7 +22,8 @@ Die Trainingsleitung sammelt die Anwesenheit, übernimmt die Wünsche der Spielf
 gemeinsamen Spielplan. Die Spielführer können ihre Angaben entweder an die Trainingsleitung weitergeben oder
 in einer eigenen Tabellendatei ausfüllen. Gespielt wird in **Runden**, so viele, wie der Abend hergibt; jede
 Runde steht auf einem eigenen Blatt. Feste Formationen bleiben zusammen, alle anderen Spieler werden in jeder
-Runde neu gemischt, und die Gegner wechseln nach Möglichkeit.
+Runde neu gemischt, und die Gegner wechseln nach Möglichkeit. Feste Formationen können sich außerdem eine
+Mannschaft oder eine bestimmte gegnerische Formation für ein gezieltes Trainingsspiel wünschen.
 
 Alle Befehle stehen im Menü **PétTurnMngr → Training**, unter den Turniersystemen: **Start (neuer
 Trainingstag)**, **Spielführer-Dateien erstellen**, **Spielführer-Dateien einlesen**, **Nächste Runde auslosen**,
@@ -39,6 +41,9 @@ des Vereinsabends mit der Möglichkeit, Mannschaftsaufstellungen gezielt auszupr
 - **Formationen gezielt testen:** Spielführer können gewünschte Doubletten und Tripletten vorgeben und
   ihr Zusammenspiel gegen wechselnde Gegner beobachten. Diese festen Formationen bleiben im normalen
   Ablauf zusammen. So lassen sich mögliche Aufstellungen für den Ligabetrieb praktisch erproben.
+- **Gezielt gegen Wunschgegner trainieren:** Eine feste Formation kann eine gegnerische Mannschaft oder
+  eine bestimmte Formation wählen. Gegenseitige Wünsche haben Vorrang; nach dem erfüllten Wunsch wird in
+  späteren Runden wieder normal gelost. So lassen sich konkrete Begegnungen für den Ligabetrieb erproben.
 - **Mehr Abwechslung:** Ohne feste Vorgabe werden die Partner in jeder Runde möglichst neu zusammengestellt.
   Der PTM berücksichtigt die bisherigen Runden des Tages und versucht, Wiederholungen bei Mitspielern und
   Gegnern zu vermeiden. Dadurch treffen die Spieler auf unterschiedliche Spielweisen.
@@ -82,6 +87,7 @@ ergänzt oder aufgeteilt. Die Kurzbilanz der Runde nennt solche Abweichungen. Di
 - [Mit Spielführer-Dateien arbeiten](#spielführer-dateien)
 - [Gäste und Nachzügler übernehmen](#gäste)
 - [Runden auslosen und den Spielplan anpassen](#runden-auslosen)
+- [Auslosungsregeln und ihre Prioritäten](#nach-welchen-regeln-wird-ausgelost)
 - [Häufige Fragen und Probleme](#häufige-fragen-und-probleme)
 
 ### Toolbar und Turniermodus
@@ -107,7 +113,7 @@ Blätter nicht geschützt. Ist die Option **„Turniermodus nach jeder Aktion au
 schaltet er sich auch im Training nach einer Aktion wie dem Auslosen von selbst ein.
 
 **Checkin** zeigt die Anwesenheitsliste an. Der Button hakt die Spieler nicht automatisch ab.
-Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit, Formation und Wunschgegner. Die Blätter der
+Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit, Formation, Wunschgegner und Gegner-Formation. Die Blätter der
 Runden sind nicht zum Bearbeiten gedacht und im Turniermodus vollständig geschützt.
 
 ## Ablauf
@@ -122,7 +128,8 @@ Trainingstag.
 2. **Start (neuer Trainingstag)**: Der PTM holt die Mannschaften mit ihren Spielern ins Blatt „Teilnehmer“.
    Bei Bedarf Spieler für diesen Tag in eine andere Mannschaft [umsetzen](#spieler-umsetzen).
 3. **Spielführer-Dateien erstellen**, zum Beispiel auf einen USB-Stick.
-4. Jeder Spielführer trägt in seiner Datei ein, wer da ist und wer zusammen spielen soll, und gibt sie zurück.
+4. Jeder Spielführer trägt in seiner Datei ein, wer da ist, wer zusammen spielen soll und bei Bedarf den
+   Wunschgegner. Danach gibt er die gespeicherte Datei zurück.
 5. **Spielführer-Dateien einlesen**.
 6. Gäste und Nachzügler über den Toolbar-Button **Spieler-DB: Meldungen übernehmen** dazunehmen
    (siehe [Gäste](#gäste)).
@@ -272,14 +279,14 @@ Spieler-Nr verbindet den Teilnehmer mit seinem Datenbankeintrag.
 ### Hinweise neben der Tabelle
 
 Rechts neben der Tabelle steht bei Bedarf ein Hinweis. **Rot** heißt: bitte korrigieren. **Schwarz** ist nur eine
-Information, das Auslosen klappt trotzdem.
+Information. Bei weniger als vier Anwesenden kann noch nicht ausgelost werden.
 
 | Hinweis | Farbe | Was tun? |
 |---|---|---|
 | Formation 1: 4 Anwesende, höchstens 3 | rot | Formation aufteilen, sonst bricht das Auslosen ab |
 | Spieler steht mehrfach als anwesend im Blatt (Zeilen …) | rot | Nur eine der genannten Zeilen auf anwesend lassen, sonst bricht das Auslosen ab |
 | Nicht aus der Spieler-DB … | rot | Spieler über die Spieler-Datenbank übernehmen, sonst bricht das Auslosen ab |
-| … ist schon Wunschgegner von …, … hat keine freie Formation mehr … | rot | Anderen [Wunschgegner](#wunschgegner) wählen |
+| … ist schon Wunschgegner von …, … hat keine freie Formation mehr … | rot | Anderen [Wunschgegner](#wunschgegner) wählen oder den bisherigen Wunsch freigeben lassen; das Auslosen läuft ohne den ungültigen Wunsch weiter |
 | … nimmt heute nicht teil | rot | Die gewünschte Mannschaft steht nicht im Blatt; anderen Wunschgegner wählen |
 | … hat keine andere Formation | rot | Für ein internes Duell fehlt eine zweite Formation |
 | Formation 1 hat nur einen Anwesenden, der Wunschgegner gilt nicht | rot | Partner auf anwesend setzen oder den Wunsch löschen |
@@ -287,6 +294,10 @@ Information, das Auslosen klappt trotzdem.
 | Wunschgegner … schon gespielt … | schwarz | Nichts; oder den Eintrag löschen, damit andere den Gegner wählen können |
 | Wunschgegner …: noch niemand / noch nicht vollständig anwesend | schwarz | Nichts; der Wunsch gilt, sobald die Gegner da sind |
 | Formation 1: nur 1 Anwesender, wird automatisch eingeteilt | schwarz | Nichts, oder einen Partner eintragen |
+
+Es werden nur Angaben **anwesender Spieler** geprüft. Pro Zeile erscheint höchstens ein Hinweis; Fehler
+gehen vor Informationen. Korrigiere einen Fehler und prüfe danach, ob ein weiterer Hinweis sichtbar wird.
+Bei Gästen zählen eine leere Mannschaft und „Gast“ zusammen, auch bei der Größe fester Formationen.
 
 ## Spieler umsetzen
 
@@ -343,36 +354,131 @@ die Nummern auch nach dem Einlesen der Spielführer-Dateien direkt im Blatt änd
 
 ## Wunschgegner
 
-Möchte eine Formation gezielt gegen eine bestimmte Mannschaft spielen, zum Beispiel die 1. Mannschaft zur
-Vorbereitung auf ein Ligaspiel, trägt sie vor dem Auslosen einen Wunschgegner ein. Das ist freiwillig: Ohne Eintrag
-wird wie gewohnt gelost.
+**Ab Version 5.50.20.** Eine feste Formation kann sich vor dem Auslosen eine gegnerische Mannschaft oder
+gezielt eine bestimmte feste Formation wünschen. Ohne Eintrag wird wie gewohnt ausgelost. Der Wunsch
+bestimmt den Gegner, keine Bahn und keinen Anwurf.
 
-| Mannschaft | Spieler | Anwesend | Formation | Wunschgegner | Gegner-Formation | Bedeutung |
-|---|---|---|---|---|---|---|
-| 1. Mannschaft | Hans Müller | x | 1 | 2. Mannschaft | | Formation 1 spielt gegen irgendeine Formation der 2. Mannschaft |
-| 1. Mannschaft | Petra Klein | x | 1 | | | Partnerin von Hans, der Eintrag gilt auch für sie |
-| 1. Mannschaft | Tim Braun | x | 2 | 1. Mannschaft | 1 | Formation 2 spielt gegen Formation 1 der eigenen Mannschaft |
-| 1. Mannschaft | Sven Wolf | x | 2 | | | Partner von Tim |
+### Wunsch eintragen
 
-- Voraussetzung ist eine **feste Formation** (Spalte „Formation“). Ein Eintrag bei einem ihrer Spieler genügt.
-- Beide Spalten sind Auswahllisten. Auch **Gast** und die eigene Mannschaft sind möglich.
-- Eine **bestimmte Formation** kann nur einmal gewünscht werden. Tragen zwei Formationen „2. Mannschaft / 1“ ein, behält
-  sie die obere im Blatt, bei der anderen wird der Eintrag rot („… ist schon Wunschgegner von …“). Frei wird der Gegner,
-  sobald die obere Formation ihren Eintrag löscht oder ändert. Wünschen sich zwei Formationen gegenseitig, gehen sie
-  unabhängig von der Reihenfolge vor. „2. Mannschaft“ **ohne Nummer** dürfen so viele wünschen, wie
-  sie heute Formationen stellt. Hat sie nur eine und ist die schon vergeben, wird jeder weitere Wunsch rot
-  („… hat keine freie Formation mehr …“).
-- Der Gegner muss nicht zustimmen. Lassen sich nicht alle Wünsche gleichzeitig erfüllen, gehen Formationen vor, die
-  sich **gegenseitig** wünschen; danach werden möglichst viele Wünsche erfüllt, sonst entscheidet das Los.
-- Ein Wunsch hat Vorrang vor „neue Gegner“, „gleiche Größe“ und „andere Mannschaft“.
-- Er gilt **einmal pro Trainingstag**. Danach wird die Formation wieder normal ausgelost. Der Eintrag darf stehen
-  bleiben, hält den Gegner dann aber für andere besetzt. Ein unerfüllter Wunsch gilt in der nächsten Runde weiter, zum Beispiel wenn der Gegner noch nicht da ist.
-  Wer danach einen anderen Gegner möchte, ändert einfach den Eintrag.
-- Passt ein Eintrag nicht (etwa ohne Formation oder zwei verschiedene Wünsche in einer Formation), wird er **rot**, und
-  rechts neben der Tabelle steht der Grund. Das Auslosen läuft trotzdem.
+1. Setze die mitspielenden Partner auf **anwesend** und gib ihnen innerhalb ihrer Mannschaft dieselbe
+   **Formationsnummer**. Die wünschende Formation braucht mindestens zwei Anwesende.
+2. Wähle bei **einem** dieser Spieler in **Wunschgegner** die gegnerische Mannschaft.
+3. Lass **Gegner-Formation** leer, wenn irgendeine Formation dieser Mannschaft passen soll. Für eine
+   bestimmte feste Formation wählst du deren Nummer.
+4. Prüfe den Hinweis rechts neben der Teilnehmerliste. Ein roter Wunsch wird nicht berücksichtigt;
+   ein schwarzer Hinweis kann bedeuten, dass der Gegner noch nicht anwesend ist.
+5. Lose die nächste Runde aus und prüfe die Wunschbilanz unter dem Spielplan.
 
-Unter der Runde nennt eine eigene Zeile, welche Wünsche erfüllt wurden und welche offen sind.
-„1. Mannschaft/2“ bedeutet dort: Formation 2 der 1. Mannschaft.
+Ein Eintrag bei einem Partner gilt für die ganze Formation. Trägst du ihn bei mehreren Partnern ein,
+müssen die Angaben übereinstimmen. Es zählen nur Einträge **anwesender** Spieler. Beide Wunschspalten
+sind Auswahllisten; auch die eigene Mannschaft und **Gast** sind möglich.
+
+| Wunschgegner | Gegner-Formation | Bedeutung |
+|---|---|---|
+| 2. Mannschaft | leer | Irgendeine Formation der 2. Mannschaft; sie darf auch automatisch gebildet sein |
+| 2. Mannschaft | 2 | Genau die feste Formation 2 der 2. Mannschaft |
+| 1. Mannschaft | 2 | Für Formation 1 der 1. Mannschaft: internes Duell gegen die eigene Formation 2 |
+| Gast | leer | Eine Formation aus Gästen, sofern eine passende gebildet werden kann |
+
+Die Nummer in **Gegner-Formation** bezieht sich auf die Einträge im Teilnehmerblatt, nicht auf eine
+Bahnnummer oder die Zeile im späteren Spielplan. Die eigene Formation kann sich nicht selbst wünschen.
+Für ein internes Duell braucht die Mannschaft eine weitere mögliche Formation.
+
+### Beispiel: Zwei Formationen wünschen sich gegenseitig
+
+Die folgenden vier Spieler sind anwesend. Weitere Formationen können ebenfalls mitspielen.
+
+| Mannschaft | Spieler | Formation | Wunschgegner | Gegner-Formation |
+|---|---|---|---|---|
+| 1. Mannschaft | Hans Müller | 1 | 2. Mannschaft | 2 |
+| 1. Mannschaft | Petra Klein | 1 | | |
+| 2. Mannschaft | Anna Weber | 2 | 1. Mannschaft | 1 |
+| 2. Mannschaft | Tim Braun | 2 | | |
+
+Hans und Petra wünschen sich Anna und Tim als Gegner, und umgekehrt. Diese Begegnung erfüllt zwei Wünsche.
+Die übrigen Formationen werden weiter ausgelost. Ein einseitiger Wunsch genügt ebenfalls; der Gegner muss
+nicht zustimmen.
+
+### Welche Wünsche haben Vorrang?
+
+Der PTM versucht zuerst, **möglichst viele gegenseitige Wunschpaarungen** zu ermöglichen, danach möglichst
+viele Wünsche insgesamt. Bei sonst gleich guten Auslosungen entscheidet der Zufall. Gegenseitige Wünsche
+können auch ohne bestimmte Gegner-Nummer entstehen, wenn beide Formationen die Mannschaft der anderen wünschen.
+
+**Beispiel für einen Konflikt:** Formation A wünscht B, B wünscht C und C wünscht B. Das gegenseitige Paar
+B–C geht vor, auch wenn A weiter oben im Teilnehmerblatt steht. Wenn mehrere gegenseitige Paarungen
+möglich sind, wird jede Formation höchstens einem Paar zugeordnet und die größtmögliche Zahl solcher
+Paare bevorzugt.
+
+Offene Wünsche gehen vor dem Vermeiden gleicher Mitspieler und Gegner, vor gleicher Formationsgröße und
+vor Begegnungen zwischen verschiedenen Mannschaften. Ein Wunsch kann deshalb auch eine erneute Begegnung,
+ein internes Duell oder Doublette gegen Triplette bewirken. Die Regeln für gültige Formationen gelten weiter.
+
+### Vergebene Gegner und freie Formationen
+
+- Eine **bestimmte Gegner-Formation** kann nur von einer Formation als Wunschgegner belegt werden. Bei
+  konkurrierenden Wünschen gilt grundsätzlich der oberste gültige Eintrag im Blatt; gegenseitige Wünsche
+  haben Vorrang. Ein eigener Wunsch des Gegners an eine dritte Formation ist für sich noch keine Sperre.
+- Wünsche **ohne Gegner-Nummer** sind nur so oft möglich, wie die Mannschaft mit ihren Anwesenden
+  Formationen stellen kann. Dabei berücksichtigt die Prüfung feste und mögliche automatische Formationen.
+  Für ein internes Duell zählt die eigene Formation nicht als möglicher Gegner.
+- Hat eine Mannschaft beispielsweise nur eine verfügbare Formation und ist sie bereits gewünscht,
+  wird ein weiterer Wunsch rot. Hat sie zwei verfügbare Formationen, können zwei unterschiedliche
+  Formationen sie wünschen. Das ist noch keine Zusage, dass beide Wünsche in derselben Runde aufgehen.
+- Auch ein **schon erfüllter Wunsch** belegt den Gegner weiter, solange der Eintrag steht. Lösche oder
+  ändere ihn, wenn andere diese Formation wünschen dürfen. Das Löschen entfernt nicht die bereits
+  gespeicherte Begegnung aus der Tageshistorie.
+- Ist aus einer im Blatt vorhandenen Mannschaft noch niemand da, bleibt ein ansonsten gültiger Wunsch
+  offen. Eine bestimmte Gegner-Formation muss im Blatt eingetragen sein; fehlt ihr noch ein Partner,
+  wartet der Wunsch auf ihre vollständige Anwesenheit. Gäste dürfen auch erst später dazukommen.
+
+### Einmal pro Trainingstag und Formation
+
+Kommt eine Begegnung **mit offenem Wunsch** zustande, merkt der PTM sie im Rundenblatt. In späteren Runden
+hat dieser Wunsch keinen Vorrang mehr. Die Formation wird wieder normal gelost; dieselben Gegner können
+bei wenigen Alternativen trotzdem erneut aufeinandertreffen.
+
+Dabei zählt die Besetzung: **Mindestens zwei Spieler** der heutigen Formation müssen den Wunsch im selben
+früheren Spiel gemeinsam erfüllt haben. Ein anderer dritter Spieler einer Triplette oder eine andere
+Formationsnummer allein macht den Wunsch daher nicht erneut offen. Nur ein gemeinsamer Spieler genügt
+dagegen nicht. Ein geändertes Wunschziel wird gesondert behandelt; ein für dieses Ziel bereits erfüllter
+Wunsch bleibt in der Historie gespeichert.
+
+Eine frühere zufällige Begegnung **vor dem Eintragen** erfüllt den späteren Wunsch nicht rückwirkend.
+Ein unerfüllter Wunsch bleibt für die nächste Runde offen, etwa wenn der Gegner noch fehlt.
+**Aktuelle Runde neu auslosen** berücksichtigt nur die davor liegenden Runden: Ein erst in der ersetzten
+Runde erfüllter Wunsch ist beim erneuten Auslosen wieder offen. **Start (neuer Trainingstag)** setzt
+Wünsche und Runden zurück.
+
+Wenn eine Pause unvermeidbar ist, schont der PTM Formationen mit erfüllbarem offenem Wunsch und besonders
+deren einzigen möglichen Wunschgegner bei der Auswahl für „spielfrei“. Daraus entsteht keine allgemeine
+Garantie, dass jeder Wunsch in jeder Runde erfüllt wird.
+
+### Ungültige Wünsche und die Bilanz
+
+Rot werden zum Beispiel Wünsche ohne eigene feste Formation, eine Gegner-Nummer ohne Mannschaft, die
+eigene Formation als Ziel, eine nirgends eingetragene Gegner-Formation oder widersprüchliche Einträge
+innerhalb einer Formation. Ebenso gelten Wünsche einer Formation mit nur einem Anwesenden nicht.
+Bei widersprüchlichen Wünschen gilt der oberste gültige Eintrag; die abweichenden Einträge werden rot.
+Eine gewünschte Mannschaft muss im Teilnehmerblatt vertreten sein; für Gäste gilt diese Voraussetzung nicht.
+
+**Ungültige Wünsche brechen die Auslosung nicht ab.** Der Grund steht rechts neben der Teilnehmerliste;
+die Namen der betroffenen Spieler erscheinen in der Wunschbilanz. Fehler an den Spielern selbst oder
+zu große Formationen müssen dagegen vor dem Auslosen behoben werden, siehe
+[Hinweise neben der Tabelle](#hinweise-neben-der-tabelle).
+
+Unter der Runde nennt eine eigene Bilanzzeile die **erfüllten**, **offenen** und **nicht berücksichtigten**
+Wünsche. „1. Mannschaft/2“ bedeutet dort: Formation 2 der 1. Mannschaft. Ein schwarzer Hinweis
+„Wunschgegner … schon gespielt“ in der Teilnehmerliste zeigt, dass für diese Formation der Vorrang verbraucht
+ist; der Eintrag kann zum Freigeben des Gegners gelöscht werden.
+
+### Bestehende Trainingsdokumente
+
+Bei der Aktualisierung auf Version 5.50.20 werden in bestehenden Trainingsdokumenten die beiden
+Wunschspalten ergänzt. Anwesenheit, Formationen und bisherige Runden bleiben erhalten; ein neuer
+Trainingstag ist dafür nicht nötig. Ältere Spielführer-Dateien ohne Wunschspalten bleiben lesbar und
+verändern vorhandene Wünsche nicht. Neue Dateien enthalten beide Spalten. Die Wunschprüfung erfolgt
+nach dem Einlesen im gemeinsamen Teilnehmerblatt, nicht in der Spielführer-Datei.
 
 ## Spielführer-Dateien
 
@@ -411,7 +517,7 @@ Lege für jeden Trainingstag einen eigenen Ordner an. So bleiben bereits ausgef�
 Ein bestätigtes Überschreiben ersetzt die alten Dateien durch neue Formulare mit leeren Eingabefeldern.
 
 Eine Datei kann für einen späteren Trainingstag wiederverwendet werden, wenn die Mannschafts- und Spielerliste
-noch stimmt. Dabei müssen Anwesenheit und Formationen für den neuen Abend vollständig geprüft und alte
+noch stimmt. Dabei müssen Anwesenheit, Formationen und Gegnerwünsche für den neuen Abend vollständig geprüft und alte
 Markierungen entfernt werden. Bei geänderten Spielern, Namen oder Mannschaften erstellst du besser neue Dateien.
 Der PTM prüft beim Einlesen nicht, zu welchem Trainingstag eine Datei gehört.
 
@@ -431,7 +537,7 @@ Der PTM prüft beim Einlesen nicht, zu welchem Trainingstag eine Datei gehört.
 6. **Speichere die Datei** und gib die gespeicherte Fassung zurück. ODS kann direkt eingelesen werden;
    bei Bearbeitung in Excel ist auch XLSX möglich. Eine PDF-Datei, ein Foto oder eine CSV-Datei genügt nicht.
 
-Prüfe bei einer wiederverwendeten Datei besonders die alten `x` und Formationsnummern. Die Trainingsleitung
+Prüfe bei einer wiederverwendeten Datei besonders die alten `x`, Formationsnummern und Gegnerwünsche. Die Trainingsleitung
 übernimmt die gespeicherten Angaben; nicht gespeicherte Änderungen sind in der zurückgegebenen Datei nicht enthalten.
 
 ### Einlesen
@@ -440,7 +546,7 @@ Prüfe bei einer wiederverwendeten Datei besonders die alten `x` und Formationsn
 sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für jede Datei gilt:
 
 - Die Datei bestimmt **Anwesend, Formation und Wunschgegner ihrer Mannschaft**, so wie sie im Blatt „Teilnehmer“ steht.
-  Dateien, die mit einer Version vor 5.50.12 erstellt wurden, haben keine Spalten für den Wunschgegner; Wünsche im
+  Dateien, die mit einer Version vor 5.50.20 erstellt wurden, haben keine Spalten für den Wunschgegner; Wünsche im
   Blatt bleiben dann stehen.
 - Wer erst nach dem Erstellen der Datei in die Mannschaft gekommen ist (umgesetzt oder als Gast übernommen),
   steht nicht in der Datei und **bleibt unverändert**.
@@ -449,8 +555,8 @@ sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für j
 - **Namen, die es im Blatt nicht gibt, werden nicht übernommen.** Die Meldung nennt sie; diese Spieler müssen
   zuerst in der Spieler-Datenbank erfasst und der Mannschaft zugeordnet werden.
 - Andere Mannschaften und die Gäste bleiben unverändert. Unmittelbar dieselbe Datei noch einmal einzulesen
-  erzeugt keine zusätzlichen Teilnehmer. **Anwesenheit und Formation werden aber erneut aus der Datei
-  übernommen**; zwischenzeitliche Handänderungen bei zugehörigen Spielern können dadurch überschrieben werden.
+  erzeugt keine zusätzlichen Teilnehmer. **Anwesenheit, Formation und bei Dateien mit Wunschspalten auch
+  die Gegnerwünsche werden erneut aus der Datei übernommen**, selbst bei leeren Feldern; zwischenzeitliche Handänderungen bei zugehörigen Spielern können dadurch überschrieben werden.
 - Namen werden ohne Rücksicht auf Groß- und Kleinschreibung und Leerzeichen am Rand verglichen.
 
 Übersprungen und in der Meldung genannt werden Dateien,
@@ -536,6 +642,7 @@ die die Zeile nennt.
 
 - Sind alle Mitspieler im Blatt „Teilnehmer“ mit `x` markiert und alle Abwesenden ohne Markierung?
 - Stimmen die Tagesmannschaften und gewünschten Formationen?
+- Sind die Gegnerwünsche gültig, und sind bereits erfüllte Wünsche bei Bedarf freigegeben?
 - Sind mindestens **vier** Personen anwesend?
 - Gibt es rote Formationszellen oder Hinweise auf mehr als drei Anwesende in einer Formation?
 - Stimmen Bahnen und gesperrte Bahnen?
@@ -547,7 +654,8 @@ Runde nicht von selbst um; sie gelten ab der nächsten (oder der neu ausgelosten
 
 Jede Runde wird aus den Spielern gelost, die im Blatt „Teilnehmer“ **gerade anwesend** sind:
 
-- **Feste Formationen** (Spalte „Formation“) bleiben in jeder Runde zusammen.
+- **Feste Formationen** (Spalte „Formation“) bleiben im normalen Ablauf zusammen; Ausnahmen stehen unter
+  [Sonderfälle](#sonderfälle).
 - Offene [Wunschgegner](#wunschgegner) werden zuerst berücksichtigt.
 - Alle anderen werden in jeder Runde **neu gemischt**. Der PTM merkt sich, wer schon mit wem und gegen wen gespielt
   hat, und vermeidet zuerst gleiche Mitspieler, dann gleiche Gegner. Lässt sich das nicht vermeiden, nennt die
@@ -654,16 +762,42 @@ vergibt der PTM eine andere Bahn.
    Bei ungerader Formationszahl kann außerdem eine automatische Doublette aufgelöst werden: Ihre beiden
    Spieler ergänzen zwei andere Doubletten zu Tripletten. Alternativ können aus zwei automatischen
    Tripletten drei Doubletten werden. Ist kein Ausgleich möglich, hat eine Formation spielfrei.
-5. **Gegner:** Tripletten spielen bevorzugt gegen Tripletten. Danach wird möglichst gegen eine Formation
-   aus einer **anderen Mannschaft** gelost.
-6. **Doublette gegen Triplette** gibt es nur als Notlösung. Die Kurzbilanz nennt solche Spiele, ebenso
-   Spiele zweier Formationen derselben Mannschaft, wenn sie im Plan vorkommen.
-7. **Ab der zweiten Runde** gilt in dieser Reihenfolge: möglichst keine Mitspieler aus früheren Runden, dann
-   möglichst keine Gegner aus früheren Runden, danach gleiche Formationsgröße und Gegner aus anderen
-   Mannschaften. Wiederholungen können dennoch notwendig sein, zum Beispiel bei wenigen Anwesenden.
+5. **Offene Wunschgegner:** Nach der Bildung gültiger Formationen haben offene Wünsche Vorrang:
+   zuerst möglichst viele gegenseitige Wunschpaarungen, dann möglichst viele Wünsche insgesamt.
+   Die Details stehen unter [Wunschgegner](#wunschgegner).
+6. **Mitspieler und Gegner wechseln:** Unter den danach gleich guten Einteilungen werden zuerst
+   Mitspieler-Wiederholungen, dann Gegner-Wiederholungen möglichst vermieden. Gewollte feste Partner
+   zählen nicht als unerwünschte Mitspieler-Wiederholung.
+7. **Größe und Mannschaft:** Danach werden möglichst wenige Begegnungen Doublette gegen Triplette
+   und möglichst wenige Spiele innerhalb einer Mannschaft angesetzt. Ohne frühere Runden und ohne
+   offene Wünsche spielen also bevorzugt gleich große Formationen aus verschiedenen Mannschaften.
 
-Die Wünsche können sich widersprechen: Eine Paarung ohne Wiederholung kann etwa Doublette gegen Triplette oder
-ein Spiel innerhalb einer Mannschaft erfordern. Prüfe deshalb die Kurzbilanz und den ausgegebenen Plan.
+Die Prioritäten bei der Auswahl einer Auslosung lassen sich so lesen; ein höherer Punkt geht vor
+allen darunterliegenden:
+
+| Priorität | Ziel |
+|---|---|
+| Voraussetzung | Gültige Formationen aus den aktuell Anwesenden bilden; Restspieler und nötige Pausen berücksichtigen |
+| 1 | Möglichst viele gegenseitige offene Wunschpaarungen |
+| 2 | Möglichst viele offene Wünsche insgesamt |
+| 3 | Möglichst wenige wiederholte Mitspielerpaare außerhalb gewollter fester Partnerschaften |
+| 4 | Möglichst wenige wiederholte Gegnerpaare |
+| 5 | Möglichst wenige Begegnungen Doublette gegen Triplette |
+| 6 | Möglichst wenige Begegnungen innerhalb derselben Vereinsmannschaft |
+
+**Wiederholungen zählen pro Spielerpaar.** Eine Doublette A/B gegen C/D ergibt vier Gegnerpaare:
+A–C, A–D, B–C und B–D. Haben alle vier schon gegeneinander gespielt, zählen vier Wiederholungen in
+dieser Begegnung. Zwei andere Begegnungen mit jeweils nur einem bekannten Gegnerpaar zählen zusammen
+zwei und sind bei sonst gleichen Kriterien günstiger. Wie oft ein Paar zuvor schon gegeneinander
+spielte, erhöht diese Zählung nicht weiter.
+
+Der PTM vergleicht mehrere mögliche Einteilungen. Die Ziele sind keine Garantie für einen vollständig
+wiederholungsfreien Abend. Bei größeren Gruppen wird die Paarung durch wiederholten Gegnertausch verbessert;
+ein insgesamt bestmöglicher Plan für jede beliebige Besetzung ist damit nicht zugesagt.
+
+**Beispiel für die Folgen:** Ab Runde 2 kann ein Duell innerhalb derselben Mannschaft besser passen als
+eine weitere Begegnung mit bereits bekannten Gegnern aus einer anderen Mannschaft. Ein offener Wunsch
+kann umgekehrt genau diese erneute Begegnung vorgeben. Prüfe die Kurzbilanz und den ausgegebenen Plan.
 
 ### Sonderfälle
 
@@ -685,7 +819,8 @@ ein Spiel innerhalb einer Mannschaft erfordern. Prüfe deshalb die Kurzbilanz un
   Einträge; eine Anwesenheitsmarkierung garantiert nicht, dass jeder in jeder Runde einen Gegner erhält.
 - **Spielfrei ist nicht abwesend:** Wer spielfrei hatte, spielt in der nächsten Runde wieder mit. Der PTM
   bevorzugt für die Pause eine Formation, deren Spieler bisher seltener spielfrei waren, bei Gleichstand die
-  kleinere; sonst entscheidet der Zufall.
+  kleinere; sonst entscheidet der Zufall. Offene erfüllbare Gegnerwünsche werden vorher berücksichtigt,
+  damit möglichst weder die wünschende Formation noch ihr einziger möglicher Wunschgegner pausiert.
 - **Nur eine Vereinsmannschaft:** Training ist auch mit einer einzigen Vereinsmannschaft möglich.
   Begegnungen innerhalb dieser Mannschaft sind dann selbstverständlich. Bei festen Formationen und
   ungünstiger Spielerzahl kann ebenfalls eine Pause nötig sein.
@@ -701,7 +836,13 @@ ein Spiel innerhalb einer Mannschaft erfordern. Prüfe deshalb die Kurzbilanz un
 | Die Namen lassen sich im Teilnehmerblatt nicht ändern | Sie stammen aus der Spieler-Datenbank. Korrigiere den Datenbankeintrag; bestehende Spielführer-Dateien mit dem alten Namen müssen anschließend erneuert werden. Für den nächsten vollständig neu gestarteten Tag werden die aktuellen Namen geladen. |
 | Der Spielführer hat jemanden zusätzlich in seine Datei geschrieben | Person zuerst in der Spieler-Datenbank erfassen und in das Trainingsdokument übernehmen. Unbekannte Namen werden beim Einlesen nicht neu angelegt. |
 | Eine Spielführer-Datei wird übersprungen | Meldung lesen: erkennbare und im Blatt vorhandene Mannschaft, eindeutige Namen, unterstütztes Dateiformat und gespeicherte Datei prüfen. |
-| Nach erneutem Einlesen fehlen direkt gesetzte Anwesenheiten | Die Datei überschreibt Anwesenheit und Formation ihrer weiterhin zugehörigen Spieler, auch mit leeren Feldern. Korrekturen nach dem letzten Einlesen vornehmen oder die Datei mitkorrigieren. |
+| Nach erneutem Einlesen fehlen direkt gesetzte Angaben | Die Datei überschreibt Anwesenheit, Formation und bei vorhandenen Wunschspalten auch Gegnerwünsche ihrer weiterhin zugehörigen Spieler, auch mit leeren Feldern. Korrekturen nach dem letzten Einlesen vornehmen oder die Datei mitkorrigieren. |
+| Die Spalten für Wunschgegner fehlen | Gegnerwünsche gibt es ab **5.50.20**. PTM aktualisieren und das Trainingsdokument erneut öffnen; vorhandene Tagesdaten bleiben bei der Ergänzung der Spalten erhalten. |
+| Ein Wunschgegner ist rot | Hinweis rechts neben der Tabelle lesen: eigene Formation vollständig, Ziel vorhanden, einheitliche Wünsche und freie Gegner-Formation prüfen. Die Runde wird ohne den ungültigen Wunsch gelost. |
+| Der Wunschgegner ist noch nicht da | Ein ansonsten gültiger Wunsch bleibt offen. Anwesenheit aktualisieren und die nächste Runde auslosen. |
+| Ein Gegner bleibt trotz bereits erfülltem Wunsch vergeben | Der Wunscheintrag belegt ihn weiter. Eintrag löschen oder ändern, um ihn freizugeben. |
+| Der Wunsch wird nach dem Spiel nicht erneut bevorzugt | Jeder Wunsch gilt pro Trainingstag und Formation einmal. Mindestens zwei gemeinsame Spieler zählen als dieselbe Formation; eine andere Nummer allein setzt das nicht zurück. |
+| Ein gegenseitiger Wunsch verdrängt einen weiter oben eingetragenen Wunsch | Gegenseitige Wunschpaarungen haben Vorrang vor einseitigen Wünschen und vor der Blattreihenfolge. |
 | Eine Formation ist rot | Mehr als drei Anwesende derselben Mannschaft haben diese Nummer. Anwesenheit und Formationsnummern korrigieren. |
 | Gleiche Namen sind rot | Auf doppelte Einträge beziehungsweise gleichnamige Personen prüfen. Im Teilnehmerblatt sind Datenbanknummern die Identität; Spielführer-Dateien werden dagegen nach Namen abgeglichen. Doppelte Namen in einer solchen Datei verhindern ihr Einlesen. |
 | Es wird niemand oder zu wenig ausgelost | Mindestens vier Spieler müssen mit `x` als anwesend markiert sein. Eine Formationsnummer ersetzt die Anwesenheit nicht. |
@@ -716,18 +857,17 @@ ein Spiel innerhalb einer Mannschaft erfordern. Prüfe deshalb die Kurzbilanz un
 ### Kontrolle zum Abschluss der Vorbereitung
 
 1. Rückgabemeldungen der Spielführer-Dateien gelesen und fehlende Personen aus der Datenbank übernommen?
-2. Anwesenheit, Tagesmannschaften und feste Formationen geprüft?
+2. Anwesenheit, Tagesmannschaften, feste Formationen und Gegnerwünsche einschließlich roter Hinweise geprüft?
 3. Erste Runde ausgelost?
-4. Kurzbilanz und spielfreie Formationen geprüft?
+4. Kurzbilanz, Wunschbilanz und spielfreie Formationen geprüft?
 5. Tatsächlich verfügbare Bahnen kontrolliert?
 6. Tagesdatei gespeichert und den fertigen Plan gedruckt oder auf dem Monitor angezeigt?
 
 ## Geplant für später
 
-Die folgenden Funktionen gehören nicht zum hier beschriebenen Trainingsablauf ab 5.50.00:
+Die folgenden Funktionen sind für später vorgesehen:
 
 - Anmeldung der Spielführer am Handy über [PTM-Online](PTM-Online)
-- „Wer gegen wen“ selbst festlegen
 - Besonders wichtige Spiele hervorheben
 
 Im Training gibt es außerdem keine Ergebniserfassung, Rangliste oder Synchronisierung des Trainingstags mit
