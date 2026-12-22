@@ -49,6 +49,7 @@ Nur bei diesen Versionen stellt PTM bestehende Turnierdateien um. Wer über eine
 
 | Ab Version | Was wird umgestellt |
 |---|---|
+| 5.50.12 | Training: Das Blatt „Teilnehmer“ bekommt die Spalten „Wunschgegner“ und „Gegner-Formation“ |
 | 5.40.56 | Spielrunden (Schweizer, Maastrichter-Vorrunde, Formule X, Supermêlée) bekommen die ausgeblendete Spalte für „Anwurf auslosen“ |
 | 5.40.53 | Mêlée-Anmeldung bekommt oben eine Status- und eine Zählerzeile |
 | 5.40.46 | Einstellung „Zeitplan Anzahl Bahnen“ heißt jetzt „Anzahl Bahnen“ |

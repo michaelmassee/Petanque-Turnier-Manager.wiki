@@ -77,6 +77,7 @@ ergänzt oder aufgeteilt. Die Kurzbilanz der Runde nennt solche Abweichungen. Di
 - [Verein, Mannschaften und Spieler vorbereiten](#vereinsmannschaften-in-der-spieler-datenbank)
 - [Neuen Trainingstag starten](#start-neuer-trainingstag)
 - [Anwesenheit und Formationen eintragen](#anwesenheit-eintragen)
+- [Wunschgegner](#wunschgegner)
 - [Spieler für einen Tag umsetzen](#spieler-umsetzen)
 - [Mit Spielführer-Dateien arbeiten](#spielführer-dateien)
 - [Gäste und Nachzügler übernehmen](#gäste)
@@ -106,7 +107,7 @@ Blätter nicht geschützt. Ist die Option **„Turniermodus nach jeder Aktion au
 schaltet er sich auch im Training nach einer Aktion wie dem Auslosen von selbst ein.
 
 **Checkin** zeigt die Anwesenheitsliste an. Der Button hakt die Spieler nicht automatisch ab.
-Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit und Formation. Die Blätter der
+Die freigegebenen Eingaben im Blatt „Teilnehmer“ sind Mannschaft, Anwesenheit, Formation und Wunschgegner. Die Blätter der
 Runden sind nicht zum Bearbeiten gedacht und im Turniermodus vollständig geschützt.
 
 ## Ablauf
@@ -220,25 +221,26 @@ außerdem die dort eingetragenen Bahnen des Platzes.
 
 Der PTM baut daraus das Blatt **„Teilnehmer“** und kennzeichnet das Dokument als Trainingsdokument:
 
-| Mannschaft | Vorname | Nachname | Anwesend | Formation |
-|---|---|---|---|---|
-| 1. Mannschaft | Hans | Müller | | |
-| 1. Mannschaft | Petra | Klein | | |
-| 2. Mannschaft | Anna | Weber | | |
+| Mannschaft | Vorname | Nachname | Anwesend | Formation | Wunschgegner | Gegner-Formation |
+|---|---|---|---|---|---|---|
+| 1. Mannschaft | Hans | Müller | | | | |
+| 1. Mannschaft | Petra | Klein | | | | |
+| 2. Mannschaft | Anna | Weber | | | | |
 
 - Verein und Datum der Vorbereitung stehen in der Kopfzeile beim Drucken, links das Logo von „Mein Verein“,
   falls eines hinterlegt ist (auch auf den Blättern der Runden).
 - Sortiert nach Mannschaft, dann Nachname und Vorname. Gäste stehen am Ende.
 - Vereinsspieler ohne Mannschaft kommen nicht ins Blatt; sie können als Gast dazukommen.
 - Ausfüllen musst du nur **Mannschaft** (Auswahl, siehe
-  [Spieler umsetzen](#spieler-umsetzen)), **Anwesend** (Auswahl „x“) und **Formation**; sie sind farbig
+  [Spieler umsetzen](#spieler-umsetzen)), **Anwesend** (Auswahl „x“), **Formation** und bei Bedarf
+  den [Wunschgegner](#wunschgegner); sie sind farbig
   hinterlegt; im [Turniermodus](#toolbar-und-turniermodus) lassen sich nur diese Zellen ändern. Vor- und
   Nachname kommen aus der Spieler-Datenbank. Steht derselbe Name zweimal im Blatt, wird
   er rot markiert.
 - Eine ausgeblendete Spalte enthält die Nummer des Spielers in der Spieler-Datenbank.
 
 Ruft man den Befehl in einem schon vorbereiteten Dokument erneut auf, beginnt nach einer Rückfrage ein
-**neuer Trainingstag**: Der Stand wird frisch aus der Datenbank geholt, Anwesend, Formation und Gäste werden
+**neuer Trainingstag**: Der Stand wird frisch aus der Datenbank geholt, Anwesend, Formation, Wunschgegner und Gäste werden
 geleert und alle Runden gelöscht. Ein Dokument kann so die ganze Saison verwendet werden.
 
 In einem Dokument mit einem Turnier (Supermêlée, Schweizer System, …) funktioniert der Befehl nicht.
@@ -257,6 +259,7 @@ Im Blatt **„Teilnehmer“** arbeitest du vor dem Auslosen diese Angaben durch:
 | Mannschaft | Mannschaft aus der Liste; bei Gästen „Gast“ oder leer | Zugehörigkeit nur für diesen Trainingstag |
 | Anwesend | `x`, wenn der Spieler heute mitspielt; sonst leer | Nur Anwesende werden ausgelost |
 | Formation | Gleiche Nummer für gewünschte Partner; sonst leer | Festgelegte Doublette oder Triplette innerhalb dieser Mannschaft |
+| Wunschgegner, Gegner-Formation | Nur bei Bedarf, siehe [Wunschgegner](#wunschgegner) | Gezielte Trainingspaarung statt Los |
 
 Trage bei Abwesenden kein `x` ein und entferne ein vorhandenes `x`, wenn jemand doch nicht spielt.
 Eine Formationsnummer allein meldet niemanden an: Ohne Anwesenheitsmarkierung nimmt der Spieler nicht teil.
@@ -319,6 +322,33 @@ werden automatisch eingeteilt. Leas Formationsnummer spielt für diesen Abend ke
 Sie dient nur dazu, Partner zusammenzufassen. Werden die Partner erst beim Training festgelegt, kannst du
 die Nummern auch nach dem Einlesen der Spielführer-Dateien direkt im Blatt ändern.
 
+## Wunschgegner
+
+Möchte eine Formation gezielt gegen eine bestimmte Mannschaft spielen, zum Beispiel die 1. Mannschaft zur
+Vorbereitung auf ein Ligaspiel, trägt sie vor dem Auslosen einen Wunschgegner ein. Das ist freiwillig: Ohne Eintrag
+wird wie gewohnt gelost.
+
+| Mannschaft | Spieler | Anwesend | Formation | Wunschgegner | Gegner-Formation | Bedeutung |
+|---|---|---|---|---|---|---|
+| 1. Mannschaft | Hans Müller | x | 1 | 2. Mannschaft | | Formation 1 spielt gegen irgendeine Formation der 2. Mannschaft |
+| 1. Mannschaft | Petra Klein | x | 1 | | | Partnerin von Hans, der Eintrag gilt auch für sie |
+| 1. Mannschaft | Tim Braun | x | 2 | 1. Mannschaft | 1 | Formation 2 spielt gegen Formation 1 der eigenen Mannschaft |
+| 1. Mannschaft | Sven Wolf | x | 2 | | | Partner von Tim |
+
+- Voraussetzung ist eine **feste Formation** (Spalte „Formation“). Ein Eintrag bei einem ihrer Spieler genügt.
+- Beide Spalten sind Auswahllisten. Auch **Gast** und die eigene Mannschaft sind möglich.
+- Der Gegner muss nicht zustimmen. Lassen sich nicht alle Wünsche gleichzeitig erfüllen, gehen Formationen vor, die
+  sich **gegenseitig** wünschen; danach werden möglichst viele Wünsche erfüllt, sonst entscheidet das Los.
+- Ein Wunsch hat Vorrang vor „neue Gegner“, „gleiche Größe“ und „andere Mannschaft“.
+- Er gilt **einmal pro Trainingstag**. Danach wird die Formation wieder normal ausgelost, der Eintrag darf stehen
+  bleiben. Ein unerfüllter Wunsch gilt in der nächsten Runde weiter, zum Beispiel wenn der Gegner noch nicht da ist.
+  Wer danach einen anderen Gegner möchte, ändert einfach den Eintrag.
+- Passt ein Eintrag nicht (etwa ohne Formation oder zwei verschiedene Wünsche in einer Formation), wird er **rot**, und
+  rechts neben der Tabelle steht der Grund. Das Auslosen läuft trotzdem.
+
+Unter der Runde nennt eine eigene Zeile, welche Wünsche erfüllt wurden und welche offen sind.
+„1. Mannschaft/2“ bedeutet dort: Formation 2 der 1. Mannschaft.
+
 ## Spielführer-Dateien
 
 Damit nicht alle Spielführer am selben Laptop stehen müssen, bekommt jeder eine eigene Datei.
@@ -332,22 +362,23 @@ allen Spielern der Mannschaft. Für Gäste gibt es keine Datei.
 Ausgegeben werden die Mannschaften, die tatsächlich im Blatt „Teilnehmer“ vertreten sind – einschließlich
 einer Mannschaft, die erst durch Umsetzen oder Übernehmen eines Spielers dazugekommen ist. Würden zwei
 Mannschaftsnamen denselben Dateinamen ergeben, erhält eine Datei einen Zusatz wie ` (2)`.
-Die Eingabefelder für Anwesenheit und Formation sind in den neu erzeugten Dateien **leer**, auch wenn im
+Die Eingabefelder für Anwesenheit, Formation und Wunschgegner sind in den neu erzeugten Dateien **leer**, auch wenn im
 Trainingsdokument bereits Angaben stehen.
 
 Die Datei ist ein ganz normales Tabellendokument ohne Makros. Der Spielführer braucht dafür nur
 LibreOffice oder Excel, aber **nicht** den Pétanque-Turnier-Manager. Sie sieht so aus:
 
-| | | | |
-|---|---|---|---|
-| **Mannschaft:** | **1. Mannschaft** | | |
-| Anwesend: x eintragen · Formation: gleiche Zahl = spielen zusammen (2 oder 3 Spieler) · fehlende Spieler bitte in der Spieler-DB erfassen lassen | | | |
-| | | | |
-| **Vorname** | **Nachname** | **Anwesend** | **Formation** |
-| Hans | Müller | | |
-| Petra | Klein | | |
+| | | | | | |
+|---|---|---|---|---|---|
+| **Mannschaft:** | **1. Mannschaft** | | | | |
+| Anwesend: x eintragen · Formation: gleiche Zahl = spielen zusammen (2 oder 3 Spieler) · fehlende Spieler bitte in der Spieler-DB erfassen lassen · Wunschgegner: freiwillig, gilt für die ganze Formation | | | | | |
+| | | | | | |
+| **Vorname** | **Nachname** | **Anwesend** | **Formation** | **Wunschgegner** | **Gegner-Formation** |
+| Hans | Müller | | | | |
+| Petra | Klein | | | | |
 
-Ausfüllen sollen die Spielführer nur „Anwesend“ (Auswahl „x“) und „Formation“. Ein geänderter Name wird beim
+Ausfüllen sollen die Spielführer nur „Anwesend“ (Auswahl „x“), „Formation“ und bei Bedarf den
+[Wunschgegner](#wunschgegner). Ein geänderter Name wird beim
 Einlesen nicht übernommen, sondern als unbekannt gemeldet. Liegen im Ordner
 schon Dateien mit gleichem Namen, kommt eine Rückfrage. Bei „Nein“ wird keine einzige Datei geschrieben.
 
@@ -367,9 +398,11 @@ Der PTM prüft beim Einlesen nicht, zu welchem Trainingstag eine Datei gehört.
 3. Für eine gewünschte Doublette oder Triplette wählst du bei den anwesenden Partnern dieselbe
    **Formationsnummer**, zum Beispiel zweimal `1` und dreimal `2`. Lass die Nummer leer, wenn der PTM die
    Partner bestimmen soll. Pro Nummer dürfen höchstens drei Anwesende eingetragen sein.
-4. Ändere weder Spielernamen noch den Mannschaftskopf oder den Tabellenaufbau. Fehlt ein Spieler, melde
+4. Soll eine Formation gegen eine bestimmte Mannschaft spielen, wähle bei einem ihrer Spieler den
+   **Wunschgegner** und, wenn es eine bestimmte Formation sein soll, deren Nummer.
+5. Ändere weder Spielernamen noch den Mannschaftskopf oder den Tabellenaufbau. Fehlt ein Spieler, melde
    ihn der Trainingsleitung; eine zusätzlich eingetippte Zeile meldet ihn nicht automatisch an.
-5. **Speichere die Datei** und gib die gespeicherte Fassung zurück. ODS kann direkt eingelesen werden;
+6. **Speichere die Datei** und gib die gespeicherte Fassung zurück. ODS kann direkt eingelesen werden;
    bei Bearbeitung in Excel ist auch XLSX möglich. Eine PDF-Datei, ein Foto oder eine CSV-Datei genügt nicht.
 
 Prüfe bei einer wiederverwendeten Datei besonders die alten `x` und Formationsnummern. Die Trainingsleitung
@@ -380,7 +413,9 @@ Prüfe bei einer wiederverwendeten Datei besonders die alten `x` und Formationsn
 **PétTurnMngr → Training → Spielführer-Dateien einlesen** öffnet eine Dateiauswahl; mehrere Dateien auf einmal
 sind möglich (ODS und XLSX). Die Mannschaft wird an ihrem Namen erkannt. Für jede Datei gilt:
 
-- Die Datei bestimmt **Anwesend und Formation ihrer Mannschaft**, so wie sie im Blatt „Teilnehmer“ steht.
+- Die Datei bestimmt **Anwesend, Formation und Wunschgegner ihrer Mannschaft**, so wie sie im Blatt „Teilnehmer“ steht.
+  Dateien, die mit einer Version vor 5.50.12 erstellt wurden, haben keine Spalten für den Wunschgegner; Wünsche im
+  Blatt bleiben dann stehen.
 - Wer erst nach dem Erstellen der Datei in die Mannschaft gekommen ist (umgesetzt oder als Gast übernommen),
   steht nicht in der Datei und **bleibt unverändert**.
 - **Das Blatt hat Vorrang:** Ein Spieler, der inzwischen in eine andere Mannschaft umgesetzt wurde, wird aus der
@@ -487,6 +522,7 @@ Runde nicht von selbst um; sie gelten ab der nächsten (oder der neu ausgelosten
 Jede Runde wird aus den Spielern gelost, die im Blatt „Teilnehmer“ **gerade anwesend** sind:
 
 - **Feste Formationen** (Spalte „Formation“) bleiben in jeder Runde zusammen.
+- Offene [Wunschgegner](#wunschgegner) werden zuerst berücksichtigt.
 - Alle anderen werden in jeder Runde **neu gemischt**. Der PTM merkt sich, wer schon mit wem und gegen wen gespielt
   hat, und vermeidet zuerst gleiche Mitspieler, dann gleiche Gegner. Lässt sich das nicht vermeiden, nennt die
   Kurzbilanz die Zahl der Spielerpaare, die schon zusammen bzw. gegeneinander gespielt haben.
@@ -515,6 +551,8 @@ sie vollständig geschützt. Änderungen machst du im Blatt „Teilnehmer“:
 | Spiele innerhalb einer Mannschaft | Zwei Formationen derselben Vereinsmannschaft treffen aufeinander; Aufstellungen und Wünsche für diesen Abend prüfen |
 | Formation unvollständig, automatisch eingeteilt | Von einer gewünschten Formation ist nur eine Person anwesend; sie wurde dem automatischen Verfahren zugeordnet |
 | Zu einer festen Formation dazugenommen | Ein Restspieler musste einer festen Formation zugeteilt werden; die betroffene Aufstellung kontrollieren |
+| Wunschgegner erfüllt / offen | Diese Formationen spielen gegen ihren [Wunschgegner](#wunschgegner) bzw. warten noch darauf |
+| Wunschgegner nicht berücksichtigt | Der Eintrag dieser Spieler passt nicht; der Grund steht im Blatt „Teilnehmer“ neben der Tabelle |
 | Eine Formation hat spielfrei | In dieser Runde hat die Formation keinen Gegner und belegt keine Bahn |
 | Mitspieler-Paare wie in einer früheren Runde | So viele Spielerpaare stehen erneut zusammen in einer Formation; bei wenigen Anwesenden nicht immer vermeidbar |
 | Gegner-Paare wie in einer früheren Runde | So viele Spielerpaare stehen sich erneut als Gegner gegenüber; bei wenigen Formationen nicht immer vermeidbar |
