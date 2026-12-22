@@ -339,7 +339,9 @@ wird wie gewohnt gelost.
 - Beide Spalten sind Auswahllisten. Auch **Gast** und die eigene Mannschaft sind möglich.
 - Eine **bestimmte Formation** kann nur einmal gewünscht werden. Tragen zwei Formationen „2. Mannschaft / 1“ ein, behält
   sie die obere im Blatt, bei der anderen wird der Eintrag rot („… ist schon Wunschgegner von …“). Frei wird der Gegner,
-  sobald die obere Formation ihren Eintrag löscht oder ändert. „2. Mannschaft“ **ohne Nummer** dürfen mehrere wünschen.
+  sobald die obere Formation ihren Eintrag löscht oder ändert. „2. Mannschaft“ **ohne Nummer** dürfen so viele wünschen, wie
+  sie heute Formationen stellt. Hat sie nur eine und ist die schon vergeben, wird jeder weitere Wunsch rot
+  („… hat keine freie Formation mehr …“).
 - Der Gegner muss nicht zustimmen. Lassen sich nicht alle Wünsche gleichzeitig erfüllen, gehen Formationen vor, die
   sich **gegenseitig** wünschen; danach werden möglichst viele Wünsche erfüllt, sonst entscheidet das Los.
 - Ein Wunsch hat Vorrang vor „neue Gegner“, „gleiche Größe“ und „andere Mannschaft“.
