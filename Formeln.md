@@ -1,6 +1,6 @@
 # Formeln (Calc-Funktionen)
 
-Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADRAGE.`, `PTM.SUPERMELEE.`, `PTM.POULE.`, `PTM.DB.SPIELER.` und `PTM.PLANUNG.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
+Das Plugin stellt eigene Calc-Funktionen mit den Präfixen `PTM.ALG.`, `PTM.CADRAGE.`, `PTM.SUPERMELEE.`, `PTM.POULE.`, `PTM.DB.SPIELER.`, `PTM.TRAINING.` und `PTM.PLANUNG.` bereit. Diese können in beliebigen Zellen des Turnierdokuments verwendet werden.
 
 ---
 
@@ -211,6 +211,16 @@ Anzahl der Spieler in der Spieler-Datenbank.
 ```
 =PTM.DB.SPIELER.SUCHE("Meier"; FALSCH)
 ```
+
+---
+
+## PTM.TRAINING.WUNSCHHINWEIS(zeile; teilnehmer)
+
+Nennt den Grund, warum der [Wunschgegner](Training#wunschgegner) einer Zeile im Blatt „Teilnehmer“ nicht berücksichtigt wird. Gilt der Eintrag oder ist keiner da, ist das Ergebnis leer. PTM trägt die Formel selbst in die Spalte rechts neben der Tabelle ein.
+
+**Parameter:**
+- `zeile` – Zeile im Bereich, ab 1
+- `teilnehmer` – Datenzeilen des Blatts „Teilnehmer“, Spalten Mannschaft bis Gegner-Formation
 
 ---
 

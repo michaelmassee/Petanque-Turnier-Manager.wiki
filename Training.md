@@ -337,11 +337,14 @@ wird wie gewohnt gelost.
 
 - Voraussetzung ist eine **feste Formation** (Spalte „Formation“). Ein Eintrag bei einem ihrer Spieler genügt.
 - Beide Spalten sind Auswahllisten. Auch **Gast** und die eigene Mannschaft sind möglich.
+- Eine **bestimmte Formation** kann nur einmal gewünscht werden. Tragen zwei Formationen „2. Mannschaft / 1“ ein, behält
+  sie die obere im Blatt, bei der anderen wird der Eintrag rot („… ist schon Wunschgegner von …“). Frei wird der Gegner,
+  sobald die obere Formation ihren Eintrag löscht oder ändert. „2. Mannschaft“ **ohne Nummer** dürfen mehrere wünschen.
 - Der Gegner muss nicht zustimmen. Lassen sich nicht alle Wünsche gleichzeitig erfüllen, gehen Formationen vor, die
   sich **gegenseitig** wünschen; danach werden möglichst viele Wünsche erfüllt, sonst entscheidet das Los.
 - Ein Wunsch hat Vorrang vor „neue Gegner“, „gleiche Größe“ und „andere Mannschaft“.
-- Er gilt **einmal pro Trainingstag**. Danach wird die Formation wieder normal ausgelost, der Eintrag darf stehen
-  bleiben. Ein unerfüllter Wunsch gilt in der nächsten Runde weiter, zum Beispiel wenn der Gegner noch nicht da ist.
+- Er gilt **einmal pro Trainingstag**. Danach wird die Formation wieder normal ausgelost. Der Eintrag darf stehen
+  bleiben, hält den Gegner dann aber für andere besetzt. Ein unerfüllter Wunsch gilt in der nächsten Runde weiter, zum Beispiel wenn der Gegner noch nicht da ist.
   Wer danach einen anderen Gegner möchte, ändert einfach den Eintrag.
 - Passt ein Eintrag nicht (etwa ohne Formation oder zwei verschiedene Wünsche in einer Formation), wird er **rot**, und
   rechts neben der Tabelle steht der Grund. Das Auslosen läuft trotzdem.
@@ -399,7 +402,8 @@ Der PTM prüft beim Einlesen nicht, zu welchem Trainingstag eine Datei gehört.
    **Formationsnummer**, zum Beispiel zweimal `1` und dreimal `2`. Lass die Nummer leer, wenn der PTM die
    Partner bestimmen soll. Pro Nummer dürfen höchstens drei Anwesende eingetragen sein.
 4. Soll eine Formation gegen eine bestimmte Mannschaft spielen, wähle bei einem ihrer Spieler den
-   **Wunschgegner** und, wenn es eine bestimmte Formation sein soll, deren Nummer.
+   **Wunschgegner** und, wenn es eine bestimmte Formation sein soll, deren Nummer. Die Datei prüft den Wunsch nicht;
+   passt er nicht oder ist der Gegner schon vergeben, korrigiert ihn die Trainingsleitung nach dem Einlesen.
 5. Ändere weder Spielernamen noch den Mannschaftskopf oder den Tabellenaufbau. Fehlt ein Spieler, melde
    ihn der Trainingsleitung; eine zusätzlich eingetippte Zeile meldet ihn nicht automatisch an.
 6. **Speichere die Datei** und gib die gespeicherte Fassung zurück. ODS kann direkt eingelesen werden;
