@@ -214,13 +214,17 @@ Anzahl der Spieler in der Spieler-Datenbank.
 
 ---
 
-## PTM.TRAINING.WUNSCHHINWEIS(zeile; teilnehmer)
+## PTM.TRAINING.HINWEIS(zeile; teilnehmer)
 
-Nennt den Grund, warum der [Wunschgegner](Training#wunschgegner) einer Zeile im Blatt „Teilnehmer“ nicht berücksichtigt wird. Gilt der Eintrag oder ist keiner da, ist das Ergebnis leer. PTM trägt die Formel selbst in die Spalte rechts neben der Tabelle ein.
+Nennt den [Hinweis](Training#hinweise-neben-der-tabelle) zu einer Zeile im Blatt „Teilnehmer“ des Trainings, zum Beispiel warum ein Wunschgegner nicht gilt. Gibt es keinen, ist das Ergebnis leer. PTM trägt die Formel selbst in die Spalte rechts neben der Tabelle ein.
 
 **Parameter:**
 - `zeile` – Zeile im Bereich, ab 1
-- `teilnehmer` – Datenzeilen des Blatts „Teilnehmer“, Spalten Mannschaft bis Gegner-Formation
+- `teilnehmer` – Datenzeilen des Blatts „Teilnehmer“, Spalten Mannschaft bis Spieler-Nr (ausgeblendet)
+
+## PTM.TRAINING.HINWEISART(zeile; teilnehmer)
+
+Art desselben Hinweises als Zahl, gleiche Parameter: `0` keiner, `1` Information, `2` Fehler im Wunschgegner, `3` Fehler beim Spieler. PTM färbt damit die Zellen.
 
 ---
 

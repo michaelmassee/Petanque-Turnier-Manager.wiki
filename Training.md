@@ -269,6 +269,22 @@ Vor- und Nachnamen werden aus der Spieler-Datenbank übernommen. Ergänze fehlen
 Spieler-Datenbank und die Übernahmefunktion, statt neue Namenszeilen von Hand anzulegen. Die ausgeblendete
 Spieler-Nr verbindet den Teilnehmer mit seinem Datenbankeintrag.
 
+### Hinweise neben der Tabelle
+
+Rechts neben der Tabelle steht bei Bedarf ein Hinweis. **Rot** heißt: bitte korrigieren. **Schwarz** ist nur eine
+Information, das Auslosen klappt trotzdem.
+
+| Hinweis | Farbe | Was tun? |
+|---|---|---|
+| Formation 1: 4 Anwesende, höchstens 3 | rot | Formation aufteilen, sonst bricht das Auslosen ab |
+| Nicht aus der Spieler-DB … | rot | Spieler über die Spieler-Datenbank übernehmen, sonst bricht das Auslosen ab |
+| … ist schon Wunschgegner von …, … hat keine freie Formation mehr … | rot | Anderen [Wunschgegner](#wunschgegner) wählen |
+| … nimmt heute nicht teil | rot | Die gewünschte Mannschaft steht nicht im Blatt; anderen Wunschgegner wählen |
+| … hat keine andere Formation | rot | Für ein internes Duell fehlt eine zweite Formation |
+| Formation 1 hat nur einen Anwesenden, der Wunschgegner gilt nicht | rot | Partner auf anwesend setzen oder den Wunsch löschen |
+| Wunschgegner …: noch niemand / noch nicht vollständig anwesend | schwarz | Nichts; der Wunsch gilt, sobald die Gegner da sind |
+| Formation 1: nur 1 Anwesender, wird automatisch eingeteilt | schwarz | Nichts, oder einen Partner eintragen |
+
 ## Spieler umsetzen
 
 Fehlen einer Mannschaft Spieler oder soll jemand probeweise in einer anderen Mannschaft spielen, wählt man
