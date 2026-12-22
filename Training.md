@@ -277,11 +277,14 @@ Information, das Auslosen klappt trotzdem.
 | Hinweis | Farbe | Was tun? |
 |---|---|---|
 | Formation 1: 4 Anwesende, höchstens 3 | rot | Formation aufteilen, sonst bricht das Auslosen ab |
+| Spieler steht mehrfach als anwesend im Blatt (Zeilen …) | rot | Nur eine der genannten Zeilen auf anwesend lassen, sonst bricht das Auslosen ab |
 | Nicht aus der Spieler-DB … | rot | Spieler über die Spieler-Datenbank übernehmen, sonst bricht das Auslosen ab |
 | … ist schon Wunschgegner von …, … hat keine freie Formation mehr … | rot | Anderen [Wunschgegner](#wunschgegner) wählen |
 | … nimmt heute nicht teil | rot | Die gewünschte Mannschaft steht nicht im Blatt; anderen Wunschgegner wählen |
 | … hat keine andere Formation | rot | Für ein internes Duell fehlt eine zweite Formation |
 | Formation 1 hat nur einen Anwesenden, der Wunschgegner gilt nicht | rot | Partner auf anwesend setzen oder den Wunsch löschen |
+| Erst 3 anwesend, zum Auslosen mindestens 4 | schwarz | Weitere Spieler auf anwesend setzen |
+| Wunschgegner … schon gespielt … | schwarz | Nichts; oder den Eintrag löschen, damit andere den Gegner wählen können |
 | Wunschgegner …: noch niemand / noch nicht vollständig anwesend | schwarz | Nichts; der Wunsch gilt, sobald die Gegner da sind |
 | Formation 1: nur 1 Anwesender, wird automatisch eingeteilt | schwarz | Nichts, oder einen Partner eintragen |
 
@@ -355,7 +358,8 @@ wird wie gewohnt gelost.
 - Beide Spalten sind Auswahllisten. Auch **Gast** und die eigene Mannschaft sind möglich.
 - Eine **bestimmte Formation** kann nur einmal gewünscht werden. Tragen zwei Formationen „2. Mannschaft / 1“ ein, behält
   sie die obere im Blatt, bei der anderen wird der Eintrag rot („… ist schon Wunschgegner von …“). Frei wird der Gegner,
-  sobald die obere Formation ihren Eintrag löscht oder ändert. „2. Mannschaft“ **ohne Nummer** dürfen so viele wünschen, wie
+  sobald die obere Formation ihren Eintrag löscht oder ändert. Wünschen sich zwei Formationen gegenseitig, gehen sie
+  unabhängig von der Reihenfolge vor. „2. Mannschaft“ **ohne Nummer** dürfen so viele wünschen, wie
   sie heute Formationen stellt. Hat sie nur eine und ist die schon vergeben, wird jeder weitere Wunsch rot
   („… hat keine freie Formation mehr …“).
 - Der Gegner muss nicht zustimmen. Lassen sich nicht alle Wünsche gleichzeitig erfüllen, gehen Formationen vor, die
