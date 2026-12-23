@@ -60,6 +60,17 @@ Das Konfigurationsmenü ist über **PétTurnMngr → Konfiguration** erreichbar:
 | Turnier Startseite | Logo, Turniername und Live-Teilnehmerzahl der [Turnier-Startseite](Turnier-Startseite) konfigurieren |
 | Update Dokument Plugin-Version | Versionsstempel im Dokument aktualisieren |
 
+### Einstellung suchen
+
+Das Suchfeld steht im Konfigurationsfenster links über der Navigation. Schon beim Tippen bleiben nur Bereiche und Seiten mit Treffern übrig, die passenden Felder sind gelb hinterlegt.
+
+- Gesucht wird in Beschriftung, Beschreibung (Tooltip), Auswahlwerten sowie Bereichs- und Seitentiteln, nicht in eingegebenen Werten.
+- Groß-/Kleinschreibung, Akzente und Umlaute sind egal: „fusszeile“ findet „Fußzeile“, „melee“ findet „Mêlée“.
+- Mehrere Wörter grenzen die Suche ein, z. B. „farben rangliste“.
+- **✕** neben dem Suchfeld zeigt wieder alle Einstellungen.
+
+Gefunden werden nur Einstellungen des aktuellen Turniersystems in diesem Fenster, nicht die der Turnier-Startseite oder unter **Extras → Optionen**.
+
 ## Bedienung
 
 1. Ein PTM-Turnier öffnen oder neu anlegen.
